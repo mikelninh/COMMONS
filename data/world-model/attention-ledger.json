@@ -1,6 +1,6 @@
 {
   "schema_version": "0.1",
-  "updated_at": "2026-11-29T07:37:22.102832Z",
+  "updated_at": "2026-11-29T20:38:04.136182Z",
   "observations": [
     {
       "observation_id": "manila|2026-09-20T19:54:40.421641Z|2026-09-22",
@@ -11724,6 +11724,57 @@
       "verification_status": "pending",
       "classification": null,
       "actual_daily_mm": null
+    },
+    {
+      "observation_id": "manila|2026-11-29T20:38:01.185530Z|2026-12-01",
+      "generated_at": "2026-11-29T20:38:01.185530Z",
+      "point_id": "manila",
+      "name": "Manila",
+      "country": "Philippines",
+      "state": "quiet",
+      "forecast_peak_date": "2026-12-01",
+      "forecast_peak_daily_mm": 0.4,
+      "heavy_rain_gate_mm": 29.76,
+      "gate_ratio": 0.0134,
+      "latitude": 14.6,
+      "longitude": 120.98,
+      "verification_status": "pending",
+      "classification": null,
+      "actual_daily_mm": null
+    },
+    {
+      "observation_id": "nuwakot|2026-11-29T20:38:01.185530Z|2026-11-29",
+      "generated_at": "2026-11-29T20:38:01.185530Z",
+      "point_id": "nuwakot",
+      "name": "Nuwakot",
+      "country": "Nepal",
+      "state": "quiet",
+      "forecast_peak_date": "2026-11-29",
+      "forecast_peak_daily_mm": 0.0,
+      "heavy_rain_gate_mm": 49.18,
+      "gate_ratio": 0.0,
+      "latitude": 27.95,
+      "longitude": 85.18,
+      "verification_status": "pending",
+      "classification": null,
+      "actual_daily_mm": null
+    },
+    {
+      "observation_id": "delhi|2026-11-29T20:38:01.185530Z|2026-11-29",
+      "generated_at": "2026-11-29T20:38:01.185530Z",
+      "point_id": "delhi",
+      "name": "Delhi",
+      "country": "India",
+      "state": "quiet",
+      "forecast_peak_date": "2026-11-29",
+      "forecast_peak_daily_mm": 0.0,
+      "heavy_rain_gate_mm": 17.4,
+      "gate_ratio": 0.0,
+      "latitude": 28.61,
+      "longitude": 77.21,
+      "verification_status": "pending",
+      "classification": null,
+      "actual_daily_mm": null
     }
   ],
   "verification_cache": {
@@ -12540,8 +12591,8 @@
   },
   "source_errors": [],
   "summary": {
-    "total_observations": 621,
-    "pending": 38,
+    "total_observations": 624,
+    "pending": 41,
     "verified": 583,
     "classifications": {
       "correct_quiet": 569,

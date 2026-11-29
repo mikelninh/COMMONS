@@ -1,6 +1,6 @@
 {
   "schema_version": "0.1",
-  "generated_at": "2026-11-29T07:36:46.469740Z",
+  "generated_at": "2026-11-29T20:38:01.185530Z",
   "mode": "research",
   "product": "COMMONS World Model v0",
   "source_contract": {
@@ -26,6 +26,31 @@
       "forecast_council": {
         "members": [
           {
+            "provider": "ecmwf",
+            "label": "ECMWF IFS",
+            "start_date": "2026-11-29",
+            "precip_daily_mm": [
+              {
+                "date": "2026-11-29",
+                "mm": 0.0
+              },
+              {
+                "date": "2026-11-30",
+                "mm": 0.0
+              },
+              {
+                "date": "2026-12-01",
+                "mm": 0.0
+              }
+            ],
+            "precip_peak_daily_mm": 0.0,
+            "precip_peak_date": "2026-11-29",
+            "precip_72h_mm": 0.0,
+            "temp_max_72h_c": 22.4,
+            "temp_min_72h_c": 11.2,
+            "gust_max_72h_kmh": 24.5
+          },
+          {
             "provider": "gfs",
             "label": "NOAA GFS",
             "start_date": "2026-11-29",
@@ -36,18 +61,18 @@
               },
               {
                 "date": "2026-11-30",
-                "mm": 0.8
+                "mm": 0.0
               },
               {
                 "date": "2026-12-01",
                 "mm": 0.0
               }
             ],
-            "precip_peak_daily_mm": 0.8,
-            "precip_peak_date": "2026-11-30",
-            "precip_72h_mm": 0.8,
-            "temp_max_72h_c": 22.9,
-            "temp_min_72h_c": 11.5,
+            "precip_peak_daily_mm": 0.0,
+            "precip_peak_date": "2026-11-29",
+            "precip_72h_mm": 0.0,
+            "temp_max_72h_c": 22.7,
+            "temp_min_72h_c": 12.3,
             "gust_max_72h_kmh": 9.7
           },
           {
@@ -71,17 +96,12 @@
             "precip_peak_daily_mm": 0.0,
             "precip_peak_date": "2026-11-29",
             "precip_72h_mm": 0.0,
-            "temp_max_72h_c": 22.7,
-            "temp_min_72h_c": 9.2,
-            "gust_max_72h_kmh": 19.4
+            "temp_max_72h_c": 22.9,
+            "temp_min_72h_c": 9.3,
+            "gust_max_72h_kmh": 19.1
           }
         ],
-        "source_errors": [
-          {
-            "provider": "ecmwf",
-            "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-          }
-        ],
+        "source_errors": [],
         "consensus": {
           "precip_daily_mm_median": [
             {
@@ -90,59 +110,29 @@
             },
             {
               "date": "2026-11-30",
-              "mm": 0.4
+              "mm": 0.0
             },
             {
               "date": "2026-12-01",
               "mm": 0.0
             }
           ],
-          "precip_peak_daily_mm_median": 0.4,
-          "precip_peak_date": "2026-11-30",
-          "precip_72h_mm_median": 0.4,
-          "temp_max_72h_c_median": 22.8,
-          "gust_max_72h_kmh_median": 14.5,
-          "precip_agreement": "low",
+          "precip_peak_daily_mm_median": 0.0,
+          "precip_peak_date": "2026-11-29",
+          "precip_72h_mm_median": 0.0,
+          "temp_max_72h_c_median": 22.7,
+          "gust_max_72h_kmh_median": 19.1,
+          "precip_agreement": "high",
           "temperature_agreement": "high",
           "gust_agreement": "low"
         },
         "interpretation": "Model agreement is a spread heuristic across deterministic forecasts; it is not a calibrated probability."
       },
       "weather_memory": {
-        "status": "ok",
+        "status": "insufficient_data",
         "source": "ERA5",
-        "historical_period_start": "1940-01-01",
-        "historical_period_end": "2026-09-13",
-        "season_window_days": 45,
-        "seasonal_percentile": 24.8,
-        "analogues": [
-          {
-            "start_date": "1940-11-16",
-            "precip_72h_mm": 0.4,
-            "difference_mm": 0.0
-          },
-          {
-            "start_date": "1940-11-25",
-            "precip_72h_mm": 0.4,
-            "difference_mm": 0.0
-          },
-          {
-            "start_date": "1940-12-16",
-            "precip_72h_mm": 0.4,
-            "difference_mm": 0.0
-          },
-          {
-            "start_date": "1941-01-11",
-            "precip_72h_mm": 0.4,
-            "difference_mm": 0.0
-          },
-          {
-            "start_date": "1941-10-23",
-            "precip_72h_mm": 0.4,
-            "difference_mm": 0.0
-          }
-        ],
-        "limitation": "Analogues compare seasonal three-day precipitation totals only. They are not full atmospheric analogues and do not imply similar human impact."
+        "analogues": [],
+        "seasonal_percentile": null
       },
       "flood_signal": {
         "status": "ok",
@@ -173,23 +163,23 @@
             "precip_daily_mm": [
               {
                 "date": "2026-11-29",
-                "mm": 0.3
+                "mm": 0.7
               },
               {
                 "date": "2026-11-30",
-                "mm": 1.1
+                "mm": 7.9
               },
               {
                 "date": "2026-12-01",
-                "mm": 3.4
+                "mm": 3.6
               }
             ],
-            "precip_peak_daily_mm": 3.4,
-            "precip_peak_date": "2026-12-01",
-            "precip_72h_mm": 4.8,
-            "temp_max_72h_c": 31.7,
-            "temp_min_72h_c": 26.0,
-            "gust_max_72h_kmh": 39.2
+            "precip_peak_daily_mm": 7.9,
+            "precip_peak_date": "2026-11-30",
+            "precip_72h_mm": 12.2,
+            "temp_max_72h_c": 31.9,
+            "temp_min_72h_c": 25.4,
+            "gust_max_72h_kmh": 33.5
           },
           {
             "provider": "gfs",
@@ -202,19 +192,19 @@
               },
               {
                 "date": "2026-11-30",
-                "mm": 0.4
+                "mm": 0.0
               },
               {
                 "date": "2026-12-01",
-                "mm": 1.6
+                "mm": 0.4
               }
             ],
-            "precip_peak_daily_mm": 1.6,
+            "precip_peak_daily_mm": 0.4,
             "precip_peak_date": "2026-12-01",
-            "precip_72h_mm": 2.0,
-            "temp_max_72h_c": 32.7,
-            "temp_min_72h_c": 24.4,
-            "gust_max_72h_kmh": 38.5
+            "precip_72h_mm": 0.4,
+            "temp_max_72h_c": 32.8,
+            "temp_min_72h_c": 25.1,
+            "gust_max_72h_kmh": 38.9
           },
           {
             "provider": "icon",
@@ -223,23 +213,23 @@
             "precip_daily_mm": [
               {
                 "date": "2026-11-29",
-                "mm": 0.4
+                "mm": 0.2
               },
               {
                 "date": "2026-11-30",
-                "mm": 0.1
+                "mm": 0.0
               },
               {
                 "date": "2026-12-01",
-                "mm": 1.0
+                "mm": 0.0
               }
             ],
-            "precip_peak_daily_mm": 1.0,
-            "precip_peak_date": "2026-12-01",
-            "precip_72h_mm": 1.5,
-            "temp_max_72h_c": 32.6,
+            "precip_peak_daily_mm": 0.2,
+            "precip_peak_date": "2026-11-29",
+            "precip_72h_mm": 0.2,
+            "temp_max_72h_c": 33.2,
             "temp_min_72h_c": 25.4,
-            "gust_max_72h_kmh": 45.7
+            "gust_max_72h_kmh": 39.2
           }
         ],
         "source_errors": [],
@@ -247,22 +237,22 @@
           "precip_daily_mm_median": [
             {
               "date": "2026-11-29",
-              "mm": 0.3
+              "mm": 0.2
             },
             {
               "date": "2026-11-30",
-              "mm": 0.4
+              "mm": 0.0
             },
             {
               "date": "2026-12-01",
-              "mm": 1.6
+              "mm": 0.4
             }
           ],
-          "precip_peak_daily_mm_median": 1.6,
+          "precip_peak_daily_mm_median": 0.4,
           "precip_peak_date": "2026-12-01",
-          "precip_72h_mm_median": 2.0,
-          "temp_max_72h_c_median": 32.6,
-          "gust_max_72h_kmh_median": 39.2,
+          "precip_72h_mm_median": 0.4,
+          "temp_max_72h_c_median": 32.8,
+          "gust_max_72h_kmh_median": 38.9,
           "precip_agreement": "low",
           "temperature_agreement": "high",
           "gust_agreement": "high"
@@ -305,9 +295,9 @@
             "precip_peak_daily_mm": 0.0,
             "precip_peak_date": "2026-11-29",
             "precip_72h_mm": 0.0,
-            "temp_max_72h_c": 23.1,
-            "temp_min_72h_c": 12.9,
-            "gust_max_72h_kmh": 16.2
+            "temp_max_72h_c": 23.8,
+            "temp_min_72h_c": 12.5,
+            "gust_max_72h_kmh": 17.3
           },
           {
             "provider": "gfs",
@@ -330,9 +320,9 @@
             "precip_peak_daily_mm": 0.0,
             "precip_peak_date": "2026-11-29",
             "precip_72h_mm": 0.0,
-            "temp_max_72h_c": 25.8,
+            "temp_max_72h_c": 26.1,
             "temp_min_72h_c": 19.0,
-            "gust_max_72h_kmh": 10.8
+            "gust_max_72h_kmh": 9.4
           },
           {
             "provider": "icon",
@@ -355,9 +345,9 @@
             "precip_peak_daily_mm": 0.0,
             "precip_peak_date": "2026-11-29",
             "precip_72h_mm": 0.0,
-            "temp_max_72h_c": 23.8,
-            "temp_min_72h_c": 12.1,
-            "gust_max_72h_kmh": 15.8
+            "temp_max_72h_c": 24.2,
+            "temp_min_72h_c": 12.3,
+            "gust_max_72h_kmh": 16.9
           }
         ],
         "source_errors": [],
@@ -379,11 +369,11 @@
           "precip_peak_daily_mm_median": 0.0,
           "precip_peak_date": "2026-11-29",
           "precip_72h_mm_median": 0.0,
-          "temp_max_72h_c_median": 23.8,
-          "gust_max_72h_kmh_median": 15.8,
+          "temp_max_72h_c_median": 24.2,
+          "gust_max_72h_kmh_median": 16.9,
           "precip_agreement": "high",
           "temperature_agreement": "high",
-          "gust_agreement": "medium"
+          "gust_agreement": "low"
         },
         "interpretation": "Model agreement is a spread heuristic across deterministic forecasts; it is not a calibrated probability."
       },
@@ -413,19 +403,19 @@
               },
               {
                 "date": "2026-11-30",
-                "mm": 2.3
+                "mm": 3.6
               },
               {
                 "date": "2026-12-01",
-                "mm": 39.8
+                "mm": 50.5
               }
             ],
-            "precip_peak_daily_mm": 39.8,
+            "precip_peak_daily_mm": 50.5,
             "precip_peak_date": "2026-12-01",
-            "precip_72h_mm": 42.1,
-            "temp_max_72h_c": 23.0,
-            "temp_min_72h_c": 11.1,
-            "gust_max_72h_kmh": 25.2
+            "precip_72h_mm": 54.1,
+            "temp_max_72h_c": 22.9,
+            "temp_min_72h_c": 11.3,
+            "gust_max_72h_kmh": 27.7
           },
           {
             "provider": "gfs",
@@ -438,19 +428,19 @@
               },
               {
                 "date": "2026-11-30",
-                "mm": 9.1
+                "mm": 9.8
               },
               {
                 "date": "2026-12-01",
-                "mm": 73.6
+                "mm": 61.2
               }
             ],
-            "precip_peak_daily_mm": 73.6,
+            "precip_peak_daily_mm": 61.2,
             "precip_peak_date": "2026-12-01",
-            "precip_72h_mm": 82.7,
-            "temp_max_72h_c": 22.8,
-            "temp_min_72h_c": 11.5,
-            "gust_max_72h_kmh": 54.7
+            "precip_72h_mm": 71.0,
+            "temp_max_72h_c": 23.3,
+            "temp_min_72h_c": 10.8,
+            "gust_max_72h_kmh": 41.8
           },
           {
             "provider": "icon",
@@ -463,19 +453,19 @@
               },
               {
                 "date": "2026-11-30",
-                "mm": 0.6
+                "mm": 1.3
               },
               {
                 "date": "2026-12-01",
-                "mm": 76.7
+                "mm": 37.9
               }
             ],
-            "precip_peak_daily_mm": 76.7,
+            "precip_peak_daily_mm": 37.9,
             "precip_peak_date": "2026-12-01",
-            "precip_72h_mm": 77.3,
+            "precip_72h_mm": 39.2,
             "temp_max_72h_c": 21.3,
-            "temp_min_72h_c": 10.0,
-            "gust_max_72h_kmh": 38.5
+            "temp_min_72h_c": 10.3,
+            "gust_max_72h_kmh": 40.3
           }
         ],
         "source_errors": [],
@@ -487,21 +477,21 @@
             },
             {
               "date": "2026-11-30",
-              "mm": 2.3
+              "mm": 3.6
             },
             {
               "date": "2026-12-01",
-              "mm": 73.6
+              "mm": 50.5
             }
           ],
-          "precip_peak_daily_mm_median": 73.6,
+          "precip_peak_daily_mm_median": 50.5,
           "precip_peak_date": "2026-12-01",
-          "precip_72h_mm_median": 77.3,
-          "temp_max_72h_c_median": 22.8,
-          "gust_max_72h_kmh_median": 38.5,
+          "precip_72h_mm_median": 54.1,
+          "temp_max_72h_c_median": 22.9,
+          "gust_max_72h_kmh_median": 40.3,
           "precip_agreement": "low",
           "temperature_agreement": "high",
-          "gust_agreement": "low"
+          "gust_agreement": "medium"
         },
         "interpretation": "Model agreement is a spread heuristic across deterministic forecasts; it is not a calibrated probability."
       },
@@ -541,9 +531,9 @@
             "precip_peak_daily_mm": 0.0,
             "precip_peak_date": "2026-11-29",
             "precip_72h_mm": 0.0,
-            "temp_max_72h_c": 0.9,
-            "temp_min_72h_c": -5.6,
-            "gust_max_72h_kmh": 35.3
+            "temp_max_72h_c": 0.5,
+            "temp_min_72h_c": -6.2,
+            "gust_max_72h_kmh": 41.8
           },
           {
             "provider": "gfs",
@@ -566,9 +556,9 @@
             "precip_peak_daily_mm": 0.0,
             "precip_peak_date": "2026-11-29",
             "precip_72h_mm": 0.0,
-            "temp_max_72h_c": 0.4,
-            "temp_min_72h_c": -4.2,
-            "gust_max_72h_kmh": 53.3
+            "temp_max_72h_c": 0.9,
+            "temp_min_72h_c": -4.5,
+            "gust_max_72h_kmh": 54.0
           },
           {
             "provider": "icon",
@@ -593,7 +583,7 @@
             "precip_72h_mm": 0.0,
             "temp_max_72h_c": -0.2,
             "temp_min_72h_c": -5.4,
-            "gust_max_72h_kmh": 35.6
+            "gust_max_72h_kmh": 34.9
           }
         ],
         "source_errors": [],
@@ -615,8 +605,8 @@
           "precip_peak_daily_mm_median": 0.0,
           "precip_peak_date": "2026-11-29",
           "precip_72h_mm_median": 0.0,
-          "temp_max_72h_c_median": 0.4,
-          "gust_max_72h_kmh_median": 35.6,
+          "temp_max_72h_c_median": 0.5,
+          "gust_max_72h_kmh_median": 41.8,
           "precip_agreement": "high",
           "temperature_agreement": "low",
           "gust_agreement": "low"
@@ -659,9 +649,9 @@
             "precip_peak_daily_mm": 0.0,
             "precip_peak_date": "2026-11-29",
             "precip_72h_mm": 0.0,
-            "temp_max_72h_c": 37.8,
-            "temp_min_72h_c": 21.5,
-            "gust_max_72h_kmh": 33.8
+            "temp_max_72h_c": 37.7,
+            "temp_min_72h_c": 21.2,
+            "gust_max_72h_kmh": 34.6
           },
           {
             "provider": "gfs",
@@ -684,9 +674,9 @@
             "precip_peak_daily_mm": 0.0,
             "precip_peak_date": "2026-11-29",
             "precip_72h_mm": 0.0,
-            "temp_max_72h_c": 37.2,
-            "temp_min_72h_c": 24.6,
-            "gust_max_72h_kmh": 41.8
+            "temp_max_72h_c": 37.3,
+            "temp_min_72h_c": 24.9,
+            "gust_max_72h_kmh": 45.0
           },
           {
             "provider": "icon",
@@ -710,8 +700,8 @@
             "precip_peak_date": "2026-11-29",
             "precip_72h_mm": 0.0,
             "temp_max_72h_c": 38.3,
-            "temp_min_72h_c": 21.1,
-            "gust_max_72h_kmh": 33.1
+            "temp_min_72h_c": 21.0,
+            "gust_max_72h_kmh": 35.6
           }
         ],
         "source_errors": [],
@@ -733,8 +723,8 @@
           "precip_peak_daily_mm_median": 0.0,
           "precip_peak_date": "2026-11-29",
           "precip_72h_mm_median": 0.0,
-          "temp_max_72h_c_median": 37.8,
-          "gust_max_72h_kmh_median": 33.8,
+          "temp_max_72h_c_median": 37.7,
+          "gust_max_72h_kmh_median": 35.6,
           "precip_agreement": "high",
           "temperature_agreement": "high",
           "gust_agreement": "medium"
@@ -783,23 +773,23 @@
             "precip_daily_mm": [
               {
                 "date": "2026-11-29",
-                "mm": 2.3
+                "mm": 1.6
               },
               {
                 "date": "2026-11-30",
-                "mm": 1.1
+                "mm": 1.0
               },
               {
                 "date": "2026-12-01",
-                "mm": 2.1
+                "mm": 1.2
               }
             ],
-            "precip_peak_daily_mm": 2.3,
+            "precip_peak_daily_mm": 1.6,
             "precip_peak_date": "2026-11-29",
-            "precip_72h_mm": 5.5,
-            "temp_max_72h_c": 32.0,
-            "temp_min_72h_c": 25.7,
-            "gust_max_72h_kmh": 50.0
+            "precip_72h_mm": 3.8,
+            "temp_max_72h_c": 31.8,
+            "temp_min_72h_c": 25.6,
+            "gust_max_72h_kmh": 49.0
           },
           {
             "provider": "gfs",
@@ -822,9 +812,9 @@
             "precip_peak_daily_mm": 0.0,
             "precip_peak_date": "2026-11-29",
             "precip_72h_mm": 0.0,
-            "temp_max_72h_c": 30.4,
-            "temp_min_72h_c": 26.8,
-            "gust_max_72h_kmh": 48.2
+            "temp_max_72h_c": 31.0,
+            "temp_min_72h_c": 26.9,
+            "gust_max_72h_kmh": 48.6
           },
           {
             "provider": "icon",
@@ -833,7 +823,7 @@
             "precip_daily_mm": [
               {
                 "date": "2026-11-29",
-                "mm": 0.0
+                "mm": 0.6
               },
               {
                 "date": "2026-11-30",
@@ -844,12 +834,12 @@
                 "mm": 0.0
               }
             ],
-            "precip_peak_daily_mm": 0.0,
+            "precip_peak_daily_mm": 0.6,
             "precip_peak_date": "2026-11-29",
-            "precip_72h_mm": 0.0,
-            "temp_max_72h_c": 33.6,
+            "precip_72h_mm": 0.6,
+            "temp_max_72h_c": 32.8,
             "temp_min_72h_c": 26.0,
-            "gust_max_72h_kmh": 46.4
+            "gust_max_72h_kmh": 48.6
           }
         ],
         "source_errors": [],
@@ -857,7 +847,7 @@
           "precip_daily_mm_median": [
             {
               "date": "2026-11-29",
-              "mm": 0.0
+              "mm": 0.6
             },
             {
               "date": "2026-11-30",
@@ -868,11 +858,11 @@
               "mm": 0.0
             }
           ],
-          "precip_peak_daily_mm_median": 0.0,
+          "precip_peak_daily_mm_median": 0.6,
           "precip_peak_date": "2026-11-29",
-          "precip_72h_mm_median": 0.0,
-          "temp_max_72h_c_median": 32.0,
-          "gust_max_72h_kmh_median": 48.2,
+          "precip_72h_mm_median": 0.6,
+          "temp_max_72h_c_median": 31.8,
+          "gust_max_72h_kmh_median": 48.6,
           "precip_agreement": "low",
           "temperature_agreement": "high",
           "gust_agreement": "high"
