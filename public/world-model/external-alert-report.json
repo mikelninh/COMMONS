@@ -3,26 +3,26 @@
   "source": "Global Disaster Alert and Coordination System (GDACS)",
   "source_url": "https://www.gdacs.org/",
   "period": {
-    "start": "2026-10-23",
-    "end": "2026-11-12"
+    "start": "2026-10-30",
+    "end": "2026-11-19"
   },
   "match_radius_km": 250.0,
-  "gdacs_events": 57,
+  "gdacs_events": 50,
   "gdacs_source_errors": [],
   "weather_source_errors": [],
   "weather_full_council_ratio": 1.0,
-  "matched_point_days": 45,
-  "commons_alert_days": 50,
-  "commons_alert_on_matched_days": 4,
-  "overlap_rate": 0.0889,
+  "matched_point_days": 41,
+  "commons_alert_days": 67,
+  "commons_alert_on_matched_days": 13,
+  "overlap_rate": 0.3171,
   "matches": [
     {
       "point_id": "hanoi",
       "name": "Hanoi",
       "date": "2026-11-05",
-      "commons_alert": false,
+      "commons_alert": true,
       "forecast_mm": 4.4,
-      "heavy_gate_mm": 21.97,
+      "heavy_gate_mm": 3.2,
       "gdacs_events": [
         {
           "event_id": 1104271,
@@ -40,9 +40,9 @@
       "point_id": "hanoi",
       "name": "Hanoi",
       "date": "2026-11-06",
-      "commons_alert": false,
+      "commons_alert": true,
       "forecast_mm": 12.1,
-      "heavy_gate_mm": 21.97,
+      "heavy_gate_mm": 3.2,
       "gdacs_events": [
         {
           "event_id": 1104271,
@@ -60,9 +60,9 @@
       "point_id": "hanoi",
       "name": "Hanoi",
       "date": "2026-11-07",
-      "commons_alert": false,
+      "commons_alert": true,
       "forecast_mm": 6.2,
-      "heavy_gate_mm": 21.97,
+      "heavy_gate_mm": 3.2,
       "gdacs_events": [
         {
           "event_id": 1104271,
@@ -80,9 +80,9 @@
       "point_id": "hanoi",
       "name": "Hanoi",
       "date": "2026-11-08",
-      "commons_alert": false,
+      "commons_alert": true,
       "forecast_mm": 20.1,
-      "heavy_gate_mm": 21.97,
+      "heavy_gate_mm": 3.2,
       "gdacs_events": [
         {
           "event_id": 1104271,
@@ -100,9 +100,9 @@
       "point_id": "hanoi",
       "name": "Hanoi",
       "date": "2026-11-09",
-      "commons_alert": false,
+      "commons_alert": true,
       "forecast_mm": 4.6,
-      "heavy_gate_mm": 21.97,
+      "heavy_gate_mm": 3.2,
       "gdacs_events": [
         {
           "event_id": 1104271,
@@ -122,7 +122,7 @@
       "date": "2026-11-10",
       "commons_alert": false,
       "forecast_mm": 0.0,
-      "heavy_gate_mm": 21.97,
+      "heavy_gate_mm": 3.2,
       "gdacs_events": [
         {
           "event_id": 1104271,
@@ -142,7 +142,7 @@
       "date": "2026-11-11",
       "commons_alert": false,
       "forecast_mm": 0.0,
-      "heavy_gate_mm": 21.97,
+      "heavy_gate_mm": 3.2,
       "gdacs_events": [
         {
           "event_id": 1104271,
@@ -160,9 +160,9 @@
       "point_id": "hanoi",
       "name": "Hanoi",
       "date": "2026-11-12",
-      "commons_alert": false,
+      "commons_alert": true,
       "forecast_mm": 6.1,
-      "heavy_gate_mm": 21.97,
+      "heavy_gate_mm": 3.2,
       "gdacs_events": [
         {
           "event_id": 1104271,
@@ -177,462 +177,242 @@
       ]
     },
     {
-      "point_id": "brisbane",
-      "name": "Brisbane",
-      "date": "2026-10-23",
+      "point_id": "hanoi",
+      "name": "Hanoi",
+      "date": "2026-11-13",
       "commons_alert": false,
-      "forecast_mm": 5.3,
-      "heavy_gate_mm": 8.23,
+      "forecast_mm": 0.8,
+      "heavy_gate_mm": 3.2,
       "gdacs_events": [
         {
-          "event_id": 1104246,
+          "event_id": 1104271,
           "event_type": "FL",
           "alert_level": "Green",
-          "name": "Flood in Australia",
-          "latitude": -27.1103,
-          "longitude": 152.9489,
-          "start_date": "2026-10-22",
-          "end_date": "2026-10-24"
+          "name": "Flood in Vietnam",
+          "latitude": 21.011,
+          "longitude": 105.8529,
+          "start_date": "2026-11-06",
+          "end_date": "2026-11-13"
         }
       ]
     },
     {
-      "point_id": "brisbane",
-      "name": "Brisbane",
-      "date": "2026-10-24",
+      "point_id": "hanoi",
+      "name": "Hanoi",
+      "date": "2026-11-14",
       "commons_alert": false,
-      "forecast_mm": 6.2,
-      "heavy_gate_mm": 8.23,
+      "forecast_mm": 0.0,
+      "heavy_gate_mm": 3.2,
       "gdacs_events": [
         {
-          "event_id": 1104246,
+          "event_id": 1104271,
           "event_type": "FL",
           "alert_level": "Green",
-          "name": "Flood in Australia",
-          "latitude": -27.1103,
-          "longitude": 152.9489,
-          "start_date": "2026-10-22",
-          "end_date": "2026-10-24"
+          "name": "Flood in Vietnam",
+          "latitude": 21.011,
+          "longitude": 105.8529,
+          "start_date": "2026-11-06",
+          "end_date": "2026-11-13"
         }
       ]
     },
     {
-      "point_id": "brisbane",
-      "name": "Brisbane",
-      "date": "2026-10-25",
+      "point_id": "jakarta",
+      "name": "Jakarta",
+      "date": "2026-11-13",
       "commons_alert": true,
-      "forecast_mm": 11.4,
-      "heavy_gate_mm": 8.23,
+      "forecast_mm": 11.3,
+      "heavy_gate_mm": 6.19,
       "gdacs_events": [
         {
-          "event_id": 1104246,
+          "event_id": 1104296,
           "event_type": "FL",
           "alert_level": "Green",
-          "name": "Flood in Australia",
-          "latitude": -27.1103,
-          "longitude": 152.9489,
-          "start_date": "2026-10-22",
-          "end_date": "2026-10-24"
+          "name": "Flood in Indonesia",
+          "latitude": -6.8892,
+          "longitude": 107.6405,
+          "start_date": "2026-11-14",
+          "end_date": "2026-11-16"
         }
       ]
     },
     {
-      "point_id": "london",
-      "name": "London",
-      "date": "2026-10-23",
+      "point_id": "jakarta",
+      "name": "Jakarta",
+      "date": "2026-11-14",
       "commons_alert": true,
-      "forecast_mm": 17.7,
-      "heavy_gate_mm": 4.14,
+      "forecast_mm": 7.7,
+      "heavy_gate_mm": 6.19,
       "gdacs_events": [
         {
-          "event_id": 1104243,
+          "event_id": 1104296,
           "event_type": "FL",
           "alert_level": "Green",
-          "name": "Flood in France",
-          "latitude": 50.4752,
-          "longitude": 1.7263,
-          "start_date": "2026-10-19",
-          "end_date": "2026-10-24"
+          "name": "Flood in Indonesia",
+          "latitude": -6.8892,
+          "longitude": 107.6405,
+          "start_date": "2026-11-14",
+          "end_date": "2026-11-16"
         }
       ]
     },
     {
-      "point_id": "london",
-      "name": "London",
-      "date": "2026-10-24",
+      "point_id": "jakarta",
+      "name": "Jakarta",
+      "date": "2026-11-15",
       "commons_alert": true,
-      "forecast_mm": 14.5,
-      "heavy_gate_mm": 4.14,
+      "forecast_mm": 11.6,
+      "heavy_gate_mm": 6.19,
       "gdacs_events": [
         {
-          "event_id": 1104243,
+          "event_id": 1104296,
           "event_type": "FL",
           "alert_level": "Green",
-          "name": "Flood in France",
-          "latitude": 50.4752,
-          "longitude": 1.7263,
-          "start_date": "2026-10-19",
-          "end_date": "2026-10-24"
+          "name": "Flood in Indonesia",
+          "latitude": -6.8892,
+          "longitude": 107.6405,
+          "start_date": "2026-11-14",
+          "end_date": "2026-11-16"
         }
       ]
     },
     {
-      "point_id": "london",
-      "name": "London",
-      "date": "2026-10-25",
+      "point_id": "jakarta",
+      "name": "Jakarta",
+      "date": "2026-11-16",
       "commons_alert": false,
-      "forecast_mm": 0.1,
-      "heavy_gate_mm": 4.14,
+      "forecast_mm": 4.3,
+      "heavy_gate_mm": 6.19,
       "gdacs_events": [
         {
-          "event_id": 1104243,
+          "event_id": 1104296,
           "event_type": "FL",
           "alert_level": "Green",
-          "name": "Flood in France",
-          "latitude": 50.4752,
-          "longitude": 1.7263,
-          "start_date": "2026-10-19",
-          "end_date": "2026-10-24"
+          "name": "Flood in Indonesia",
+          "latitude": -6.8892,
+          "longitude": 107.6405,
+          "start_date": "2026-11-14",
+          "end_date": "2026-11-16"
         }
       ]
     },
     {
-      "point_id": "london",
-      "name": "London",
-      "date": "2026-11-03",
-      "commons_alert": false,
-      "forecast_mm": 0.5,
-      "heavy_gate_mm": 4.14,
-      "gdacs_events": [
-        {
-          "event_id": 1104270,
-          "event_type": "FL",
-          "alert_level": "Green",
-          "name": "Flood in France",
-          "latitude": 50.51,
-          "longitude": 1.7292,
-          "start_date": "2026-11-04",
-          "end_date": "2026-11-21"
-        }
-      ]
-    },
-    {
-      "point_id": "london",
-      "name": "London",
-      "date": "2026-11-04",
-      "commons_alert": false,
-      "forecast_mm": 0.4,
-      "heavy_gate_mm": 4.14,
-      "gdacs_events": [
-        {
-          "event_id": 1104270,
-          "event_type": "FL",
-          "alert_level": "Green",
-          "name": "Flood in France",
-          "latitude": 50.51,
-          "longitude": 1.7292,
-          "start_date": "2026-11-04",
-          "end_date": "2026-11-21"
-        }
-      ]
-    },
-    {
-      "point_id": "london",
-      "name": "London",
-      "date": "2026-11-05",
-      "commons_alert": false,
-      "forecast_mm": 0.0,
-      "heavy_gate_mm": 4.14,
-      "gdacs_events": [
-        {
-          "event_id": 1104270,
-          "event_type": "FL",
-          "alert_level": "Green",
-          "name": "Flood in France",
-          "latitude": 50.51,
-          "longitude": 1.7292,
-          "start_date": "2026-11-04",
-          "end_date": "2026-11-21"
-        }
-      ]
-    },
-    {
-      "point_id": "london",
-      "name": "London",
-      "date": "2026-11-06",
-      "commons_alert": false,
-      "forecast_mm": 0.6,
-      "heavy_gate_mm": 4.14,
-      "gdacs_events": [
-        {
-          "event_id": 1104270,
-          "event_type": "FL",
-          "alert_level": "Green",
-          "name": "Flood in France",
-          "latitude": 50.51,
-          "longitude": 1.7292,
-          "start_date": "2026-11-04",
-          "end_date": "2026-11-21"
-        }
-      ]
-    },
-    {
-      "point_id": "london",
-      "name": "London",
-      "date": "2026-11-07",
-      "commons_alert": false,
-      "forecast_mm": 0.2,
-      "heavy_gate_mm": 4.14,
-      "gdacs_events": [
-        {
-          "event_id": 1104270,
-          "event_type": "FL",
-          "alert_level": "Green",
-          "name": "Flood in France",
-          "latitude": 50.51,
-          "longitude": 1.7292,
-          "start_date": "2026-11-04",
-          "end_date": "2026-11-21"
-        }
-      ]
-    },
-    {
-      "point_id": "london",
-      "name": "London",
-      "date": "2026-11-08",
-      "commons_alert": false,
-      "forecast_mm": 0.4,
-      "heavy_gate_mm": 4.14,
-      "gdacs_events": [
-        {
-          "event_id": 1104270,
-          "event_type": "FL",
-          "alert_level": "Green",
-          "name": "Flood in France",
-          "latitude": 50.51,
-          "longitude": 1.7292,
-          "start_date": "2026-11-04",
-          "end_date": "2026-11-21"
-        }
-      ]
-    },
-    {
-      "point_id": "london",
-      "name": "London",
-      "date": "2026-11-09",
-      "commons_alert": false,
-      "forecast_mm": 0.0,
-      "heavy_gate_mm": 4.14,
-      "gdacs_events": [
-        {
-          "event_id": 1104270,
-          "event_type": "FL",
-          "alert_level": "Green",
-          "name": "Flood in France",
-          "latitude": 50.51,
-          "longitude": 1.7292,
-          "start_date": "2026-11-04",
-          "end_date": "2026-11-21"
-        }
-      ]
-    },
-    {
-      "point_id": "london",
-      "name": "London",
-      "date": "2026-11-10",
-      "commons_alert": false,
-      "forecast_mm": 2.5,
-      "heavy_gate_mm": 4.14,
-      "gdacs_events": [
-        {
-          "event_id": 1104270,
-          "event_type": "FL",
-          "alert_level": "Green",
-          "name": "Flood in France",
-          "latitude": 50.51,
-          "longitude": 1.7292,
-          "start_date": "2026-11-04",
-          "end_date": "2026-11-21"
-        }
-      ]
-    },
-    {
-      "point_id": "london",
-      "name": "London",
-      "date": "2026-11-11",
+      "point_id": "jakarta",
+      "name": "Jakarta",
+      "date": "2026-11-17",
       "commons_alert": true,
-      "forecast_mm": 5.0,
-      "heavy_gate_mm": 4.14,
+      "forecast_mm": 7.5,
+      "heavy_gate_mm": 6.19,
       "gdacs_events": [
         {
-          "event_id": 1104270,
+          "event_id": 1104296,
           "event_type": "FL",
           "alert_level": "Green",
-          "name": "Flood in France",
-          "latitude": 50.51,
-          "longitude": 1.7292,
-          "start_date": "2026-11-04",
-          "end_date": "2026-11-21"
+          "name": "Flood in Indonesia",
+          "latitude": -6.8892,
+          "longitude": 107.6405,
+          "start_date": "2026-11-14",
+          "end_date": "2026-11-16"
         }
       ]
     },
     {
-      "point_id": "london",
-      "name": "London",
-      "date": "2026-11-12",
+      "point_id": "istanbul",
+      "name": "Istanbul",
+      "date": "2026-11-15",
+      "commons_alert": false,
+      "forecast_mm": 0.9,
+      "heavy_gate_mm": 17.43,
+      "gdacs_events": [
+        {
+          "event_id": 1104292,
+          "event_type": "FL",
+          "alert_level": "Green",
+          "name": "Flood in T\u00fcrkiye",
+          "latitude": 40.8217,
+          "longitude": 29.9507,
+          "start_date": "2026-11-16",
+          "end_date": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "point_id": "istanbul",
+      "name": "Istanbul",
+      "date": "2026-11-16",
       "commons_alert": false,
       "forecast_mm": 0.0,
-      "heavy_gate_mm": 4.14,
+      "heavy_gate_mm": 17.43,
       "gdacs_events": [
         {
-          "event_id": 1104270,
+          "event_id": 1104292,
           "event_type": "FL",
           "alert_level": "Green",
-          "name": "Flood in France",
-          "latitude": 50.51,
-          "longitude": 1.7292,
-          "start_date": "2026-11-04",
-          "end_date": "2026-11-21"
+          "name": "Flood in T\u00fcrkiye",
+          "latitude": 40.8217,
+          "longitude": 29.9507,
+          "start_date": "2026-11-16",
+          "end_date": "2026-11-22"
         }
       ]
     },
     {
-      "point_id": "rome",
-      "name": "Rome",
-      "date": "2026-10-23",
+      "point_id": "istanbul",
+      "name": "Istanbul",
+      "date": "2026-11-17",
       "commons_alert": false,
-      "forecast_mm": 0.5,
-      "heavy_gate_mm": 10.35,
+      "forecast_mm": 9.4,
+      "heavy_gate_mm": 17.43,
       "gdacs_events": [
         {
-          "event_id": 1104220,
+          "event_id": 1104292,
           "event_type": "FL",
           "alert_level": "Green",
-          "name": "Flood in Italy",
-          "latitude": 43.4587,
-          "longitude": 11.1389,
-          "start_date": "2026-10-07",
-          "end_date": "2026-11-21"
+          "name": "Flood in T\u00fcrkiye",
+          "latitude": 40.8217,
+          "longitude": 29.9507,
+          "start_date": "2026-11-16",
+          "end_date": "2026-11-22"
         }
       ]
     },
     {
-      "point_id": "rome",
-      "name": "Rome",
-      "date": "2026-10-24",
+      "point_id": "istanbul",
+      "name": "Istanbul",
+      "date": "2026-11-18",
       "commons_alert": false,
-      "forecast_mm": 9.3,
-      "heavy_gate_mm": 10.35,
+      "forecast_mm": 0.3,
+      "heavy_gate_mm": 17.43,
       "gdacs_events": [
         {
-          "event_id": 1104220,
+          "event_id": 1104292,
           "event_type": "FL",
           "alert_level": "Green",
-          "name": "Flood in Italy",
-          "latitude": 43.4587,
-          "longitude": 11.1389,
-          "start_date": "2026-10-07",
-          "end_date": "2026-11-21"
+          "name": "Flood in T\u00fcrkiye",
+          "latitude": 40.8217,
+          "longitude": 29.9507,
+          "start_date": "2026-11-16",
+          "end_date": "2026-11-22"
         }
       ]
     },
     {
-      "point_id": "rome",
-      "name": "Rome",
-      "date": "2026-10-25",
+      "point_id": "istanbul",
+      "name": "Istanbul",
+      "date": "2026-11-19",
       "commons_alert": false,
-      "forecast_mm": 0.0,
-      "heavy_gate_mm": 10.35,
+      "forecast_mm": 0.7,
+      "heavy_gate_mm": 17.43,
       "gdacs_events": [
         {
-          "event_id": 1104220,
+          "event_id": 1104292,
           "event_type": "FL",
           "alert_level": "Green",
-          "name": "Flood in Italy",
-          "latitude": 43.4587,
-          "longitude": 11.1389,
-          "start_date": "2026-10-07",
-          "end_date": "2026-11-21"
-        }
-      ]
-    },
-    {
-      "point_id": "rome",
-      "name": "Rome",
-      "date": "2026-10-26",
-      "commons_alert": false,
-      "forecast_mm": 0.0,
-      "heavy_gate_mm": 10.35,
-      "gdacs_events": [
-        {
-          "event_id": 1104220,
-          "event_type": "FL",
-          "alert_level": "Green",
-          "name": "Flood in Italy",
-          "latitude": 43.4587,
-          "longitude": 11.1389,
-          "start_date": "2026-10-07",
-          "end_date": "2026-11-21"
-        }
-      ]
-    },
-    {
-      "point_id": "rome",
-      "name": "Rome",
-      "date": "2026-10-27",
-      "commons_alert": false,
-      "forecast_mm": 0.0,
-      "heavy_gate_mm": 10.35,
-      "gdacs_events": [
-        {
-          "event_id": 1104220,
-          "event_type": "FL",
-          "alert_level": "Green",
-          "name": "Flood in Italy",
-          "latitude": 43.4587,
-          "longitude": 11.1389,
-          "start_date": "2026-10-07",
-          "end_date": "2026-11-21"
-        }
-      ]
-    },
-    {
-      "point_id": "rome",
-      "name": "Rome",
-      "date": "2026-10-28",
-      "commons_alert": false,
-      "forecast_mm": 0.0,
-      "heavy_gate_mm": 10.35,
-      "gdacs_events": [
-        {
-          "event_id": 1104220,
-          "event_type": "FL",
-          "alert_level": "Green",
-          "name": "Flood in Italy",
-          "latitude": 43.4587,
-          "longitude": 11.1389,
-          "start_date": "2026-10-07",
-          "end_date": "2026-11-21"
-        }
-      ]
-    },
-    {
-      "point_id": "rome",
-      "name": "Rome",
-      "date": "2026-10-29",
-      "commons_alert": false,
-      "forecast_mm": 0.0,
-      "heavy_gate_mm": 10.35,
-      "gdacs_events": [
-        {
-          "event_id": 1104220,
-          "event_type": "FL",
-          "alert_level": "Green",
-          "name": "Flood in Italy",
-          "latitude": 43.4587,
-          "longitude": 11.1389,
-          "start_date": "2026-10-07",
-          "end_date": "2026-11-21"
+          "name": "Flood in T\u00fcrkiye",
+          "latitude": 40.8217,
+          "longitude": 29.9507,
+          "start_date": "2026-11-16",
+          "end_date": "2026-11-22"
         }
       ]
     },
@@ -642,17 +422,17 @@
       "date": "2026-10-30",
       "commons_alert": false,
       "forecast_mm": 0.4,
-      "heavy_gate_mm": 10.35,
+      "heavy_gate_mm": 9.02,
       "gdacs_events": [
         {
           "event_id": 1104220,
           "event_type": "FL",
           "alert_level": "Green",
           "name": "Flood in Italy",
-          "latitude": 43.4587,
-          "longitude": 11.1389,
+          "latitude": 41.4929,
+          "longitude": 14.5907,
           "start_date": "2026-10-07",
-          "end_date": "2026-11-21"
+          "end_date": "2026-11-27"
         }
       ]
     },
@@ -662,17 +442,17 @@
       "date": "2026-10-31",
       "commons_alert": false,
       "forecast_mm": 0.0,
-      "heavy_gate_mm": 10.35,
+      "heavy_gate_mm": 9.02,
       "gdacs_events": [
         {
           "event_id": 1104220,
           "event_type": "FL",
           "alert_level": "Green",
           "name": "Flood in Italy",
-          "latitude": 43.4587,
-          "longitude": 11.1389,
+          "latitude": 41.4929,
+          "longitude": 14.5907,
           "start_date": "2026-10-07",
-          "end_date": "2026-11-21"
+          "end_date": "2026-11-27"
         }
       ]
     },
@@ -682,17 +462,17 @@
       "date": "2026-11-01",
       "commons_alert": false,
       "forecast_mm": 2.6,
-      "heavy_gate_mm": 10.35,
+      "heavy_gate_mm": 9.02,
       "gdacs_events": [
         {
           "event_id": 1104220,
           "event_type": "FL",
           "alert_level": "Green",
           "name": "Flood in Italy",
-          "latitude": 43.4587,
-          "longitude": 11.1389,
+          "latitude": 41.4929,
+          "longitude": 14.5907,
           "start_date": "2026-10-07",
-          "end_date": "2026-11-21"
+          "end_date": "2026-11-27"
         }
       ]
     },
@@ -702,17 +482,17 @@
       "date": "2026-11-02",
       "commons_alert": false,
       "forecast_mm": 0.2,
-      "heavy_gate_mm": 10.35,
+      "heavy_gate_mm": 9.02,
       "gdacs_events": [
         {
           "event_id": 1104220,
           "event_type": "FL",
           "alert_level": "Green",
           "name": "Flood in Italy",
-          "latitude": 43.4587,
-          "longitude": 11.1389,
+          "latitude": 41.4929,
+          "longitude": 14.5907,
           "start_date": "2026-10-07",
-          "end_date": "2026-11-21"
+          "end_date": "2026-11-27"
         }
       ]
     },
@@ -722,17 +502,17 @@
       "date": "2026-11-03",
       "commons_alert": false,
       "forecast_mm": 0.0,
-      "heavy_gate_mm": 10.35,
+      "heavy_gate_mm": 9.02,
       "gdacs_events": [
         {
           "event_id": 1104220,
           "event_type": "FL",
           "alert_level": "Green",
           "name": "Flood in Italy",
-          "latitude": 43.4587,
-          "longitude": 11.1389,
+          "latitude": 41.4929,
+          "longitude": 14.5907,
           "start_date": "2026-10-07",
-          "end_date": "2026-11-21"
+          "end_date": "2026-11-27"
         }
       ]
     },
@@ -742,17 +522,17 @@
       "date": "2026-11-04",
       "commons_alert": false,
       "forecast_mm": 0.0,
-      "heavy_gate_mm": 10.35,
+      "heavy_gate_mm": 9.02,
       "gdacs_events": [
         {
           "event_id": 1104220,
           "event_type": "FL",
           "alert_level": "Green",
           "name": "Flood in Italy",
-          "latitude": 43.4587,
-          "longitude": 11.1389,
+          "latitude": 41.4929,
+          "longitude": 14.5907,
           "start_date": "2026-10-07",
-          "end_date": "2026-11-21"
+          "end_date": "2026-11-27"
         }
       ]
     },
@@ -762,17 +542,17 @@
       "date": "2026-11-05",
       "commons_alert": false,
       "forecast_mm": 0.0,
-      "heavy_gate_mm": 10.35,
+      "heavy_gate_mm": 9.02,
       "gdacs_events": [
         {
           "event_id": 1104220,
           "event_type": "FL",
           "alert_level": "Green",
           "name": "Flood in Italy",
-          "latitude": 43.4587,
-          "longitude": 11.1389,
+          "latitude": 41.4929,
+          "longitude": 14.5907,
           "start_date": "2026-10-07",
-          "end_date": "2026-11-21"
+          "end_date": "2026-11-27"
         }
       ]
     },
@@ -782,17 +562,17 @@
       "date": "2026-11-06",
       "commons_alert": false,
       "forecast_mm": 0.3,
-      "heavy_gate_mm": 10.35,
+      "heavy_gate_mm": 9.02,
       "gdacs_events": [
         {
           "event_id": 1104220,
           "event_type": "FL",
           "alert_level": "Green",
           "name": "Flood in Italy",
-          "latitude": 43.4587,
-          "longitude": 11.1389,
+          "latitude": 41.4929,
+          "longitude": 14.5907,
           "start_date": "2026-10-07",
-          "end_date": "2026-11-21"
+          "end_date": "2026-11-27"
         }
       ]
     },
@@ -802,17 +582,17 @@
       "date": "2026-11-07",
       "commons_alert": false,
       "forecast_mm": 3.9,
-      "heavy_gate_mm": 10.35,
+      "heavy_gate_mm": 9.02,
       "gdacs_events": [
         {
           "event_id": 1104220,
           "event_type": "FL",
           "alert_level": "Green",
           "name": "Flood in Italy",
-          "latitude": 43.4587,
-          "longitude": 11.1389,
+          "latitude": 41.4929,
+          "longitude": 14.5907,
           "start_date": "2026-10-07",
-          "end_date": "2026-11-21"
+          "end_date": "2026-11-27"
         }
       ]
     },
@@ -822,17 +602,17 @@
       "date": "2026-11-08",
       "commons_alert": false,
       "forecast_mm": 0.0,
-      "heavy_gate_mm": 10.35,
+      "heavy_gate_mm": 9.02,
       "gdacs_events": [
         {
           "event_id": 1104220,
           "event_type": "FL",
           "alert_level": "Green",
           "name": "Flood in Italy",
-          "latitude": 43.4587,
-          "longitude": 11.1389,
+          "latitude": 41.4929,
+          "longitude": 14.5907,
           "start_date": "2026-10-07",
-          "end_date": "2026-11-21"
+          "end_date": "2026-11-27"
         }
       ]
     },
@@ -842,17 +622,17 @@
       "date": "2026-11-09",
       "commons_alert": false,
       "forecast_mm": 0.0,
-      "heavy_gate_mm": 10.35,
+      "heavy_gate_mm": 9.02,
       "gdacs_events": [
         {
           "event_id": 1104220,
           "event_type": "FL",
           "alert_level": "Green",
           "name": "Flood in Italy",
-          "latitude": 43.4587,
-          "longitude": 11.1389,
+          "latitude": 41.4929,
+          "longitude": 14.5907,
           "start_date": "2026-10-07",
-          "end_date": "2026-11-21"
+          "end_date": "2026-11-27"
         }
       ]
     },
@@ -862,17 +642,17 @@
       "date": "2026-11-10",
       "commons_alert": false,
       "forecast_mm": 5.8,
-      "heavy_gate_mm": 10.35,
+      "heavy_gate_mm": 9.02,
       "gdacs_events": [
         {
           "event_id": 1104220,
           "event_type": "FL",
           "alert_level": "Green",
           "name": "Flood in Italy",
-          "latitude": 43.4587,
-          "longitude": 11.1389,
+          "latitude": 41.4929,
+          "longitude": 14.5907,
           "start_date": "2026-10-07",
-          "end_date": "2026-11-21"
+          "end_date": "2026-11-27"
         }
       ]
     },
@@ -882,17 +662,17 @@
       "date": "2026-11-11",
       "commons_alert": false,
       "forecast_mm": 0.7,
-      "heavy_gate_mm": 10.35,
+      "heavy_gate_mm": 9.02,
       "gdacs_events": [
         {
           "event_id": 1104220,
           "event_type": "FL",
           "alert_level": "Green",
           "name": "Flood in Italy",
-          "latitude": 43.4587,
-          "longitude": 11.1389,
+          "latitude": 41.4929,
+          "longitude": 14.5907,
           "start_date": "2026-10-07",
-          "end_date": "2026-11-21"
+          "end_date": "2026-11-27"
         }
       ]
     },
@@ -902,17 +682,157 @@
       "date": "2026-11-12",
       "commons_alert": false,
       "forecast_mm": 7.0,
-      "heavy_gate_mm": 10.35,
+      "heavy_gate_mm": 9.02,
       "gdacs_events": [
         {
           "event_id": 1104220,
           "event_type": "FL",
           "alert_level": "Green",
           "name": "Flood in Italy",
-          "latitude": 43.4587,
-          "longitude": 11.1389,
+          "latitude": 41.4929,
+          "longitude": 14.5907,
           "start_date": "2026-10-07",
-          "end_date": "2026-11-21"
+          "end_date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "point_id": "rome",
+      "name": "Rome",
+      "date": "2026-11-13",
+      "commons_alert": true,
+      "forecast_mm": 9.9,
+      "heavy_gate_mm": 9.02,
+      "gdacs_events": [
+        {
+          "event_id": 1104220,
+          "event_type": "FL",
+          "alert_level": "Green",
+          "name": "Flood in Italy",
+          "latitude": 41.4929,
+          "longitude": 14.5907,
+          "start_date": "2026-10-07",
+          "end_date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "point_id": "rome",
+      "name": "Rome",
+      "date": "2026-11-14",
+      "commons_alert": false,
+      "forecast_mm": 0.2,
+      "heavy_gate_mm": 9.02,
+      "gdacs_events": [
+        {
+          "event_id": 1104220,
+          "event_type": "FL",
+          "alert_level": "Green",
+          "name": "Flood in Italy",
+          "latitude": 41.4929,
+          "longitude": 14.5907,
+          "start_date": "2026-10-07",
+          "end_date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "point_id": "rome",
+      "name": "Rome",
+      "date": "2026-11-15",
+      "commons_alert": true,
+      "forecast_mm": 13.4,
+      "heavy_gate_mm": 9.02,
+      "gdacs_events": [
+        {
+          "event_id": 1104220,
+          "event_type": "FL",
+          "alert_level": "Green",
+          "name": "Flood in Italy",
+          "latitude": 41.4929,
+          "longitude": 14.5907,
+          "start_date": "2026-10-07",
+          "end_date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "point_id": "rome",
+      "name": "Rome",
+      "date": "2026-11-16",
+      "commons_alert": false,
+      "forecast_mm": 7.3,
+      "heavy_gate_mm": 9.02,
+      "gdacs_events": [
+        {
+          "event_id": 1104220,
+          "event_type": "FL",
+          "alert_level": "Green",
+          "name": "Flood in Italy",
+          "latitude": 41.4929,
+          "longitude": 14.5907,
+          "start_date": "2026-10-07",
+          "end_date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "point_id": "rome",
+      "name": "Rome",
+      "date": "2026-11-17",
+      "commons_alert": false,
+      "forecast_mm": 2.2,
+      "heavy_gate_mm": 9.02,
+      "gdacs_events": [
+        {
+          "event_id": 1104220,
+          "event_type": "FL",
+          "alert_level": "Green",
+          "name": "Flood in Italy",
+          "latitude": 41.4929,
+          "longitude": 14.5907,
+          "start_date": "2026-10-07",
+          "end_date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "point_id": "rome",
+      "name": "Rome",
+      "date": "2026-11-18",
+      "commons_alert": false,
+      "forecast_mm": 2.6,
+      "heavy_gate_mm": 9.02,
+      "gdacs_events": [
+        {
+          "event_id": 1104220,
+          "event_type": "FL",
+          "alert_level": "Green",
+          "name": "Flood in Italy",
+          "latitude": 41.4929,
+          "longitude": 14.5907,
+          "start_date": "2026-10-07",
+          "end_date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "point_id": "rome",
+      "name": "Rome",
+      "date": "2026-11-19",
+      "commons_alert": true,
+      "forecast_mm": 15.8,
+      "heavy_gate_mm": 9.02,
+      "gdacs_events": [
+        {
+          "event_id": 1104220,
+          "event_type": "FL",
+          "alert_level": "Green",
+          "name": "Flood in Italy",
+          "latitude": 41.4929,
+          "longitude": 14.5907,
+          "start_date": "2026-10-07",
+          "end_date": "2026-11-27"
         }
       ]
     }
@@ -921,7 +841,7 @@
     "id": "H22",
     "claim": "A public external disaster-alert stream can provide a useful independent benchmark for COMMONS attention changes.",
     "status": "insufficient",
-    "effect": "GDACS events 57; matched point-days 45; COMMONS overlap 0.0889",
+    "effect": "GDACS events 50; matched point-days 41; COMMONS overlap 0.3171",
     "product_update": "Keep GDACS as an external audit signal only. It is not a local official warning feed and must not control ALERT."
   },
   "official_warning_gap": {

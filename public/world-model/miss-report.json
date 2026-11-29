@@ -1,9 +1,9 @@
 {
   "schema_version": "0.1",
   "period": {
-    "start": "2026-09-13",
-    "end": "2026-11-12",
-    "holdout_start": "2026-10-23"
+    "start": "2026-09-20",
+    "end": "2026-11-19",
+    "holdout_start": "2026-10-30"
   },
   "verification": "daily ERA5 precipitation; 90th-percentile gate learned only from the earlier training segment",
   "requested_points": 30,
@@ -14,13 +14,13 @@
     "full_council_records": 5490,
     "full_council_ratio": 1.0
   },
-  "heavy_events": 55,
-  "alerts": 50,
-  "true_positives": 28,
-  "misses": 27,
+  "heavy_events": 73,
+  "alerts": 67,
+  "true_positives": 43,
+  "misses": 30,
   "near_threshold_misses": 5,
-  "deep_misses": 22,
-  "near_threshold_share": 0.1852,
+  "deep_misses": 25,
+  "near_threshold_share": 0.1667,
   "cases": [
     {
       "id": "houston-2026-11-11",
@@ -29,7 +29,7 @@
       "country": "United States",
       "date": "2026-11-11",
       "actual_mm": 32.3,
-      "heavy_gate_mm": 6.93,
+      "heavy_gate_mm": 3.96,
       "forecast_3d_mm": 0.0,
       "gate_ratio": 0.0,
       "miss_type": "deep",
@@ -67,9 +67,9 @@
       "country": "Ghana",
       "date": "2026-11-03",
       "actual_mm": 7.4,
-      "heavy_gate_mm": 6.64,
+      "heavy_gate_mm": 7.02,
       "forecast_3d_mm": 0.6,
-      "gate_ratio": 0.0904,
+      "gate_ratio": 0.0855,
       "miss_type": "deep",
       "revision_5d_to_3d_mm": 0.3,
       "relative_spread": 1.2703,
@@ -86,9 +86,9 @@
       "country": "United States",
       "date": "2026-11-06",
       "actual_mm": 21.4,
-      "heavy_gate_mm": 16.26,
+      "heavy_gate_mm": 15.16,
       "forecast_3d_mm": 1.6,
-      "gate_ratio": 0.0984,
+      "gate_ratio": 0.1055,
       "miss_type": "deep",
       "revision_5d_to_3d_mm": -4.1,
       "relative_spread": 2.4766,
@@ -96,25 +96,6 @@
         "ecmwf": 0.3,
         "gfs": 53.3,
         "icon": 1.6
-      }
-    },
-    {
-      "id": "chennai-2026-10-25",
-      "point_id": "chennai",
-      "name": "Chennai",
-      "country": "India",
-      "date": "2026-10-25",
-      "actual_mm": 19.6,
-      "heavy_gate_mm": 17.54,
-      "forecast_3d_mm": 1.8,
-      "gate_ratio": 0.1026,
-      "miss_type": "deep",
-      "revision_5d_to_3d_mm": 1.8,
-      "relative_spread": 0.6224,
-      "models": {
-        "ecmwf": 13.0,
-        "gfs": 0.8,
-        "icon": 1.8
       }
     },
     {
@@ -137,44 +118,6 @@
       }
     },
     {
-      "id": "accra-2026-10-27",
-      "point_id": "accra",
-      "name": "Accra",
-      "country": "Ghana",
-      "date": "2026-10-27",
-      "actual_mm": 10.4,
-      "heavy_gate_mm": 6.64,
-      "forecast_3d_mm": 1.0,
-      "gate_ratio": 0.1506,
-      "miss_type": "deep",
-      "revision_5d_to_3d_mm": 1.0,
-      "relative_spread": 1.3558,
-      "models": {
-        "ecmwf": 14.1,
-        "gfs": 0.0,
-        "icon": 1.0
-      }
-    },
-    {
-      "id": "houston-2026-10-31",
-      "point_id": "houston",
-      "name": "Houston",
-      "country": "United States",
-      "date": "2026-10-31",
-      "actual_mm": 20.1,
-      "heavy_gate_mm": 6.93,
-      "forecast_3d_mm": 1.2,
-      "gate_ratio": 0.1732,
-      "miss_type": "deep",
-      "revision_5d_to_3d_mm": -1.5,
-      "relative_spread": 0.3433,
-      "models": {
-        "ecmwf": 7.4,
-        "gfs": 0.5,
-        "icon": 1.2
-      }
-    },
-    {
       "id": "singapore-2026-11-06",
       "point_id": "singapore",
       "name": "Singapore",
@@ -194,15 +137,72 @@
       }
     },
     {
+      "id": "hanoi-2026-11-13",
+      "point_id": "hanoi",
+      "name": "Hanoi",
+      "country": "Vietnam",
+      "date": "2026-11-13",
+      "actual_mm": 4.9,
+      "heavy_gate_mm": 3.2,
+      "forecast_3d_mm": 0.8,
+      "gate_ratio": 0.25,
+      "miss_type": "deep",
+      "revision_5d_to_3d_mm": 0.5,
+      "relative_spread": 5.7347,
+      "models": {
+        "ecmwf": 28.1,
+        "gfs": 0.8,
+        "icon": 0.0
+      }
+    },
+    {
+      "id": "osaka-2026-11-15",
+      "point_id": "osaka",
+      "name": "Osaka",
+      "country": "Japan",
+      "date": "2026-11-15",
+      "actual_mm": 19.2,
+      "heavy_gate_mm": 15.97,
+      "forecast_3d_mm": 4.1,
+      "gate_ratio": 0.2567,
+      "miss_type": "deep",
+      "revision_5d_to_3d_mm": 2.5,
+      "relative_spread": 0.3333,
+      "models": {
+        "ecmwf": 4.1,
+        "gfs": 0.6,
+        "icon": 7.0
+      }
+    },
+    {
+      "id": "london-2026-11-19",
+      "point_id": "london",
+      "name": "London",
+      "country": "United Kingdom",
+      "date": "2026-11-19",
+      "actual_mm": 14.8,
+      "heavy_gate_mm": 8.08,
+      "forecast_3d_mm": 2.2,
+      "gate_ratio": 0.2723,
+      "miss_type": "deep",
+      "revision_5d_to_3d_mm": -4.1,
+      "relative_spread": 1.9392,
+      "models": {
+        "ecmwf": 2.2,
+        "gfs": 29.2,
+        "icon": 0.5
+      }
+    },
+    {
       "id": "miami-2026-11-03",
       "point_id": "miami",
       "name": "Miami",
       "country": "United States",
       "date": "2026-11-03",
       "actual_mm": 18.0,
-      "heavy_gate_mm": 15.87,
+      "heavy_gate_mm": 13.45,
       "forecast_3d_mm": 4.0,
-      "gate_ratio": 0.252,
+      "gate_ratio": 0.2974,
       "miss_type": "deep",
       "revision_5d_to_3d_mm": -0.4,
       "relative_spread": 0.1056,
@@ -213,15 +213,72 @@
       }
     },
     {
+      "id": "houston-2026-10-31",
+      "point_id": "houston",
+      "name": "Houston",
+      "country": "United States",
+      "date": "2026-10-31",
+      "actual_mm": 20.1,
+      "heavy_gate_mm": 3.96,
+      "forecast_3d_mm": 1.2,
+      "gate_ratio": 0.303,
+      "miss_type": "deep",
+      "revision_5d_to_3d_mm": -1.5,
+      "relative_spread": 0.3433,
+      "models": {
+        "ecmwf": 7.4,
+        "gfs": 0.5,
+        "icon": 1.2
+      }
+    },
+    {
+      "id": "dhaka-2026-11-19",
+      "point_id": "dhaka",
+      "name": "Dhaka",
+      "country": "Bangladesh",
+      "date": "2026-11-19",
+      "actual_mm": 33.6,
+      "heavy_gate_mm": 7.17,
+      "forecast_3d_mm": 2.2,
+      "gate_ratio": 0.3068,
+      "miss_type": "deep",
+      "revision_5d_to_3d_mm": -14.6,
+      "relative_spread": 0.1637,
+      "models": {
+        "ecmwf": 2.2,
+        "gfs": 0.0,
+        "icon": 5.5
+      }
+    },
+    {
+      "id": "brisbane-2026-11-15",
+      "point_id": "brisbane",
+      "name": "Brisbane",
+      "country": "Australia",
+      "date": "2026-11-15",
+      "actual_mm": 15.6,
+      "heavy_gate_mm": 12.37,
+      "forecast_3d_mm": 4.0,
+      "gate_ratio": 0.3234,
+      "miss_type": "deep",
+      "revision_5d_to_3d_mm": -12.8,
+      "relative_spread": 1.5705,
+      "models": {
+        "ecmwf": 4.0,
+        "gfs": 28.5,
+        "icon": 4.0
+      }
+    },
+    {
       "id": "osaka-2026-10-30",
       "point_id": "osaka",
       "name": "Osaka",
       "country": "Japan",
       "date": "2026-10-30",
       "actual_mm": 28.8,
-      "heavy_gate_mm": 15.3,
+      "heavy_gate_mm": 15.97,
       "forecast_3d_mm": 6.2,
-      "gate_ratio": 0.4052,
+      "gate_ratio": 0.3882,
       "miss_type": "deep",
       "revision_5d_to_3d_mm": 2.7,
       "relative_spread": 0.7604,
@@ -232,34 +289,15 @@
       }
     },
     {
-      "id": "warsaw-2026-11-10",
-      "point_id": "warsaw",
-      "name": "Warsaw",
-      "country": "Poland",
-      "date": "2026-11-10",
-      "actual_mm": 6.8,
-      "heavy_gate_mm": 5.39,
-      "forecast_3d_mm": 2.2,
-      "gate_ratio": 0.4082,
-      "miss_type": "deep",
-      "revision_5d_to_3d_mm": -0.3,
-      "relative_spread": 0.1618,
-      "models": {
-        "ecmwf": 3.3,
-        "gfs": 2.2,
-        "icon": 2.2
-      }
-    },
-    {
       "id": "buenos-aires-2026-10-30",
       "point_id": "buenos-aires",
       "name": "Buenos Aires",
       "country": "Argentina",
       "date": "2026-10-30",
       "actual_mm": 19.0,
-      "heavy_gate_mm": 12.07,
+      "heavy_gate_mm": 12.7,
       "forecast_3d_mm": 5.1,
-      "gate_ratio": 0.4225,
+      "gate_ratio": 0.4016,
       "miss_type": "deep",
       "revision_5d_to_3d_mm": 5.1,
       "relative_spread": 0.3526,
@@ -270,22 +308,22 @@
       }
     },
     {
-      "id": "nairobi-2026-10-28",
-      "point_id": "nairobi",
-      "name": "Nairobi",
-      "country": "Kenya",
-      "date": "2026-10-28",
-      "actual_mm": 2.2,
-      "heavy_gate_mm": 1.64,
-      "forecast_3d_mm": 0.7,
-      "gate_ratio": 0.4268,
+      "id": "warsaw-2026-11-10",
+      "point_id": "warsaw",
+      "name": "Warsaw",
+      "country": "Poland",
+      "date": "2026-11-10",
+      "actual_mm": 6.8,
+      "heavy_gate_mm": 5.32,
+      "forecast_3d_mm": 2.2,
+      "gate_ratio": 0.4135,
       "miss_type": "deep",
-      "revision_5d_to_3d_mm": -0.2,
-      "relative_spread": 1.9545,
+      "revision_5d_to_3d_mm": -0.3,
+      "relative_spread": 0.1618,
       "models": {
-        "ecmwf": 4.5,
-        "gfs": 0.2,
-        "icon": 0.7
+        "ecmwf": 3.3,
+        "gfs": 2.2,
+        "icon": 2.2
       }
     },
     {
@@ -295,9 +333,9 @@
       "country": "Ghana",
       "date": "2026-11-10",
       "actual_mm": 15.7,
-      "heavy_gate_mm": 6.64,
+      "heavy_gate_mm": 7.02,
       "forecast_3d_mm": 3.0,
-      "gate_ratio": 0.4518,
+      "gate_ratio": 0.4274,
       "miss_type": "deep",
       "revision_5d_to_3d_mm": 1.2,
       "relative_spread": 0.5287,
@@ -327,41 +365,22 @@
       }
     },
     {
-      "id": "buenos-aires-2026-10-23",
-      "point_id": "buenos-aires",
-      "name": "Buenos Aires",
-      "country": "Argentina",
-      "date": "2026-10-23",
-      "actual_mm": 23.4,
-      "heavy_gate_mm": 12.07,
-      "forecast_3d_mm": 6.8,
-      "gate_ratio": 0.5634,
+      "id": "singapore-2026-11-13",
+      "point_id": "singapore",
+      "name": "Singapore",
+      "country": "Singapore",
+      "date": "2026-11-13",
+      "actual_mm": 22.5,
+      "heavy_gate_mm": 15.84,
+      "forecast_3d_mm": 8.5,
+      "gate_ratio": 0.5366,
       "miss_type": "deep",
-      "revision_5d_to_3d_mm": -4.7,
-      "relative_spread": 0.265,
+      "revision_5d_to_3d_mm": 5.2,
+      "relative_spread": 0.56,
       "models": {
-        "ecmwf": 2.4,
-        "gfs": 8.6,
-        "icon": 6.8
-      }
-    },
-    {
-      "id": "london-2026-11-10",
-      "point_id": "london",
-      "name": "London",
-      "country": "United Kingdom",
-      "date": "2026-11-10",
-      "actual_mm": 6.3,
-      "heavy_gate_mm": 4.14,
-      "forecast_3d_mm": 2.5,
-      "gate_ratio": 0.6039,
-      "miss_type": "deep",
-      "revision_5d_to_3d_mm": 1.7,
-      "relative_spread": 0.9683,
-      "models": {
-        "ecmwf": 6.6,
-        "gfs": 2.5,
-        "icon": 0.5
+        "ecmwf": 16.2,
+        "gfs": 3.6,
+        "icon": 8.5
       }
     },
     {
@@ -384,22 +403,60 @@
       }
     },
     {
-      "id": "brisbane-2026-10-23",
-      "point_id": "brisbane",
-      "name": "Brisbane",
-      "country": "Australia",
-      "date": "2026-10-23",
-      "actual_mm": 13.0,
-      "heavy_gate_mm": 8.23,
-      "forecast_3d_mm": 5.3,
-      "gate_ratio": 0.644,
+      "id": "miami-2026-11-19",
+      "point_id": "miami",
+      "name": "Miami",
+      "country": "United States",
+      "date": "2026-11-19",
+      "actual_mm": 31.2,
+      "heavy_gate_mm": 13.45,
+      "forecast_3d_mm": 8.8,
+      "gate_ratio": 0.6543,
       "miss_type": "deep",
-      "revision_5d_to_3d_mm": -2.1,
-      "relative_spread": 0.4231,
+      "revision_5d_to_3d_mm": -8.1,
+      "relative_spread": 0.2436,
       "models": {
-        "ecmwf": 5.3,
-        "gfs": 3.8,
-        "icon": 9.3
+        "ecmwf": 2.5,
+        "gfs": 8.8,
+        "icon": 10.1
+      }
+    },
+    {
+      "id": "jakarta-2026-11-16",
+      "point_id": "jakarta",
+      "name": "Jakarta",
+      "country": "Indonesia",
+      "date": "2026-11-16",
+      "actual_mm": 9.1,
+      "heavy_gate_mm": 6.19,
+      "forecast_3d_mm": 4.3,
+      "gate_ratio": 0.6947,
+      "miss_type": "deep",
+      "revision_5d_to_3d_mm": -3.4,
+      "relative_spread": 1.1538,
+      "models": {
+        "ecmwf": 3.3,
+        "gfs": 4.3,
+        "icon": 13.8
+      }
+    },
+    {
+      "id": "jakarta-2026-11-10",
+      "point_id": "jakarta",
+      "name": "Jakarta",
+      "country": "Indonesia",
+      "date": "2026-11-10",
+      "actual_mm": 8.5,
+      "heavy_gate_mm": 6.19,
+      "forecast_3d_mm": 4.7,
+      "gate_ratio": 0.7593,
+      "miss_type": "deep",
+      "revision_5d_to_3d_mm": 1.6,
+      "relative_spread": 1.2588,
+      "models": {
+        "ecmwf": 4.7,
+        "gfs": 0.7,
+        "icon": 11.4
       }
     },
     {
@@ -409,9 +466,9 @@
       "country": "Italy",
       "date": "2026-11-12",
       "actual_mm": 14.5,
-      "heavy_gate_mm": 10.35,
+      "heavy_gate_mm": 9.02,
       "forecast_3d_mm": 7.0,
-      "gate_ratio": 0.6763,
+      "gate_ratio": 0.7761,
       "miss_type": "deep",
       "revision_5d_to_3d_mm": -19.8,
       "relative_spread": 0.8966,
@@ -422,41 +479,22 @@
       }
     },
     {
-      "id": "brisbane-2026-10-24",
-      "point_id": "brisbane",
-      "name": "Brisbane",
-      "country": "Australia",
-      "date": "2026-10-24",
-      "actual_mm": 42.4,
-      "heavy_gate_mm": 8.23,
-      "forecast_3d_mm": 6.2,
-      "gate_ratio": 0.7533,
+      "id": "singapore-2026-11-18",
+      "point_id": "singapore",
+      "name": "Singapore",
+      "country": "Singapore",
+      "date": "2026-11-18",
+      "actual_mm": 41.2,
+      "heavy_gate_mm": 15.84,
+      "forecast_3d_mm": 12.5,
+      "gate_ratio": 0.7891,
       "miss_type": "deep",
-      "revision_5d_to_3d_mm": -4.5,
-      "relative_spread": 0.2028,
+      "revision_5d_to_3d_mm": -0.2,
+      "relative_spread": 0.1626,
       "models": {
-        "ecmwf": 11.4,
-        "gfs": 6.2,
-        "icon": 2.8
-      }
-    },
-    {
-      "id": "jakarta-2026-10-26",
-      "point_id": "jakarta",
-      "name": "Jakarta",
-      "country": "Indonesia",
-      "date": "2026-10-26",
-      "actual_mm": 6.0,
-      "heavy_gate_mm": 5.02,
-      "forecast_3d_mm": 4.2,
-      "gate_ratio": 0.8367,
-      "miss_type": "near_threshold",
-      "revision_5d_to_3d_mm": 2.3,
-      "relative_spread": 0.0667,
-      "models": {
-        "ecmwf": 4.0,
-        "gfs": 4.4,
-        "icon": 4.2
+        "ecmwf": 12.5,
+        "gfs": 15.0,
+        "icon": 8.3
       }
     },
     {
@@ -479,60 +517,79 @@
       }
     },
     {
-      "id": "houston-2026-11-09",
-      "point_id": "houston",
-      "name": "Houston",
-      "country": "United States",
-      "date": "2026-11-09",
-      "actual_mm": 12.0,
-      "heavy_gate_mm": 6.93,
-      "forecast_3d_mm": 6.0,
-      "gate_ratio": 0.8658,
+      "id": "london-2026-11-17",
+      "point_id": "london",
+      "name": "London",
+      "country": "United Kingdom",
+      "date": "2026-11-17",
+      "actual_mm": 12.3,
+      "heavy_gate_mm": 8.08,
+      "forecast_3d_mm": 7.3,
+      "gate_ratio": 0.9035,
       "miss_type": "near_threshold",
-      "revision_5d_to_3d_mm": 3.2,
-      "relative_spread": 0.7583,
+      "revision_5d_to_3d_mm": -6.3,
+      "relative_spread": 1.5041,
       "models": {
-        "ecmwf": 6.0,
-        "gfs": 1.0,
-        "icon": 10.1
+        "ecmwf": 7.3,
+        "gfs": 24.6,
+        "icon": 6.1
       }
     },
     {
-      "id": "jakarta-2026-11-10",
-      "point_id": "jakarta",
-      "name": "Jakarta",
-      "country": "Indonesia",
-      "date": "2026-11-10",
-      "actual_mm": 8.5,
-      "heavy_gate_mm": 5.02,
-      "forecast_3d_mm": 4.7,
-      "gate_ratio": 0.9363,
+      "id": "brisbane-2026-11-16",
+      "point_id": "brisbane",
+      "name": "Brisbane",
+      "country": "Australia",
+      "date": "2026-11-16",
+      "actual_mm": 16.4,
+      "heavy_gate_mm": 12.37,
+      "forecast_3d_mm": 11.2,
+      "gate_ratio": 0.9054,
       "miss_type": "near_threshold",
-      "revision_5d_to_3d_mm": 1.6,
-      "relative_spread": 1.2588,
+      "revision_5d_to_3d_mm": -0.6,
+      "relative_spread": 0.9512,
       "models": {
-        "ecmwf": 4.7,
-        "gfs": 0.7,
-        "icon": 11.4
+        "ecmwf": 11.2,
+        "gfs": 4.1,
+        "icon": 19.7
       }
     },
     {
-      "id": "recife-2026-10-23",
-      "point_id": "recife",
-      "name": "Recife",
-      "country": "Brazil",
-      "date": "2026-10-23",
-      "actual_mm": 3.1,
-      "heavy_gate_mm": 2.51,
-      "forecast_3d_mm": 2.5,
-      "gate_ratio": 0.996,
+      "id": "singapore-2026-11-15",
+      "point_id": "singapore",
+      "name": "Singapore",
+      "country": "Singapore",
+      "date": "2026-11-15",
+      "actual_mm": 23.0,
+      "heavy_gate_mm": 15.84,
+      "forecast_3d_mm": 14.5,
+      "gate_ratio": 0.9154,
       "miss_type": "near_threshold",
-      "revision_5d_to_3d_mm": 0.3,
-      "relative_spread": 0.9677,
+      "revision_5d_to_3d_mm": 10.0,
+      "relative_spread": 0.2522,
       "models": {
-        "ecmwf": 4.4,
-        "gfs": 1.4,
-        "icon": 2.5
+        "ecmwf": 15.8,
+        "gfs": 10.0,
+        "icon": 14.5
+      }
+    },
+    {
+      "id": "berlin-2026-11-16",
+      "point_id": "berlin",
+      "name": "Berlin",
+      "country": "Germany",
+      "date": "2026-11-16",
+      "actual_mm": 3.3,
+      "heavy_gate_mm": 3.24,
+      "forecast_3d_mm": 3.2,
+      "gate_ratio": 0.9877,
+      "miss_type": "near_threshold",
+      "revision_5d_to_3d_mm": -0.2,
+      "relative_spread": 1.1212,
+      "models": {
+        "ecmwf": 3.9,
+        "gfs": 0.2,
+        "icon": 3.2
       }
     }
   ],
@@ -540,7 +597,7 @@
     "id": "H21",
     "claim": "Most strict-threshold heavy-event misses are near the decision boundary rather than deep misses.",
     "status": "not_supported",
-    "effect": "near 5; deep 22; near share 0.1852; misses 27",
+    "effect": "near 5; deep 25; near share 0.1667; misses 30",
     "product_update": "Misses are not mainly boundary cases. Audit deep misses for missing physical variables, model failure modes, and spatial context."
   },
   "limitations": [
