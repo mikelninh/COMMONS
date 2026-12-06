@@ -1,7 +1,7 @@
 {
   "schema_version": "0.1",
-  "generated_at": "2026-12-06T07:42:46.045104Z",
-  "previous_generated_at": "2026-12-05T20:36:52.147947Z",
+  "generated_at": "2026-12-06T20:38:25.237102Z",
+  "previous_generated_at": "2026-12-06T07:42:46.045104Z",
   "product": "COMMONS Morning Brief v1",
   "headline": "Nothing in the validated rainfall pilot needs your attention right now.",
   "close_message": "You are caught up.",
@@ -164,7 +164,7 @@
           },
           "infrastructure": null,
           "historical_consequence": {
-            "nearby_events": 0,
+            "nearby_events": 1,
             "consequential_events": 0,
             "examples": [],
             "source": "GDACS + EM-DAT where available",
