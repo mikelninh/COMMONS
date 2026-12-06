@@ -14,50 +14,50 @@
   "source_errors": [],
   "summary": {
     "paths": 201,
-    "persistent_cases": 45,
-    "one_off_cases": 32,
-    "reversal_cases": 77,
+    "persistent_cases": 44,
+    "one_off_cases": 31,
+    "reversal_cases": 80,
     "persistent_direction_accuracy": 1.0,
-    "persistent_error_improvement_rate": 0.8,
-    "one_off_direction_accuracy": 0.8462,
-    "one_off_error_improvement_rate": 0.6875,
-    "majority_revision_cases": 140,
-    "majority_direction_accuracy": 0.7143,
-    "majority_error_improvement_rate": 0.6643,
+    "persistent_error_improvement_rate": 0.7955,
+    "one_off_direction_accuracy": 0.88,
+    "one_off_error_improvement_rate": 0.7097,
+    "majority_revision_cases": 138,
+    "majority_direction_accuracy": 0.7174,
+    "majority_error_improvement_rate": 0.6739,
     "unanimous_revision_cases": 40,
     "unanimous_direction_accuracy": 0.925,
-    "no_majority_cases": 49,
+    "no_majority_cases": 50,
     "direction_accuracy_by_rain_regime": {
       "dry": {
         "samples": 13,
         "direction_accuracy": 0.8462
       },
       "moderate": {
-        "samples": 45,
-        "direction_accuracy": 0.8222
+        "samples": 46,
+        "direction_accuracy": 0.8043
       },
       "heavy": {
-        "samples": 82,
-        "direction_accuracy": 0.6341
+        "samples": 79,
+        "direction_accuracy": 0.6456
       }
     },
-    "high_spread_q75": 1.4286,
-    "all_3d_mae_mm": 9.372,
-    "high_spread_3d_mae_mm": 4.022
+    "high_spread_q75": 1.4432,
+    "all_3d_mae_mm": 9.366,
+    "high_spread_3d_mae_mm": 4.015
   },
   "hypotheses": [
     {
       "id": "H8",
       "claim": "A revision sustained across multiple lead checkpoints is more useful than a one-off late jump.",
       "status": "supported",
-      "effect": "persistent direction 100.0%, improvement 80.0%; one-off direction 84.6%, improvement 68.8%",
+      "effect": "persistent direction 100.0%, improvement 79.5%; one-off direction 88.0%, improvement 71.0%",
       "product_update": "Promote sustained multi-checkpoint revisions as a material-change signal."
     },
     {
       "id": "H9",
       "claim": "When at least 2 of 3 models revise in the same direction, that direction is useful for what-changed alerts.",
       "status": "supported",
-      "effect": "direction accuracy 71.4%; next-checkpoint error improved 66.4%",
+      "effect": "direction accuracy 71.7%; next-checkpoint error improved 67.4%",
       "product_update": "Surface \"2/3 models revised upward/downward\" as a directional change signal."
     }
   ],

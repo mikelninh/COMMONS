@@ -30,7 +30,7 @@
         },
         "20pct": {
           "review_count": 19,
-          "top_k_retention": 0.6316,
+          "top_k_retention": 0.6842,
           "full_catches": 4,
           "dropout_catches": 4,
           "catch_loss": 0
@@ -98,8 +98,8 @@
     }
   },
   "summary": {
-    "min_top_k_retention": 0.6316,
-    "mean_top_k_retention": 0.815,
+    "min_top_k_retention": 0.6842,
+    "mean_top_k_retention": 0.8208,
     "min_alert_agreement": 0.957,
     "max_heavy_event_catch_loss": 1
   },
@@ -107,7 +107,7 @@
     "id": "H19",
     "claim": "COMMONS attention ranking remains materially stable when any one forecast model is unavailable.",
     "status": "insufficient",
-    "effect": "min top-k retention 0.6316; min alert agreement 0.957; max heavy-event catch loss 1; n=93, heavy=4",
+    "effect": "min top-k retention 0.6842; min alert agreement 0.957; max heavy-event catch loss 1; n=93, heavy=4",
     "product_update": "Keep model-dropout behavior observational. Do not change production attention rules until the stress test has enough complete holdout events."
   },
   "limitations": [

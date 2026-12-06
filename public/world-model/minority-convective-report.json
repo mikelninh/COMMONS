@@ -1,105 +1,238 @@
 {
   "schema_version": "0.1",
   "source_period": {
-    "start": "2026-09-20",
-    "end": "2026-11-19",
-    "holdout_start": "2026-10-30"
+    "start": "2026-09-27",
+    "end": "2026-11-26",
+    "holdout_start": "2026-11-06"
   },
-  "split_date": "2026-11-07",
+  "split_date": "2026-11-14",
   "rain_evidence_health": {
-    "status": "healthy",
-    "affected_points": 16,
+    "status": "insufficient",
+    "affected_points": 19,
     "request_mode": "batched_multi_coordinate",
-    "forecast_requests_expected": 48,
-    "expected_forecast_bundles": 624,
-    "observed_forecast_bundles": 624,
-    "forecast_bundle_ratio": 1.0,
+    "forecast_requests_expected": 57,
+    "expected_forecast_bundles": 741,
+    "observed_forecast_bundles": 455,
+    "forecast_bundle_ratio": 0.614,
     "actual_point_ratio": 1.0
   },
   "convective_evidence_health": {
     "status": "insufficient",
-    "expected_point_provider_bundles": 48,
-    "observed_point_provider_bundles": 16,
+    "expected_point_provider_bundles": 57,
+    "observed_point_provider_bundles": 19,
     "bundle_ratio": 0.3333,
     "provider_coverage": {
       "ecmwf": 0,
-      "gfs": 16,
+      "gfs": 19,
       "icon": 0
     }
   },
   "source_errors": {
-    "rain": [],
+    "rain": [
+      {
+        "point_id": "accra",
+        "cell": "batched_spatial_cells",
+        "provider": "icon",
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "point_id": "istanbul",
+        "cell": "batched_spatial_cells",
+        "provider": "ecmwf",
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "point_id": "istanbul",
+        "cell": "batched_spatial_cells",
+        "provider": "gfs",
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "point_id": "istanbul",
+        "cell": "batched_spatial_cells",
+        "provider": "icon",
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "point_id": "london",
+        "cell": "batched_spatial_cells",
+        "provider": "ecmwf",
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "point_id": "london",
+        "cell": "batched_spatial_cells",
+        "provider": "gfs",
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "point_id": "london",
+        "cell": "batched_spatial_cells",
+        "provider": "icon",
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "point_id": "rome",
+        "cell": "batched_spatial_cells",
+        "provider": "ecmwf",
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "point_id": "rome",
+        "cell": "batched_spatial_cells",
+        "provider": "gfs",
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "point_id": "rome",
+        "cell": "batched_spatial_cells",
+        "provider": "icon",
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "point_id": "new-york",
+        "cell": "batched_spatial_cells",
+        "provider": "ecmwf",
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "point_id": "new-york",
+        "cell": "batched_spatial_cells",
+        "provider": "gfs",
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "point_id": "new-york",
+        "cell": "batched_spatial_cells",
+        "provider": "icon",
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "point_id": "miami",
+        "cell": "batched_spatial_cells",
+        "provider": "ecmwf",
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "point_id": "miami",
+        "cell": "batched_spatial_cells",
+        "provider": "icon",
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "point_id": "houston",
+        "cell": "batched_spatial_cells",
+        "provider": "ecmwf",
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "point_id": "houston",
+        "cell": "batched_spatial_cells",
+        "provider": "gfs",
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "point_id": "houston",
+        "cell": "batched_spatial_cells",
+        "provider": "icon",
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "point_id": "mexico-city",
+        "cell": "batched_spatial_cells",
+        "provider": "ecmwf",
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "point_id": "mexico-city",
+        "cell": "batched_spatial_cells",
+        "provider": "gfs",
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "point_id": "mexico-city",
+        "cell": "batched_spatial_cells",
+        "provider": "icon",
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "point_id": "miami",
+        "cell": "batched_spatial_cells",
+        "provider": "gfs",
+        "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      }
+    ],
     "convective": []
   },
   "h24": {
     "hypothesis": {
       "id": "H24",
       "claim": "A minority-model heavy-rain signal becomes trustworthy enough for a shadow rescue only when the same provider is spatially corroborated.",
-      "status": "not_supported",
-      "effect": "selected minority_p90_50km; test recovery 0.5833; extra false alerts 5.56/100; precision change -0.0298",
-      "product_update": "Do not give minority rainfall signals ranking authority yet; keep them inspectable context and continue learning provider/spatial reliability."
+      "status": "insufficient",
+      "effect": "selected minority_p90_50km; test recovery 0.5714; extra false alerts 10.1/100; precision change -0.1686",
+      "product_update": "Keep minority corroboration observational until evidence health and final-test misses are sufficient."
     },
     "development": {
       "selected_rule": "minority_p90_50km",
       "selection": {
         "metrics": {
-          "cases": 144,
-          "heavy_events": 43,
-          "alerts": 49,
-          "true_positives": 34,
-          "false_alerts": 15,
-          "precision": 0.6939,
-          "recall": 0.7907,
-          "false_alerts_per_100": 10.42,
-          "target_misses": 18,
+          "cases": 99,
+          "heavy_events": 47,
+          "alerts": 53,
+          "true_positives": 44,
+          "false_alerts": 9,
+          "precision": 0.8302,
+          "recall": 0.9362,
+          "false_alerts_per_100": 9.09,
+          "target_misses": 11,
           "target_misses_recovered": 9,
-          "target_recovery_rate": 0.5,
-          "rescue_only_reviews": 20,
-          "rescue_only_precision": 0.5
+          "target_recovery_rate": 0.8182,
+          "rescue_only_reviews": 21,
+          "rescue_only_precision": 0.7619
         },
         "comparison": {
-          "recall_change": 0.2326,
-          "precision_change": -0.1337,
-          "incremental_false_alerts_per_100": 6.95
+          "recall_change": 0.3405,
+          "precision_change": -0.0448,
+          "incremental_false_alerts_per_100": 5.05
         },
         "passes": false
       }
     },
     "test": {
       "baseline": {
-        "cases": 144,
-        "heavy_events": 59,
-        "alerts": 44,
-        "true_positives": 34,
-        "false_alerts": 10,
-        "precision": 0.7727,
-        "recall": 0.5763,
-        "false_alerts_per_100": 6.94,
-        "target_misses": 12,
+        "cases": 99,
+        "heavy_events": 42,
+        "alerts": 30,
+        "true_positives": 28,
+        "false_alerts": 2,
+        "precision": 0.9333,
+        "recall": 0.6667,
+        "false_alerts_per_100": 2.02,
+        "target_misses": 7,
         "target_misses_recovered": 0,
         "target_recovery_rate": 0.0,
         "rescue_only_reviews": 0,
         "rescue_only_precision": null
       },
       "selected": {
-        "cases": 144,
-        "heavy_events": 59,
-        "alerts": 70,
-        "true_positives": 52,
-        "false_alerts": 18,
-        "precision": 0.7429,
-        "recall": 0.8814,
-        "false_alerts_per_100": 12.5,
-        "target_misses": 12,
-        "target_misses_recovered": 7,
-        "target_recovery_rate": 0.5833,
-        "rescue_only_reviews": 26,
-        "rescue_only_precision": 0.6923
+        "cases": 99,
+        "heavy_events": 42,
+        "alerts": 51,
+        "true_positives": 39,
+        "false_alerts": 12,
+        "precision": 0.7647,
+        "recall": 0.9286,
+        "false_alerts_per_100": 12.12,
+        "target_misses": 7,
+        "target_misses_recovered": 4,
+        "target_recovery_rate": 0.5714,
+        "rescue_only_reviews": 21,
+        "rescue_only_precision": 0.5238
       },
       "comparison": {
-        "recall_change": 0.3051,
-        "precision_change": -0.0298,
-        "incremental_false_alerts_per_100": 5.56
+        "recall_change": 0.2619,
+        "precision_change": -0.1686,
+        "incremental_false_alerts_per_100": 10.1
       },
       "passes_guardrails": false
     }
@@ -109,7 +242,7 @@
       "id": "H25",
       "claim": "Archived convective instability and shower forecasts recover at least one third of rainfall-consensus-blind heavy events within the same scarcity guardrails.",
       "status": "insufficient",
-      "effect": "selected blind_showers_any50; blind test misses 2; recovery 0.5; extra false alerts 2.09/100; precision change -0.0435",
+      "effect": "selected blind_cape_council_q90; blind test misses 0; recovery None; extra false alerts 0.0/100; precision change 0.0",
       "product_update": "Convective blindness remains an open hypothesis; archived CAPE/showers coverage or blind-case count is not yet sufficient."
     },
     "development": {
@@ -119,98 +252,69 @@
         "cape_council_q75": null,
         "cape_council_q90": null
       },
-      "selected_rule": "blind_showers_any50",
+      "selected_rule": "blind_cape_council_q90",
       "selection": {
         "metrics": {
-          "cases": 144,
-          "heavy_events": 43,
-          "alerts": 33,
-          "true_positives": 26,
-          "false_alerts": 7,
-          "precision": 0.7879,
-          "recall": 0.6047,
-          "false_alerts_per_100": 4.86,
-          "target_misses": 6,
-          "target_misses_recovered": 2,
-          "target_recovery_rate": 0.3333,
-          "rescue_only_reviews": 4,
-          "rescue_only_precision": 0.5
+          "cases": 99,
+          "heavy_events": 47,
+          "alerts": 32,
+          "true_positives": 28,
+          "false_alerts": 4,
+          "precision": 0.875,
+          "recall": 0.5957,
+          "false_alerts_per_100": 4.04,
+          "target_misses": 0,
+          "target_misses_recovered": 0,
+          "target_recovery_rate": null,
+          "rescue_only_reviews": 0,
+          "rescue_only_precision": null
         },
         "comparison": {
-          "recall_change": 0.0466,
-          "precision_change": -0.0397,
-          "incremental_false_alerts_per_100": 1.39
+          "recall_change": 0.0,
+          "precision_change": 0.0,
+          "incremental_false_alerts_per_100": 0.0
         },
-        "passes": true
+        "passes": false
       }
     },
     "test": {
       "baseline": {
-        "cases": 144,
-        "heavy_events": 59,
-        "alerts": 44,
-        "true_positives": 34,
-        "false_alerts": 10,
-        "precision": 0.7727,
-        "recall": 0.5763,
-        "false_alerts_per_100": 6.94,
-        "target_misses": 2,
+        "cases": 99,
+        "heavy_events": 42,
+        "alerts": 30,
+        "true_positives": 28,
+        "false_alerts": 2,
+        "precision": 0.9333,
+        "recall": 0.6667,
+        "false_alerts_per_100": 2.02,
+        "target_misses": 0,
         "target_misses_recovered": 0,
-        "target_recovery_rate": 0.0,
+        "target_recovery_rate": null,
         "rescue_only_reviews": 0,
         "rescue_only_precision": null
       },
       "selected": {
-        "cases": 144,
-        "heavy_events": 59,
-        "alerts": 48,
-        "true_positives": 35,
-        "false_alerts": 13,
-        "precision": 0.7292,
-        "recall": 0.5932,
-        "false_alerts_per_100": 9.03,
-        "target_misses": 2,
-        "target_misses_recovered": 1,
-        "target_recovery_rate": 0.5,
-        "rescue_only_reviews": 4,
-        "rescue_only_precision": 0.25
+        "cases": 99,
+        "heavy_events": 42,
+        "alerts": 30,
+        "true_positives": 28,
+        "false_alerts": 2,
+        "precision": 0.9333,
+        "recall": 0.6667,
+        "false_alerts_per_100": 2.02,
+        "target_misses": 0,
+        "target_misses_recovered": 0,
+        "target_recovery_rate": null,
+        "rescue_only_reviews": 0,
+        "rescue_only_precision": null
       },
       "comparison": {
-        "recall_change": 0.0169,
-        "precision_change": -0.0435,
-        "incremental_false_alerts_per_100": 2.09
+        "recall_change": 0.0,
+        "precision_change": 0.0,
+        "incremental_false_alerts_per_100": 0.0
       },
-      "passes_guardrails": true,
-      "blind_examples": [
-        {
-          "point_id": "mexico-city",
-          "decision_date": "2026-11-09",
-          "observed_peak_mm": 22.7,
-          "heavy_gate_mm": 11.81,
-          "baseline_score": 0.4742,
-          "convective": {
-            "cape_council_max": null,
-            "cape_any_max": null,
-            "showers_council_ratio": 0.27942421676545304,
-            "showers_any_ratio": 0.3810330228619814
-          },
-          "selected_rule_fired": false
-        },
-        {
-          "point_id": "mexico-city",
-          "decision_date": "2026-11-10",
-          "observed_peak_mm": 22.7,
-          "heavy_gate_mm": 11.81,
-          "baseline_score": 0.4826,
-          "convective": {
-            "cape_council_max": null,
-            "cape_any_max": null,
-            "showers_council_ratio": 0.27942421676545304,
-            "showers_any_ratio": 0.5080440304826417
-          },
-          "selected_rule_fired": true
-        }
-      ]
+      "passes_guardrails": false,
+      "blind_examples": []
     }
   },
   "guardrails": {
