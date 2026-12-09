@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T18:25:09Z",
+  "generated_at": "2026-12-09T05:44:31Z",
   "status": "recorded",
-  "sample_count": 259,
+  "sample_count": 260,
   "history_basis": "Direct Pulse snapshots accumulate every three hours; weather and air anomaly baselines use the previous 48 model-hours until the tape is deep enough.",
   "headline": {
     "level": "watch",
@@ -15,12 +15,12 @@
       "label": "PM2.5",
       "unit": "µg/m³",
       "digits": 1,
-      "previous": 7.3,
-      "current": 15.9,
-      "delta": 8.6,
-      "percent": 117.8,
-      "direction": "up",
-      "salience": 4.778,
+      "previous": 15.9,
+      "current": 12.2,
+      "delta": -3.7,
+      "percent": -23.3,
+      "direction": "down",
+      "salience": 2.056,
       "basis": "since the previous Pulse snapshot"
     },
     {
@@ -28,12 +28,12 @@
       "label": "Temperature",
       "unit": "°C",
       "digits": 1,
-      "previous": 4.4,
-      "current": 2.7,
-      "delta": -1.7,
-      "percent": -38.6,
-      "direction": "down",
-      "salience": 0.85,
+      "previous": 2.7,
+      "current": 2.8,
+      "delta": 0.1,
+      "percent": 3.7,
+      "direction": "up",
+      "salience": 0.05,
       "basis": "since the previous Pulse snapshot"
     },
     {
@@ -41,12 +41,12 @@
       "label": "Spree / river",
       "unit": "m³/s",
       "digits": 2,
-      "previous": 0.41,
+      "previous": 0.51,
       "current": 0.51,
-      "delta": 0.1,
-      "percent": 24.4,
-      "direction": "up",
-      "salience": 0.1,
+      "delta": 0.0,
+      "percent": 0.0,
+      "direction": "flat",
+      "salience": 0.0,
       "basis": "since the previous Pulse snapshot"
     }
   ],
@@ -76,42 +76,42 @@
   "signals": {
     "temperature_2m": {
       "label": "Temperature",
-      "value": 2.7,
+      "value": 2.8,
       "unit": "°C",
       "source": "Open-Meteo weather model",
       "anomaly": {
         "label": "usual",
-        "score": 0.593,
+        "score": 0.405,
         "n": 48,
-        "baseline": 1.25,
+        "baseline": 1.9,
         "baseline_scope": "previous 48 model-hours"
       },
       "forecast": {
         "hours": 12,
-        "value": 3.2,
+        "value": 5.5,
         "unit": "°C",
         "source": "Open-Meteo",
-        "target_at": "2026-12-09T06:00"
+        "target_at": "2026-12-09T18:00"
       }
     },
     "pm2_5": {
       "label": "PM2.5",
-      "value": 15.9,
+      "value": 12.2,
       "unit": "µg/m³",
       "source": "CAMS via Open-Meteo · modeled",
       "anomaly": {
         "label": "usual",
-        "score": -0.031,
+        "score": -0.189,
         "n": 48,
-        "baseline": 16.15,
+        "baseline": 13.35,
         "baseline_scope": "previous 48 model-hours"
       },
       "forecast": {
         "hours": 12,
-        "value": 10.6,
+        "value": 11.5,
         "unit": "µg/m³",
         "source": "CAMS",
-        "target_at": "2026-12-09T06:00"
+        "target_at": "2026-12-09T18:00"
       }
     },
     "river_discharge": {
@@ -135,7 +135,7 @@
       "anomaly": {
         "label": "learning",
         "score": null,
-        "n": 31,
+        "n": 30,
         "baseline": null,
         "baseline_scope": "recorded Pulse snapshots"
       }
