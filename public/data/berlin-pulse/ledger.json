@@ -8166,6 +8166,32 @@
       "candidate_source": "CAMS via Open-Meteo 12h forecast",
       "baseline_source": "persistence",
       "status": "pending"
+    },
+    {
+      "id": "temperature_2m:2026-12-16T17:13:54Z",
+      "issued_at": "2026-12-16T17:13:54Z",
+      "target_at": "2026-12-17T05:00Z",
+      "horizon_hours": 11.8,
+      "metric": "temperature_2m",
+      "unit": "°C",
+      "candidate": 3.9,
+      "baseline": 9.1,
+      "candidate_source": "Open-Meteo 12h forecast",
+      "baseline_source": "persistence",
+      "status": "pending"
+    },
+    {
+      "id": "pm2_5:2026-12-16T17:13:54Z",
+      "issued_at": "2026-12-16T17:13:54Z",
+      "target_at": "2026-12-17T05:00Z",
+      "horizon_hours": 11.8,
+      "metric": "pm2_5",
+      "unit": "µg/m³",
+      "candidate": 11.5,
+      "baseline": 9.9,
+      "candidate_source": "CAMS via Open-Meteo 12h forecast",
+      "baseline_source": "persistence",
+      "status": "pending"
     }
   ]
 }
