@@ -1,6 +1,6 @@
 {
   "schema_version": "0.1",
-  "updated_at": "2026-12-16T21:09:57.488437Z",
+  "updated_at": "2026-12-17T06:00:08.042510Z",
   "observations": [
     {
       "observation_id": "manila|2026-09-20T19:54:40.421641Z|2026-09-22",
@@ -12684,9 +12684,11 @@
       "gate_ratio": 0.0,
       "latitude": 14.6,
       "longitude": 120.98,
-      "verification_status": "pending",
-      "classification": null,
-      "actual_daily_mm": null
+      "verification_status": "verified",
+      "classification": "correct_quiet",
+      "actual_daily_mm": 0.0,
+      "observed_heavy_event": false,
+      "verified_at": "2026-12-17T06:00:07.519083Z"
     },
     {
       "observation_id": "delhi|2026-12-10T03:13:48.471251Z|2026-12-10",
@@ -12701,9 +12703,11 @@
       "gate_ratio": 0.0,
       "latitude": 28.61,
       "longitude": 77.21,
-      "verification_status": "pending",
-      "classification": null,
-      "actual_daily_mm": null
+      "verification_status": "verified",
+      "classification": "correct_quiet",
+      "actual_daily_mm": 0.0,
+      "observed_heavy_event": false,
+      "verified_at": "2026-12-17T06:00:08.042360Z"
     },
     {
       "observation_id": "nuwakot|2026-12-10T22:57:00.985328Z|2026-12-12",
@@ -12752,9 +12756,11 @@
       "gate_ratio": 0.0,
       "latitude": 14.6,
       "longitude": 120.98,
-      "verification_status": "pending",
-      "classification": null,
-      "actual_daily_mm": null
+      "verification_status": "verified",
+      "classification": "correct_quiet",
+      "actual_daily_mm": 0.0,
+      "observed_heavy_event": false,
+      "verified_at": "2026-12-17T06:00:08.042367Z"
     },
     {
       "observation_id": "nuwakot|2026-12-11T15:16:46.272449Z|2026-12-13",
@@ -13155,6 +13161,57 @@
       "country": "India",
       "state": "quiet",
       "forecast_peak_date": "2026-12-16",
+      "forecast_peak_daily_mm": 0.0,
+      "heavy_rain_gate_mm": 17.4,
+      "gate_ratio": 0.0,
+      "latitude": 28.61,
+      "longitude": 77.21,
+      "verification_status": "pending",
+      "classification": null,
+      "actual_daily_mm": null
+    },
+    {
+      "observation_id": "manila|2026-12-17T06:00:00.570454Z|2026-12-17",
+      "generated_at": "2026-12-17T06:00:00.570454Z",
+      "point_id": "manila",
+      "name": "Manila",
+      "country": "Philippines",
+      "state": "quiet",
+      "forecast_peak_date": "2026-12-17",
+      "forecast_peak_daily_mm": 0.2,
+      "heavy_rain_gate_mm": 29.76,
+      "gate_ratio": 0.0067,
+      "latitude": 14.6,
+      "longitude": 120.98,
+      "verification_status": "pending",
+      "classification": null,
+      "actual_daily_mm": null
+    },
+    {
+      "observation_id": "nuwakot|2026-12-17T06:00:00.570454Z|2026-12-17",
+      "generated_at": "2026-12-17T06:00:00.570454Z",
+      "point_id": "nuwakot",
+      "name": "Nuwakot",
+      "country": "Nepal",
+      "state": "quiet",
+      "forecast_peak_date": "2026-12-17",
+      "forecast_peak_daily_mm": 0.1,
+      "heavy_rain_gate_mm": 49.18,
+      "gate_ratio": 0.002,
+      "latitude": 27.95,
+      "longitude": 85.18,
+      "verification_status": "pending",
+      "classification": null,
+      "actual_daily_mm": null
+    },
+    {
+      "observation_id": "delhi|2026-12-17T06:00:00.570454Z|2026-12-17",
+      "generated_at": "2026-12-17T06:00:00.570454Z",
+      "point_id": "delhi",
+      "name": "Delhi",
+      "country": "India",
+      "state": "quiet",
+      "forecast_peak_date": "2026-12-17",
       "forecast_peak_daily_mm": 0.0,
       "heavy_rain_gate_mm": 17.4,
       "gate_ratio": 0.0,
@@ -14210,15 +14267,25 @@
       "actual_daily_mm": 0.0,
       "source": "ERA5 via Open-Meteo",
       "verified_at": "2026-12-16T08:39:55.281296Z"
+    },
+    "manila|2026-12-10": {
+      "actual_daily_mm": 0.0,
+      "source": "ERA5 via Open-Meteo",
+      "verified_at": "2026-12-17T06:00:07.519067Z"
+    },
+    "delhi|2026-12-10": {
+      "actual_daily_mm": 0.0,
+      "source": "ERA5 via Open-Meteo",
+      "verified_at": "2026-12-17T06:00:08.042347Z"
     }
   },
   "source_errors": [],
   "summary": {
-    "total_observations": 696,
+    "total_observations": 699,
     "pending": 31,
-    "verified": 665,
+    "verified": 668,
     "classifications": {
-      "correct_quiet": 651,
+      "correct_quiet": 654,
       "quiet_miss": 6,
       "priority_no_event": 5,
       "false_alert": 3
