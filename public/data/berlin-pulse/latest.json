@@ -1,26 +1,39 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T21:17:21Z",
+  "generated_at": "2026-12-20T04:59:25Z",
   "status": "recorded",
-  "sample_count": 283,
+  "sample_count": 284,
   "history_basis": "Direct Pulse snapshots accumulate every three hours; weather and air anomaly baselines use the previous 48 model-hours until the tape is deep enough.",
   "headline": {
-    "level": "usual",
-    "title": "Nothing unusual is shouting right now.",
-    "explanation": "All scored signals are inside their recent baselines. Quiet is a result too."
+    "level": "watch",
+    "title": "Transit movement is unusually quiet for the tape.",
+    "explanation": "Transit movement is below a recent median baseline (robust z -2.1, n=27)."
   },
   "changes": [
+    {
+      "metric": "transit_vehicles",
+      "label": "Transit movement",
+      "unit": "vehicles",
+      "digits": 0,
+      "previous": 600.0,
+      "current": 318.0,
+      "delta": -282.0,
+      "percent": -47.0,
+      "direction": "down",
+      "salience": 282.0,
+      "basis": "since the previous Pulse snapshot"
+    },
     {
       "metric": "pm2_5",
       "label": "PM2.5",
       "unit": "µg/m³",
       "digits": 1,
-      "previous": 18.5,
-      "current": 15.6,
-      "delta": -2.9,
-      "percent": -15.7,
+      "previous": 15.6,
+      "current": 10.4,
+      "delta": -5.2,
+      "percent": -33.3,
       "direction": "down",
-      "salience": 1.526,
+      "salience": 2.737,
       "basis": "since the previous Pulse snapshot"
     },
     {
@@ -28,12 +41,12 @@
       "label": "Temperature",
       "unit": "°C",
       "digits": 1,
-      "previous": 6.2,
-      "current": 5.3,
-      "delta": -0.9,
-      "percent": -14.5,
+      "previous": 5.3,
+      "current": 4.8,
+      "delta": -0.5,
+      "percent": -9.4,
       "direction": "down",
-      "salience": 0.474,
+      "salience": 0.263,
       "basis": "since the previous Pulse snapshot"
     },
     {
@@ -43,19 +56,6 @@
       "digits": 2,
       "previous": 0.13,
       "current": 0.13,
-      "delta": 0.0,
-      "percent": 0.0,
-      "direction": "flat",
-      "salience": 0.0,
-      "basis": "since the previous Pulse snapshot"
-    },
-    {
-      "metric": "transit_vehicles",
-      "label": "Transit movement",
-      "unit": "vehicles",
-      "digits": 0,
-      "previous": 600.0,
-      "current": 600.0,
       "delta": 0.0,
       "percent": 0.0,
       "direction": "flat",
@@ -89,42 +89,42 @@
   "signals": {
     "temperature_2m": {
       "label": "Temperature",
-      "value": 5.3,
+      "value": 4.8,
       "unit": "°C",
       "source": "Open-Meteo weather model",
       "anomaly": {
         "label": "usual",
-        "score": 0.07,
+        "score": -0.142,
         "n": 48,
-        "baseline": 5.15,
+        "baseline": 5.0,
         "baseline_scope": "previous 48 model-hours"
       },
       "forecast": {
         "hours": 12,
-        "value": 4.1,
+        "value": 6.0,
         "unit": "°C",
         "source": "Open-Meteo",
-        "target_at": "2026-12-20T09:00"
+        "target_at": "2026-12-20T17:00"
       }
     },
     "pm2_5": {
       "label": "PM2.5",
-      "value": 15.6,
+      "value": 10.4,
       "unit": "µg/m³",
       "source": "CAMS via Open-Meteo · modeled",
       "anomaly": {
-        "label": "usual",
-        "score": -0.492,
+        "label": "watch",
+        "score": -1.681,
         "n": 48,
         "baseline": 17.75,
         "baseline_scope": "previous 48 model-hours"
       },
       "forecast": {
         "hours": 12,
-        "value": 14.7,
+        "value": 23.4,
         "unit": "µg/m³",
         "source": "CAMS",
-        "target_at": "2026-12-20T09:00"
+        "target_at": "2026-12-20T17:00"
       }
     },
     "river_discharge": {
@@ -134,20 +134,20 @@
       "source": "GloFAS via Open-Meteo · modeled fallback",
       "anomaly": {
         "label": "usual",
-        "score": -1.326,
+        "score": -1.259,
         "n": 40,
-        "baseline": 0.415,
+        "baseline": 0.41,
         "baseline_scope": "recent water series"
       }
     },
     "transit_vehicles": {
       "label": "Transit movement",
-      "value": 600.0,
+      "value": 318.0,
       "unit": "vehicles",
       "source": "VBB realtime radar",
       "anomaly": {
-        "label": "usual",
-        "score": 0.0,
+        "label": "watch",
+        "score": -2.129,
         "n": 27,
         "baseline": 600.0,
         "baseline_scope": "recorded Pulse snapshots"
@@ -155,10 +155,10 @@
     }
   },
   "forecast_score": {
-    "resolved": 133,
-    "candidate_mae": 0.7782,
-    "baseline_mae": 3.5173,
-    "candidate_better_rate": 0.8571
+    "resolved": 135,
+    "candidate_mae": 0.7733,
+    "baseline_mae": 3.5356,
+    "candidate_better_rate": 0.8593
   },
   "source_health": {
     "weather": "ready",
@@ -168,11 +168,11 @@
     "water": "modeled fallback"
   },
   "transit_modes": {
-    "bus": 365,
-    "tram": 119,
-    "subway": 83,
-    "train": 30,
-    "other": 3
+    "bus": 152,
+    "tram": 43,
+    "subway": 40,
+    "train": 77,
+    "other": 6
   },
   "principle": "Missing evidence stays missing. Forecast skill is compared with persistence before trust is earned."
 }
