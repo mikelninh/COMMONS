@@ -1,8 +1,8 @@
 {
   "schema_version": "0.1",
   "period": {
-    "start": "2026-10-04",
-    "end": "2026-12-03"
+    "start": "2026-10-11",
+    "end": "2026-12-10"
   },
   "lead_days": 3,
   "requested_points": 30,
@@ -21,10 +21,10 @@
       "name": "Accra",
       "country": "Ghana",
       "samples": 61,
-      "heavy_samples": 5,
-      "council_mae_mm": 2.427,
-      "average_model_mae_mm": 2.813,
-      "improvement_pct": 13.7,
+      "heavy_samples": 4,
+      "council_mae_mm": 2.054,
+      "average_model_mae_mm": 2.445,
+      "improvement_pct": 16.0,
       "council_better": true
     },
     {
@@ -33,9 +33,9 @@
       "country": "New Zealand",
       "samples": 61,
       "heavy_samples": 6,
-      "council_mae_mm": 1.874,
-      "average_model_mae_mm": 2.035,
-      "improvement_pct": 7.9,
+      "council_mae_mm": 1.901,
+      "average_model_mae_mm": 2.095,
+      "improvement_pct": 9.2,
       "council_better": true
     },
     {
@@ -43,10 +43,10 @@
       "name": "Bangkok",
       "country": "Thailand",
       "samples": 61,
-      "heavy_samples": 8,
-      "council_mae_mm": 3.024,
-      "average_model_mae_mm": 4.197,
-      "improvement_pct": 28.0,
+      "heavy_samples": 5,
+      "council_mae_mm": 2.937,
+      "average_model_mae_mm": 3.894,
+      "improvement_pct": 24.6,
       "council_better": true
     },
     {
@@ -54,10 +54,10 @@
       "name": "Berlin",
       "country": "Germany",
       "samples": 61,
-      "heavy_samples": 1,
-      "council_mae_mm": 0.363,
-      "average_model_mae_mm": 0.77,
-      "improvement_pct": 52.9,
+      "heavy_samples": 3,
+      "council_mae_mm": 0.483,
+      "average_model_mae_mm": 0.874,
+      "improvement_pct": 44.7,
       "council_better": true
     },
     {
@@ -65,9 +65,9 @@
       "name": "Brisbane",
       "country": "Australia",
       "samples": 61,
-      "heavy_samples": 11,
-      "council_mae_mm": 3.61,
-      "average_model_mae_mm": 4.426,
+      "heavy_samples": 12,
+      "council_mae_mm": 3.64,
+      "average_model_mae_mm": 4.462,
       "improvement_pct": 18.4,
       "council_better": true
     },
@@ -77,9 +77,9 @@
       "country": "Argentina",
       "samples": 61,
       "heavy_samples": 5,
-      "council_mae_mm": 1.805,
-      "average_model_mae_mm": 2.422,
-      "improvement_pct": 25.5,
+      "council_mae_mm": 1.445,
+      "average_model_mae_mm": 2.142,
+      "improvement_pct": 32.5,
       "council_better": true
     },
     {
@@ -88,9 +88,9 @@
       "country": "Egypt",
       "samples": 61,
       "heavy_samples": 0,
-      "council_mae_mm": 0.008,
-      "average_model_mae_mm": 0.028,
-      "improvement_pct": 72.7,
+      "council_mae_mm": 0.018,
+      "average_model_mae_mm": 0.041,
+      "improvement_pct": 56.8,
       "council_better": true
     },
     {
@@ -99,9 +99,9 @@
       "country": "South Africa",
       "samples": 61,
       "heavy_samples": 0,
-      "council_mae_mm": 0.211,
+      "council_mae_mm": 0.22,
       "average_model_mae_mm": 0.423,
-      "improvement_pct": 50.0,
+      "improvement_pct": 48.1,
       "council_better": true
     },
     {
@@ -110,9 +110,9 @@
       "country": "India",
       "samples": 61,
       "heavy_samples": 14,
-      "council_mae_mm": 3.086,
-      "average_model_mae_mm": 4.606,
-      "improvement_pct": 33.0,
+      "council_mae_mm": 3.024,
+      "average_model_mae_mm": 4.484,
+      "improvement_pct": 32.6,
       "council_better": true
     },
     {
@@ -121,9 +121,9 @@
       "country": "India",
       "samples": 61,
       "heavy_samples": 1,
-      "council_mae_mm": 0.462,
-      "average_model_mae_mm": 0.481,
-      "improvement_pct": 3.9,
+      "council_mae_mm": 0.448,
+      "average_model_mae_mm": 0.458,
+      "improvement_pct": 2.2,
       "council_better": true
     },
     {
@@ -132,9 +132,9 @@
       "country": "Bangladesh",
       "samples": 61,
       "heavy_samples": 3,
-      "council_mae_mm": 1.699,
-      "average_model_mae_mm": 2.003,
-      "improvement_pct": 15.2,
+      "council_mae_mm": 1.527,
+      "average_model_mae_mm": 1.593,
+      "improvement_pct": 4.1,
       "council_better": true
     },
     {
@@ -142,10 +142,10 @@
       "name": "Hanoi",
       "country": "Vietnam",
       "samples": 61,
-      "heavy_samples": 4,
-      "council_mae_mm": 1.386,
-      "average_model_mae_mm": 2.655,
-      "improvement_pct": 47.8,
+      "heavy_samples": 3,
+      "council_mae_mm": 1.245,
+      "average_model_mae_mm": 1.922,
+      "improvement_pct": 35.2,
       "council_better": true
     },
     {
@@ -154,9 +154,9 @@
       "country": "United States",
       "samples": 61,
       "heavy_samples": 5,
-      "council_mae_mm": 2.134,
-      "average_model_mae_mm": 2.583,
-      "improvement_pct": 17.4,
+      "council_mae_mm": 2.056,
+      "average_model_mae_mm": 2.694,
+      "improvement_pct": 23.7,
       "council_better": true
     },
     {
@@ -164,10 +164,10 @@
       "name": "Istanbul",
       "country": "T\u00fcrkiye",
       "samples": 61,
-      "heavy_samples": 13,
-      "council_mae_mm": 2.837,
-      "average_model_mae_mm": 3.189,
-      "improvement_pct": 11.1,
+      "heavy_samples": 14,
+      "council_mae_mm": 3.247,
+      "average_model_mae_mm": 3.581,
+      "improvement_pct": 9.3,
       "council_better": true
     },
     {
@@ -175,10 +175,10 @@
       "name": "Jakarta",
       "country": "Indonesia",
       "samples": 61,
-      "heavy_samples": 8,
-      "council_mae_mm": 3.457,
-      "average_model_mae_mm": 4.459,
-      "improvement_pct": 22.5,
+      "heavy_samples": 10,
+      "council_mae_mm": 3.822,
+      "average_model_mae_mm": 4.968,
+      "improvement_pct": 23.1,
       "council_better": true
     },
     {
@@ -187,9 +187,9 @@
       "country": "Nigeria",
       "samples": 61,
       "heavy_samples": 2,
-      "council_mae_mm": 2.05,
-      "average_model_mae_mm": 2.426,
-      "improvement_pct": 15.5,
+      "council_mae_mm": 1.915,
+      "average_model_mae_mm": 2.124,
+      "improvement_pct": 9.9,
       "council_better": true
     },
     {
@@ -198,9 +198,9 @@
       "country": "United Kingdom",
       "samples": 61,
       "heavy_samples": 5,
-      "council_mae_mm": 1.428,
-      "average_model_mae_mm": 1.898,
-      "improvement_pct": 24.8,
+      "council_mae_mm": 1.41,
+      "average_model_mae_mm": 1.827,
+      "improvement_pct": 22.8,
       "council_better": true
     },
     {
@@ -209,9 +209,9 @@
       "country": "Philippines",
       "samples": 61,
       "heavy_samples": 3,
-      "council_mae_mm": 1.964,
-      "average_model_mae_mm": 2.373,
-      "improvement_pct": 17.2,
+      "council_mae_mm": 1.527,
+      "average_model_mae_mm": 1.847,
+      "improvement_pct": 17.3,
       "council_better": true
     },
     {
@@ -219,10 +219,10 @@
       "name": "Mexico City",
       "country": "Mexico",
       "samples": 61,
-      "heavy_samples": 8,
-      "council_mae_mm": 2.701,
-      "average_model_mae_mm": 3.201,
-      "improvement_pct": 15.6,
+      "heavy_samples": 4,
+      "council_mae_mm": 2.051,
+      "average_model_mae_mm": 2.41,
+      "improvement_pct": 14.9,
       "council_better": true
     },
     {
@@ -231,9 +231,9 @@
       "country": "United States",
       "samples": 61,
       "heavy_samples": 8,
-      "council_mae_mm": 5.354,
-      "average_model_mae_mm": 6.164,
-      "improvement_pct": 13.1,
+      "council_mae_mm": 5.148,
+      "average_model_mae_mm": 5.862,
+      "improvement_pct": 12.2,
       "council_better": true
     },
     {
@@ -243,8 +243,8 @@
       "samples": 61,
       "heavy_samples": 0,
       "council_mae_mm": 0.067,
-      "average_model_mae_mm": 0.12,
-      "improvement_pct": 44.2,
+      "average_model_mae_mm": 0.115,
+      "improvement_pct": 41.7,
       "council_better": true
     },
     {
@@ -252,10 +252,10 @@
       "name": "Nairobi",
       "country": "Kenya",
       "samples": 61,
-      "heavy_samples": 0,
-      "council_mae_mm": 1.111,
-      "average_model_mae_mm": 2.239,
-      "improvement_pct": 50.4,
+      "heavy_samples": 1,
+      "council_mae_mm": 1.172,
+      "average_model_mae_mm": 2.066,
+      "improvement_pct": 43.3,
       "council_better": true
     },
     {
@@ -263,10 +263,10 @@
       "name": "New York",
       "country": "United States",
       "samples": 61,
-      "heavy_samples": 4,
-      "council_mae_mm": 2.117,
-      "average_model_mae_mm": 2.601,
-      "improvement_pct": 18.6,
+      "heavy_samples": 5,
+      "council_mae_mm": 2.127,
+      "average_model_mae_mm": 2.712,
+      "improvement_pct": 21.6,
       "council_better": true
     },
     {
@@ -275,9 +275,9 @@
       "country": "Niger",
       "samples": 61,
       "heavy_samples": 0,
-      "council_mae_mm": 0.059,
-      "average_model_mae_mm": 0.126,
-      "improvement_pct": 53.5,
+      "council_mae_mm": 0.025,
+      "average_model_mae_mm": 0.067,
+      "improvement_pct": 63.4,
       "council_better": true
     },
     {
@@ -285,10 +285,10 @@
       "name": "Nuwakot",
       "country": "Nepal",
       "samples": 61,
-      "heavy_samples": 4,
-      "council_mae_mm": 1.497,
-      "average_model_mae_mm": 1.888,
-      "improvement_pct": 20.7,
+      "heavy_samples": 2,
+      "council_mae_mm": 1.117,
+      "average_model_mae_mm": 1.413,
+      "improvement_pct": 21.0,
       "council_better": true
     },
     {
@@ -296,10 +296,10 @@
       "name": "Osaka",
       "country": "Japan",
       "samples": 61,
-      "heavy_samples": 9,
-      "council_mae_mm": 2.266,
-      "average_model_mae_mm": 2.89,
-      "improvement_pct": 21.6,
+      "heavy_samples": 10,
+      "council_mae_mm": 3.016,
+      "average_model_mae_mm": 3.634,
+      "improvement_pct": 17.0,
       "council_better": true
     },
     {
@@ -308,9 +308,9 @@
       "country": "Brazil",
       "samples": 61,
       "heavy_samples": 0,
-      "council_mae_mm": 0.78,
-      "average_model_mae_mm": 1.045,
-      "improvement_pct": 25.3,
+      "council_mae_mm": 0.617,
+      "average_model_mae_mm": 0.914,
+      "improvement_pct": 32.5,
       "council_better": true
     },
     {
@@ -318,10 +318,10 @@
       "name": "Rome",
       "country": "Italy",
       "samples": 61,
-      "heavy_samples": 8,
-      "council_mae_mm": 2.929,
-      "average_model_mae_mm": 3.583,
-      "improvement_pct": 18.3,
+      "heavy_samples": 6,
+      "council_mae_mm": 1.366,
+      "average_model_mae_mm": 1.72,
+      "improvement_pct": 20.6,
       "council_better": true
     },
     {
@@ -329,10 +329,10 @@
       "name": "Singapore",
       "country": "Singapore",
       "samples": 61,
-      "heavy_samples": 21,
-      "council_mae_mm": 6.214,
-      "average_model_mae_mm": 7.011,
-      "improvement_pct": 11.4,
+      "heavy_samples": 24,
+      "council_mae_mm": 6.687,
+      "average_model_mae_mm": 7.578,
+      "improvement_pct": 11.8,
       "council_better": true
     },
     {
@@ -341,22 +341,22 @@
       "country": "Poland",
       "samples": 61,
       "heavy_samples": 1,
-      "council_mae_mm": 0.952,
-      "average_model_mae_mm": 1.07,
-      "improvement_pct": 11.0,
+      "council_mae_mm": 0.883,
+      "average_model_mae_mm": 0.99,
+      "improvement_pct": 10.7,
       "council_better": true
     }
   ],
   "summary": {
     "council_win_points": 30,
     "council_win_rate": 1.0,
-    "median_improvement_pct": 19.6
+    "median_improvement_pct": 21.3
   },
   "hypothesis": {
     "id": "H20",
     "claim": "The three-model council improves 3-day daily-precipitation accuracy across diverse global climates, not only the original pilot locations.",
     "status": "supported",
-    "effect": "wins 30/30 locations; median improvement 19.6%",
+    "effect": "wins 30/30 locations; median improvement 21.3%",
     "product_update": "The council generalises well enough to justify expanding validated monitoring, while preserving location-specific thresholds."
   },
   "limitations": [

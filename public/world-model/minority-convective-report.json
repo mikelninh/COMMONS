@@ -1,29 +1,29 @@
 {
   "schema_version": "0.1",
   "source_period": {
-    "start": "2026-10-04",
-    "end": "2026-12-03",
-    "holdout_start": "2026-11-13"
+    "start": "2026-10-11",
+    "end": "2026-12-10",
+    "holdout_start": "2026-11-20"
   },
-  "split_date": "2026-11-21",
+  "split_date": "2026-11-28",
   "rain_evidence_health": {
     "status": "healthy",
-    "affected_points": 13,
+    "affected_points": 14,
     "request_mode": "batched_multi_coordinate",
-    "forecast_requests_expected": 39,
-    "expected_forecast_bundles": 507,
-    "observed_forecast_bundles": 507,
+    "forecast_requests_expected": 42,
+    "expected_forecast_bundles": 546,
+    "observed_forecast_bundles": 546,
     "forecast_bundle_ratio": 1.0,
     "actual_point_ratio": 1.0
   },
   "convective_evidence_health": {
     "status": "insufficient",
-    "expected_point_provider_bundles": 39,
-    "observed_point_provider_bundles": 13,
+    "expected_point_provider_bundles": 42,
+    "observed_point_provider_bundles": 14,
     "bundle_ratio": 0.3333,
     "provider_coverage": {
       "ecmwf": 0,
-      "gfs": 13,
+      "gfs": 14,
       "icon": 0
     }
   },
@@ -36,70 +36,70 @@
       "id": "H24",
       "claim": "A minority-model heavy-rain signal becomes trustworthy enough for a shadow rescue only when the same provider is spatially corroborated.",
       "status": "not_supported",
-      "effect": "selected minority_p90_50km; test recovery 0.5714; extra false alerts 5.98/100; precision change -0.1091",
+      "effect": "selected minority_p90_50km; test recovery 0.7143; extra false alerts 9.52/100; precision change -0.0776",
       "product_update": "Do not give minority rainfall signals ranking authority yet; keep them inspectable context and continue learning provider/spatial reliability."
     },
     "development": {
       "selected_rule": "minority_p90_50km",
       "selection": {
         "metrics": {
-          "cases": 117,
-          "heavy_events": 47,
-          "alerts": 47,
-          "true_positives": 36,
-          "false_alerts": 11,
-          "precision": 0.766,
-          "recall": 0.766,
-          "false_alerts_per_100": 9.4,
-          "target_misses": 19,
-          "target_misses_recovered": 9,
-          "target_recovery_rate": 0.4737,
-          "rescue_only_reviews": 23,
-          "rescue_only_precision": 0.6522
+          "cases": 126,
+          "heavy_events": 49,
+          "alerts": 61,
+          "true_positives": 41,
+          "false_alerts": 20,
+          "precision": 0.6721,
+          "recall": 0.8367,
+          "false_alerts_per_100": 15.87,
+          "target_misses": 20,
+          "target_misses_recovered": 12,
+          "target_recovery_rate": 0.6,
+          "rescue_only_reviews": 35,
+          "rescue_only_precision": 0.5429
         },
         "comparison": {
-          "recall_change": 0.3192,
-          "precision_change": -0.109,
-          "incremental_false_alerts_per_100": 6.84
+          "recall_change": 0.3877,
+          "precision_change": -0.1741,
+          "incremental_false_alerts_per_100": 12.7
         },
         "passes": false
       }
     },
     "test": {
       "baseline": {
-        "cases": 117,
-        "heavy_events": 45,
+        "cases": 126,
+        "heavy_events": 33,
         "alerts": 22,
-        "true_positives": 20,
-        "false_alerts": 2,
-        "precision": 0.9091,
-        "recall": 0.4444,
-        "false_alerts_per_100": 1.71,
-        "target_misses": 21,
+        "true_positives": 15,
+        "false_alerts": 7,
+        "precision": 0.6818,
+        "recall": 0.4545,
+        "false_alerts_per_100": 5.56,
+        "target_misses": 14,
         "target_misses_recovered": 0,
         "target_recovery_rate": 0.0,
         "rescue_only_reviews": 0,
         "rescue_only_precision": null
       },
       "selected": {
-        "cases": 117,
-        "heavy_events": 45,
-        "alerts": 45,
-        "true_positives": 36,
-        "false_alerts": 9,
-        "precision": 0.8,
-        "recall": 0.8,
-        "false_alerts_per_100": 7.69,
-        "target_misses": 21,
-        "target_misses_recovered": 12,
-        "target_recovery_rate": 0.5714,
-        "rescue_only_reviews": 23,
-        "rescue_only_precision": 0.6957
+        "cases": 126,
+        "heavy_events": 33,
+        "alerts": 48,
+        "true_positives": 29,
+        "false_alerts": 19,
+        "precision": 0.6042,
+        "recall": 0.8788,
+        "false_alerts_per_100": 15.08,
+        "target_misses": 14,
+        "target_misses_recovered": 10,
+        "target_recovery_rate": 0.7143,
+        "rescue_only_reviews": 26,
+        "rescue_only_precision": 0.5385
       },
       "comparison": {
-        "recall_change": 0.3556,
-        "precision_change": -0.1091,
-        "incremental_false_alerts_per_100": 5.98
+        "recall_change": 0.4243,
+        "precision_change": -0.0776,
+        "incremental_false_alerts_per_100": 9.52
       },
       "passes_guardrails": false
     }
@@ -109,7 +109,7 @@
       "id": "H25",
       "claim": "Archived convective instability and shower forecasts recover at least one third of rainfall-consensus-blind heavy events within the same scarcity guardrails.",
       "status": "insufficient",
-      "effect": "selected blind_showers_any50; blind test misses 7; recovery 0.7143; extra false alerts 5.13/100; precision change -0.1515",
+      "effect": "selected blind_showers_any50; blind test misses 4; recovery 0.75; extra false alerts 5.55/100; precision change -0.1193",
       "product_update": "Convective blindness remains an open hypothesis; archived CAPE/showers coverage or blind-case count is not yet sufficient."
     },
     "development": {
@@ -122,133 +122,77 @@
       "selected_rule": "blind_showers_any50",
       "selection": {
         "metrics": {
-          "cases": 117,
-          "heavy_events": 47,
-          "alerts": 31,
+          "cases": 126,
+          "heavy_events": 49,
+          "alerts": 33,
           "true_positives": 26,
-          "false_alerts": 5,
-          "precision": 0.8387,
-          "recall": 0.5532,
-          "false_alerts_per_100": 4.27,
-          "target_misses": 5,
-          "target_misses_recovered": 5,
-          "target_recovery_rate": 1.0,
+          "false_alerts": 7,
+          "precision": 0.7879,
+          "recall": 0.5306,
+          "false_alerts_per_100": 5.56,
+          "target_misses": 6,
+          "target_misses_recovered": 4,
+          "target_recovery_rate": 0.6667,
           "rescue_only_reviews": 7,
-          "rescue_only_precision": 0.7143
+          "rescue_only_precision": 0.5714
         },
         "comparison": {
-          "recall_change": 0.1064,
-          "precision_change": -0.0363,
-          "incremental_false_alerts_per_100": 1.71
+          "recall_change": 0.0816,
+          "precision_change": -0.0583,
+          "incremental_false_alerts_per_100": 2.39
         },
-        "passes": true
+        "passes": false
       }
     },
     "test": {
       "baseline": {
-        "cases": 117,
-        "heavy_events": 45,
+        "cases": 126,
+        "heavy_events": 33,
         "alerts": 22,
-        "true_positives": 20,
-        "false_alerts": 2,
-        "precision": 0.9091,
-        "recall": 0.4444,
-        "false_alerts_per_100": 1.71,
-        "target_misses": 7,
+        "true_positives": 15,
+        "false_alerts": 7,
+        "precision": 0.6818,
+        "recall": 0.4545,
+        "false_alerts_per_100": 5.56,
+        "target_misses": 4,
         "target_misses_recovered": 0,
         "target_recovery_rate": 0.0,
         "rescue_only_reviews": 0,
         "rescue_only_precision": null
       },
       "selected": {
-        "cases": 117,
-        "heavy_events": 45,
-        "alerts": 33,
-        "true_positives": 25,
-        "false_alerts": 8,
-        "precision": 0.7576,
-        "recall": 0.5556,
-        "false_alerts_per_100": 6.84,
-        "target_misses": 7,
-        "target_misses_recovered": 5,
-        "target_recovery_rate": 0.7143,
-        "rescue_only_reviews": 11,
-        "rescue_only_precision": 0.4545
+        "cases": 126,
+        "heavy_events": 33,
+        "alerts": 32,
+        "true_positives": 18,
+        "false_alerts": 14,
+        "precision": 0.5625,
+        "recall": 0.5455,
+        "false_alerts_per_100": 11.11,
+        "target_misses": 4,
+        "target_misses_recovered": 3,
+        "target_recovery_rate": 0.75,
+        "rescue_only_reviews": 10,
+        "rescue_only_precision": 0.3
       },
       "comparison": {
-        "recall_change": 0.1112,
-        "precision_change": -0.1515,
-        "incremental_false_alerts_per_100": 5.13
+        "recall_change": 0.091,
+        "precision_change": -0.1193,
+        "incremental_false_alerts_per_100": 5.55
       },
       "passes_guardrails": false,
       "blind_examples": [
         {
           "point_id": "singapore",
-          "decision_date": "2026-11-22",
-          "observed_peak_mm": 28.5,
-          "heavy_gate_mm": 20.89,
-          "baseline_score": 0.775,
-          "convective": {
-            "cape_council_max": null,
-            "cape_any_max": null,
-            "showers_council_ratio": 0.49305887984681657,
-            "showers_any_ratio": 0.8855911919578745
-          },
-          "selected_rule_fired": true
-        },
-        {
-          "point_id": "brisbane",
-          "decision_date": "2026-11-25",
-          "observed_peak_mm": 16.2,
-          "heavy_gate_mm": 13.44,
-          "baseline_score": 0.625,
-          "convective": {
-            "cape_council_max": null,
-            "cape_any_max": null,
-            "showers_council_ratio": 0.6249999999999999,
-            "showers_any_ratio": 0.8407738095238093
-          },
-          "selected_rule_fired": true
-        },
-        {
-          "point_id": "singapore",
-          "decision_date": "2026-11-28",
-          "observed_peak_mm": 27.1,
-          "heavy_gate_mm": 20.89,
-          "baseline_score": 0.5505,
-          "convective": {
-            "cape_council_max": null,
-            "cape_any_max": null,
-            "showers_council_ratio": 0.3015797032072762,
-            "showers_any_ratio": 0.40210627094303497
-          },
-          "selected_rule_fired": false
-        },
-        {
-          "point_id": "lagos",
-          "decision_date": "2026-11-28",
-          "observed_peak_mm": 7.3,
-          "heavy_gate_mm": 7.21,
-          "baseline_score": 0.2039,
-          "convective": {
-            "cape_council_max": null,
-            "cape_any_max": null,
-            "showers_council_ratio": 0.18030513176144244,
-            "showers_any_ratio": 0.7212205270457697
-          },
-          "selected_rule_fired": true
-        },
-        {
-          "point_id": "singapore",
           "decision_date": "2026-11-29",
           "observed_peak_mm": 27.1,
-          "heavy_gate_mm": 20.89,
-          "baseline_score": 0.731,
+          "heavy_gate_mm": 23.05,
+          "baseline_score": 0.6625,
           "convective": {
             "cape_council_max": null,
             "cape_any_max": null,
-            "showers_council_ratio": 0.26328386787936814,
-            "showers_any_ratio": 0.8616562948779322
+            "showers_council_ratio": 0.23861171366594358,
+            "showers_any_ratio": 0.7809110629067246
           },
           "selected_rule_fired": true
         },
@@ -270,13 +214,27 @@
           "point_id": "accra",
           "decision_date": "2026-11-29",
           "observed_peak_mm": 16.3,
-          "heavy_gate_mm": 7.7,
-          "baseline_score": 0.2208,
+          "heavy_gate_mm": 6.68,
+          "baseline_score": 0.2545,
           "convective": {
             "cape_council_max": null,
             "cape_any_max": null,
-            "showers_council_ratio": 0.2207792207792208,
-            "showers_any_ratio": 0.45454545454545453
+            "showers_council_ratio": 0.2544910179640719,
+            "showers_any_ratio": 0.5239520958083833
+          },
+          "selected_rule_fired": true
+        },
+        {
+          "point_id": "warsaw",
+          "decision_date": "2026-12-07",
+          "observed_peak_mm": 5.0,
+          "heavy_gate_mm": 4.2,
+          "baseline_score": 0.619,
+          "convective": {
+            "cape_council_max": null,
+            "cape_any_max": null,
+            "showers_council_ratio": 0.0,
+            "showers_any_ratio": 0.09523809523809523
           },
           "selected_rule_fired": false
         }

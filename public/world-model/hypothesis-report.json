@@ -1,9 +1,9 @@
 {
   "schema_version": "0.2",
-  "generated_at": "2026-12-13T20:32:06Z",
+  "generated_at": "2026-12-20T11:28:04Z",
   "period": {
-    "start": "2026-10-04",
-    "end": "2026-12-03"
+    "start": "2026-10-11",
+    "end": "2026-12-10"
   },
   "points": [
     {
@@ -56,107 +56,107 @@
   "summary_by_lead": {
     "1": {
       "samples": 183,
-      "heavy_rain_samples": 8,
+      "heavy_rain_samples": 6,
       "provider_mae_mm": {
-        "ecmwf": 1.574,
-        "gfs": 1.492,
-        "icon": 1.414
+        "ecmwf": 1.22,
+        "gfs": 1.204,
+        "icon": 1.143
       },
       "provider_heavy_rain_mae_mm": {
-        "ecmwf": 8.909,
-        "gfs": 13.875,
-        "icon": 15.738
+        "ecmwf": 9.297,
+        "gfs": 17.2,
+        "icon": 17.5
       },
-      "average_individual_model_mae_mm": 1.493,
-      "average_individual_model_heavy_rain_mae_mm": 12.841,
-      "council_median_mae_mm": 1.353,
-      "council_median_heavy_rain_mae_mm": 14.817,
-      "council_improvement_vs_average_model_pct": 9.4,
-      "council_heavy_rain_improvement_pct": -15.4,
+      "average_individual_model_mae_mm": 1.189,
+      "average_individual_model_heavy_rain_mae_mm": 14.666,
+      "council_median_mae_mm": 1.115,
+      "council_median_heavy_rain_mae_mm": 17.175,
+      "council_improvement_vs_average_model_pct": 6.2,
+      "council_heavy_rain_improvement_pct": -17.1,
       "council_win_rate_vs_daily_average_model_error_pct": 83.6,
-      "raw_spread_vs_absolute_error_correlation": 0.648,
-      "relative_spread_vs_normalized_error_correlation": 0.127,
-      "heavy_rain_relative_spread_vs_normalized_error_correlation": -0.459,
-      "low_disagreement_normalized_error": 0.512,
-      "high_disagreement_normalized_error": 1.039,
-      "high_vs_low_normalized_error_ratio": 2.03,
+      "raw_spread_vs_absolute_error_correlation": 0.7,
+      "relative_spread_vs_normalized_error_correlation": 0.149,
+      "heavy_rain_relative_spread_vs_normalized_error_correlation": -0.58,
+      "low_disagreement_normalized_error": 0.526,
+      "high_disagreement_normalized_error": 1.08,
+      "high_vs_low_normalized_error_ratio": 2.05,
       "relative_spread_q25": 0.0,
-      "relative_spread_q75": 0.93,
-      "mae_if_abstain_top_disagreement_quartile_mm": 1.41,
-      "error_reduction_if_abstain_top_disagreement_quartile_pct": -4.2
+      "relative_spread_q75": 0.64,
+      "mae_if_abstain_top_disagreement_quartile_mm": 0.965,
+      "error_reduction_if_abstain_top_disagreement_quartile_pct": 13.4
     },
     "3": {
       "samples": 183,
-      "heavy_rain_samples": 8,
+      "heavy_rain_samples": 6,
       "provider_mae_mm": {
-        "ecmwf": 1.834,
-        "gfs": 1.635,
-        "icon": 1.272
+        "ecmwf": 1.505,
+        "gfs": 1.227,
+        "icon": 0.986
       },
       "provider_heavy_rain_mae_mm": {
-        "ecmwf": 13.086,
-        "gfs": 15.312,
-        "icon": 10.887
+        "ecmwf": 14.812,
+        "gfs": 18.967,
+        "icon": 10.917
       },
-      "average_individual_model_mae_mm": 1.58,
-      "average_individual_model_heavy_rain_mae_mm": 13.095,
-      "council_median_mae_mm": 1.308,
-      "council_median_heavy_rain_mae_mm": 10.922,
-      "council_improvement_vs_average_model_pct": 17.3,
-      "council_heavy_rain_improvement_pct": 16.6,
-      "council_win_rate_vs_daily_average_model_error_pct": 81.4,
-      "raw_spread_vs_absolute_error_correlation": 0.198,
-      "relative_spread_vs_normalized_error_correlation": 0.12,
-      "heavy_rain_relative_spread_vs_normalized_error_correlation": -0.905,
-      "low_disagreement_normalized_error": 0.519,
-      "high_disagreement_normalized_error": 1.141,
-      "high_vs_low_normalized_error_ratio": 2.2,
+      "average_individual_model_mae_mm": 1.239,
+      "average_individual_model_heavy_rain_mae_mm": 14.899,
+      "council_median_mae_mm": 1.03,
+      "council_median_heavy_rain_mae_mm": 11.927,
+      "council_improvement_vs_average_model_pct": 16.9,
+      "council_heavy_rain_improvement_pct": 19.9,
+      "council_win_rate_vs_daily_average_model_error_pct": 80.9,
+      "raw_spread_vs_absolute_error_correlation": 0.123,
+      "relative_spread_vs_normalized_error_correlation": 0.123,
+      "heavy_rain_relative_spread_vs_normalized_error_correlation": -0.987,
+      "low_disagreement_normalized_error": 0.533,
+      "high_disagreement_normalized_error": 1.158,
+      "high_vs_low_normalized_error_ratio": 2.17,
       "relative_spread_q25": 0.0,
-      "relative_spread_q75": 1.005,
-      "mae_if_abstain_top_disagreement_quartile_mm": 1.244,
-      "error_reduction_if_abstain_top_disagreement_quartile_pct": 4.9
+      "relative_spread_q75": 0.722,
+      "mae_if_abstain_top_disagreement_quartile_mm": 0.96,
+      "error_reduction_if_abstain_top_disagreement_quartile_pct": 6.9
     },
     "5": {
       "samples": 183,
-      "heavy_rain_samples": 8,
+      "heavy_rain_samples": 6,
       "provider_mae_mm": {
-        "ecmwf": 1.869,
-        "gfs": 1.749,
-        "icon": 1.911
+        "ecmwf": 1.532,
+        "gfs": 1.311,
+        "icon": 1.499
       },
       "provider_heavy_rain_mae_mm": {
-        "ecmwf": 12.397,
-        "gfs": 11.475,
-        "icon": 16.25
+        "ecmwf": 13.37,
+        "gfs": 13.817,
+        "icon": 18.317
       },
-      "average_individual_model_mae_mm": 1.843,
-      "average_individual_model_heavy_rain_mae_mm": 13.374,
-      "council_median_mae_mm": 1.525,
-      "council_median_heavy_rain_mae_mm": 12.484,
-      "council_improvement_vs_average_model_pct": 17.2,
-      "council_heavy_rain_improvement_pct": 6.7,
-      "council_win_rate_vs_daily_average_model_error_pct": 82.0,
-      "raw_spread_vs_absolute_error_correlation": 0.413,
-      "relative_spread_vs_normalized_error_correlation": 0.123,
-      "heavy_rain_relative_spread_vs_normalized_error_correlation": -0.683,
-      "low_disagreement_normalized_error": 0.588,
-      "high_disagreement_normalized_error": 1.033,
-      "high_vs_low_normalized_error_ratio": 1.76,
+      "average_individual_model_mae_mm": 1.447,
+      "average_individual_model_heavy_rain_mae_mm": 15.168,
+      "council_median_mae_mm": 1.182,
+      "council_median_heavy_rain_mae_mm": 13.548,
+      "council_improvement_vs_average_model_pct": 18.3,
+      "council_heavy_rain_improvement_pct": 10.7,
+      "council_win_rate_vs_daily_average_model_error_pct": 83.1,
+      "raw_spread_vs_absolute_error_correlation": 0.43,
+      "relative_spread_vs_normalized_error_correlation": 0.171,
+      "heavy_rain_relative_spread_vs_normalized_error_correlation": -0.937,
+      "low_disagreement_normalized_error": 0.589,
+      "high_disagreement_normalized_error": 1.141,
+      "high_vs_low_normalized_error_ratio": 1.94,
       "relative_spread_q25": 0.0,
-      "relative_spread_q75": 1.006,
-      "mae_if_abstain_top_disagreement_quartile_mm": 1.439,
-      "error_reduction_if_abstain_top_disagreement_quartile_pct": 5.7
+      "relative_spread_q75": 0.9,
+      "mae_if_abstain_top_disagreement_quartile_mm": 1.125,
+      "error_reduction_if_abstain_top_disagreement_quartile_pct": 4.8
     }
   },
   "headline_metrics": {
-    "council_mean_error_improvement_pct": 14.6,
-    "council_heavy_rain_error_improvement_pct": 2.6,
+    "council_mean_error_improvement_pct": 13.8,
+    "council_heavy_rain_error_improvement_pct": 4.5,
     "council_mae_by_lead_mm": {
-      "1": 1.353,
-      "3": 1.308,
-      "5": 1.525
+      "1": 1.115,
+      "3": 1.03,
+      "5": 1.182
     },
-    "high_vs_low_normalized_error_ratio": 2.0,
+    "high_vs_low_normalized_error_ratio": 2.05,
     "h6_mean_auc_gain": 0.0834,
     "h6_mean_precision_gain_pct": 83.2,
     "h6_basin_results": {
@@ -194,57 +194,57 @@
     "h19_min_alert_agreement": 0.957,
     "h19_max_heavy_event_catch_loss": 1,
     "h20_council_win_rate": 1.0,
-    "h20_median_improvement_pct": 19.6,
-    "h21_misses": 32,
-    "h21_near_threshold_share": 0.125,
+    "h20_median_improvement_pct": 21.3,
+    "h21_misses": 33,
+    "h21_near_threshold_share": 0.1818,
     "h13_exposure_usable_points": 30,
     "h13_exposure_coverage_status": "healthy",
-    "h22_gdacs_matched_point_days": 0,
-    "h22_gdacs_overlap_rate": null,
-    "h23_selected_strategy": "spatial_max_100km",
-    "h23_deep_miss_recovery_rate": 0.619,
-    "h23_incremental_false_alerts_per_100": 11.11,
-    "h23_precision_change": -0.1976,
+    "h22_gdacs_matched_point_days": 25,
+    "h22_gdacs_overlap_rate": 0.04,
+    "h23_selected_strategy": "spatial_max_25km",
+    "h23_deep_miss_recovery_rate": 0.4286,
+    "h23_incremental_false_alerts_per_100": 2.78,
+    "h23_precision_change": 0.0241,
     "h23_live_window_resolved_exact_day_deep": 9,
     "h24_selected_rule": "minority_p90_50km",
-    "h24_deep_miss_recovery_rate": 0.5714,
-    "h24_incremental_false_alerts_per_100": 5.98,
+    "h24_deep_miss_recovery_rate": 0.7143,
+    "h24_incremental_false_alerts_per_100": 9.52,
     "h25_selected_rule": "blind_showers_any50",
-    "h25_blind_miss_recovery_rate": 0.7143,
-    "h25_blind_test_misses": 7,
+    "h25_blind_miss_recovery_rate": 0.75,
+    "h25_blind_test_misses": 4,
     "h25_convective_evidence_status": "insufficient",
     "h27_selected_ordering": "hazard_population_rank",
     "h27_average_precision_gain": null,
     "h27_top20_recall_gain": null,
-    "h27_emdat_coverage": 0.0
+    "h27_emdat_coverage": 0.0669
   },
   "hypotheses": [
     {
       "id": "H1",
       "claim": "The council median reduces precipitation error versus the average individual model.",
       "status": "supported",
-      "effect": "14.6% mean error improvement",
+      "effect": "13.8% mean error improvement",
       "update": "Keep council median as the default headline."
     },
     {
       "id": "H2",
       "claim": "Higher model disagreement predicts larger forecast error even after normalizing for rainfall magnitude.",
       "status": "not_supported",
-      "effect": "normalized corr=0.12; high/low normalized-error ratio=2.00x; heavy-rain corr=-0.68; abstention gain=2.1%",
+      "effect": "normalized corr=0.15; high/low normalized-error ratio=2.05x; heavy-rain corr=-0.83; abstention gain=8.4%",
       "update": "Keep disagreement visible, but do not convert it into a confidence penalty yet."
     },
     {
       "id": "H3",
       "claim": "Forecast skill materially degrades from 1 to 3 to 5 days.",
-      "status": "supported",
-      "effect": "1.35 \u2192 1.31 \u2192 1.52 mm MAE",
-      "update": "Make forecast horizon a first-class confidence input."
+      "status": "not_supported",
+      "effect": "1.11 \u2192 1.03 \u2192 1.18 mm MAE",
+      "update": "Do not apply a generic horizon penalty without more evidence."
     },
     {
       "id": "H5",
       "claim": "The council median remains useful on heavy-rain days, not only on easy dry days.",
       "status": "supported",
-      "effect": "2.6% heavy-rain error improvement",
+      "effect": "4.5% heavy-rain error improvement",
       "update": "Keep the council as the main heavy-rain summary."
     },
     {
@@ -321,14 +321,14 @@
       "id": "H20",
       "claim": "The three-model council improves 3-day daily-precipitation accuracy across diverse global climates, not only the original pilot locations.",
       "status": "supported",
-      "effect": "wins 30/30 locations; median improvement 19.6%",
+      "effect": "wins 30/30 locations; median improvement 21.3%",
       "update": "The council generalises well enough to justify expanding validated monitoring, while preserving location-specific thresholds."
     },
     {
       "id": "H21",
       "claim": "Most strict-threshold heavy-event misses are near the decision boundary rather than deep misses.",
       "status": "not_supported",
-      "effect": "near 4; deep 28; near share 0.125; misses 32",
+      "effect": "near 6; deep 27; near share 0.1818; misses 33",
       "update": "Misses are not mainly boundary cases. Audit deep misses for missing physical variables, model failure modes, and spatial context."
     },
     {
@@ -342,35 +342,35 @@
       "id": "H22",
       "claim": "A public external disaster-alert stream can provide a useful independent benchmark for COMMONS attention changes.",
       "status": "insufficient",
-      "effect": "GDACS events 0; matched point-days 0; COMMONS overlap None",
+      "effect": "GDACS events 44; matched point-days 25; COMMONS overlap 0.04",
       "update": "Keep GDACS as an external audit signal only. It is not a local official warning feed and must not control ALERT."
     },
     {
       "id": "H23",
       "claim": "A predeclared spatial or single-model rescue strategy recovers at least 20% of live-window deep misses while adding no more than 3 false alerts per 100 decisions and losing no more than 5 percentage points of precision.",
-      "status": "not_supported",
-      "effect": "selected spatial_max_100km; test deep-miss recovery 0.619; incremental false alerts 11.11/100; precision change -0.1976",
-      "update": "Do not add the tested spatial or single-model rescue rule to live ALERT. Deep misses remain a model/physics problem; continue with basin context, convective/local signals and impact-labelled evaluation."
+      "status": "insufficient",
+      "effect": "selected spatial_max_25km; test deep-miss recovery 0.4286; incremental false alerts 2.78/100; precision change 0.0241",
+      "update": "Keep H23 observational until the spatial evidence and final test contain enough complete deep-miss cases."
     },
     {
       "id": "H24",
       "claim": "A minority-model heavy-rain signal becomes trustworthy enough for a shadow rescue only when the same provider is spatially corroborated.",
       "status": "not_supported",
-      "effect": "selected minority_p90_50km; test recovery 0.5714; extra false alerts 5.98/100; precision change -0.1091",
+      "effect": "selected minority_p90_50km; test recovery 0.7143; extra false alerts 9.52/100; precision change -0.0776",
       "update": "Do not give minority rainfall signals ranking authority yet; keep them inspectable context and continue learning provider/spatial reliability."
     },
     {
       "id": "H25",
       "claim": "Archived convective instability and shower forecasts recover at least one third of rainfall-consensus-blind heavy events within the same scarcity guardrails.",
       "status": "insufficient",
-      "effect": "selected blind_showers_any50; blind test misses 7; recovery 0.7143; extra false alerts 5.13/100; precision change -0.1515",
+      "effect": "selected blind_showers_any50; blind test misses 4; recovery 0.75; extra false alerts 5.55/100; precision change -0.1193",
       "update": "Convective blindness remains an open hypothesis; archived CAPE/showers coverage or blind-case count is not yet sufficient."
     },
     {
       "id": "H27",
       "claim": "Explicit hazard + exposure + vulnerability components rank historically consequential flood/cyclone events better than hazard severity alone.",
       "status": "insufficient",
-      "effect": "selected hazard_population_rank; test n=0; feature coverage 0.0; AP gain None; top20 recall gain None",
+      "effect": "selected hazard_population_rank; test n=7; feature coverage 0.0; AP gain None; top20 recall gain None",
       "update": "Impact labels or component coverage are not sufficient yet; keep Impact v0 context-only."
     }
   ],

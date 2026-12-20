@@ -3,26 +3,525 @@
   "source": "Global Disaster Alert and Coordination System (GDACS)",
   "source_url": "https://www.gdacs.org/",
   "period": {
-    "start": "2026-11-13",
-    "end": "2026-12-03"
+    "start": "2026-11-20",
+    "end": "2026-12-10"
   },
   "match_radius_km": 250.0,
-  "gdacs_events": 0,
-  "gdacs_source_errors": [
-    "<urlopen error timed out>"
-  ],
+  "gdacs_events": 44,
+  "gdacs_source_errors": [],
   "weather_source_errors": [],
   "weather_full_council_ratio": 1.0,
-  "matched_point_days": 0,
-  "commons_alert_days": 57,
-  "commons_alert_on_matched_days": 0,
-  "overlap_rate": null,
-  "matches": [],
+  "matched_point_days": 25,
+  "commons_alert_days": 36,
+  "commons_alert_on_matched_days": 1,
+  "overlap_rate": 0.04,
+  "matches": [
+    {
+      "point_id": "rome",
+      "name": "Rome",
+      "date": "2026-11-20",
+      "commons_alert": false,
+      "forecast_mm": 0.1,
+      "heavy_gate_mm": 12.34,
+      "gdacs_events": [
+        {
+          "event_id": 1104220,
+          "event_type": "FL",
+          "alert_level": "Green",
+          "name": "Flood in Italy",
+          "latitude": 41.4929,
+          "longitude": 14.5907,
+          "start_date": "2026-10-07",
+          "end_date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "point_id": "rome",
+      "name": "Rome",
+      "date": "2026-11-21",
+      "commons_alert": false,
+      "forecast_mm": 0.21,
+      "heavy_gate_mm": 12.34,
+      "gdacs_events": [
+        {
+          "event_id": 1104220,
+          "event_type": "FL",
+          "alert_level": "Green",
+          "name": "Flood in Italy",
+          "latitude": 41.4929,
+          "longitude": 14.5907,
+          "start_date": "2026-10-07",
+          "end_date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "point_id": "rome",
+      "name": "Rome",
+      "date": "2026-11-22",
+      "commons_alert": false,
+      "forecast_mm": 4.7,
+      "heavy_gate_mm": 12.34,
+      "gdacs_events": [
+        {
+          "event_id": 1104220,
+          "event_type": "FL",
+          "alert_level": "Green",
+          "name": "Flood in Italy",
+          "latitude": 41.4929,
+          "longitude": 14.5907,
+          "start_date": "2026-10-07",
+          "end_date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "point_id": "rome",
+      "name": "Rome",
+      "date": "2026-11-23",
+      "commons_alert": false,
+      "forecast_mm": 1.42,
+      "heavy_gate_mm": 12.34,
+      "gdacs_events": [
+        {
+          "event_id": 1104220,
+          "event_type": "FL",
+          "alert_level": "Green",
+          "name": "Flood in Italy",
+          "latitude": 41.4929,
+          "longitude": 14.5907,
+          "start_date": "2026-10-07",
+          "end_date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "point_id": "rome",
+      "name": "Rome",
+      "date": "2026-11-24",
+      "commons_alert": false,
+      "forecast_mm": 0.0,
+      "heavy_gate_mm": 12.34,
+      "gdacs_events": [
+        {
+          "event_id": 1104220,
+          "event_type": "FL",
+          "alert_level": "Green",
+          "name": "Flood in Italy",
+          "latitude": 41.4929,
+          "longitude": 14.5907,
+          "start_date": "2026-10-07",
+          "end_date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "point_id": "rome",
+      "name": "Rome",
+      "date": "2026-11-25",
+      "commons_alert": true,
+      "forecast_mm": 22.35,
+      "heavy_gate_mm": 12.34,
+      "gdacs_events": [
+        {
+          "event_id": 1104220,
+          "event_type": "FL",
+          "alert_level": "Green",
+          "name": "Flood in Italy",
+          "latitude": 41.4929,
+          "longitude": 14.5907,
+          "start_date": "2026-10-07",
+          "end_date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "point_id": "rome",
+      "name": "Rome",
+      "date": "2026-11-26",
+      "commons_alert": false,
+      "forecast_mm": 6.23,
+      "heavy_gate_mm": 12.34,
+      "gdacs_events": [
+        {
+          "event_id": 1104220,
+          "event_type": "FL",
+          "alert_level": "Green",
+          "name": "Flood in Italy",
+          "latitude": 41.4929,
+          "longitude": 14.5907,
+          "start_date": "2026-10-07",
+          "end_date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "point_id": "rome",
+      "name": "Rome",
+      "date": "2026-11-27",
+      "commons_alert": false,
+      "forecast_mm": 4.5,
+      "heavy_gate_mm": 12.34,
+      "gdacs_events": [
+        {
+          "event_id": 1104220,
+          "event_type": "FL",
+          "alert_level": "Green",
+          "name": "Flood in Italy",
+          "latitude": 41.4929,
+          "longitude": 14.5907,
+          "start_date": "2026-10-07",
+          "end_date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "point_id": "rome",
+      "name": "Rome",
+      "date": "2026-11-28",
+      "commons_alert": false,
+      "forecast_mm": 5.2,
+      "heavy_gate_mm": 12.34,
+      "gdacs_events": [
+        {
+          "event_id": 1104220,
+          "event_type": "FL",
+          "alert_level": "Green",
+          "name": "Flood in Italy",
+          "latitude": 41.4929,
+          "longitude": 14.5907,
+          "start_date": "2026-10-07",
+          "end_date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "point_id": "buenos-aires",
+      "name": "Buenos Aires",
+      "date": "2026-11-25",
+      "commons_alert": false,
+      "forecast_mm": 0.0,
+      "heavy_gate_mm": 7.96,
+      "gdacs_events": [
+        {
+          "event_id": 1104305,
+          "event_type": "FL",
+          "alert_level": "Green",
+          "name": "Flood in Argentina",
+          "latitude": -34.46,
+          "longitude": -58.539,
+          "start_date": "2026-11-26",
+          "end_date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "point_id": "buenos-aires",
+      "name": "Buenos Aires",
+      "date": "2026-11-26",
+      "commons_alert": false,
+      "forecast_mm": 0.0,
+      "heavy_gate_mm": 7.96,
+      "gdacs_events": [
+        {
+          "event_id": 1104305,
+          "event_type": "FL",
+          "alert_level": "Green",
+          "name": "Flood in Argentina",
+          "latitude": -34.46,
+          "longitude": -58.539,
+          "start_date": "2026-11-26",
+          "end_date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "point_id": "buenos-aires",
+      "name": "Buenos Aires",
+      "date": "2026-11-27",
+      "commons_alert": false,
+      "forecast_mm": 0.0,
+      "heavy_gate_mm": 7.96,
+      "gdacs_events": [
+        {
+          "event_id": 1104305,
+          "event_type": "FL",
+          "alert_level": "Green",
+          "name": "Flood in Argentina",
+          "latitude": -34.46,
+          "longitude": -58.539,
+          "start_date": "2026-11-26",
+          "end_date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "point_id": "buenos-aires",
+      "name": "Buenos Aires",
+      "date": "2026-11-28",
+      "commons_alert": false,
+      "forecast_mm": 0.0,
+      "heavy_gate_mm": 7.96,
+      "gdacs_events": [
+        {
+          "event_id": 1104305,
+          "event_type": "FL",
+          "alert_level": "Green",
+          "name": "Flood in Argentina",
+          "latitude": -34.46,
+          "longitude": -58.539,
+          "start_date": "2026-11-26",
+          "end_date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "point_id": "buenos-aires",
+      "name": "Buenos Aires",
+      "date": "2026-11-29",
+      "commons_alert": false,
+      "forecast_mm": 0.0,
+      "heavy_gate_mm": 7.96,
+      "gdacs_events": [
+        {
+          "event_id": 1104305,
+          "event_type": "FL",
+          "alert_level": "Green",
+          "name": "Flood in Argentina",
+          "latitude": -34.46,
+          "longitude": -58.539,
+          "start_date": "2026-11-26",
+          "end_date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "point_id": "buenos-aires",
+      "name": "Buenos Aires",
+      "date": "2026-11-30",
+      "commons_alert": false,
+      "forecast_mm": 0.0,
+      "heavy_gate_mm": 7.96,
+      "gdacs_events": [
+        {
+          "event_id": 1104305,
+          "event_type": "FL",
+          "alert_level": "Green",
+          "name": "Flood in Argentina",
+          "latitude": -34.46,
+          "longitude": -58.539,
+          "start_date": "2026-11-26",
+          "end_date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "point_id": "buenos-aires",
+      "name": "Buenos Aires",
+      "date": "2026-12-01",
+      "commons_alert": false,
+      "forecast_mm": 2.79,
+      "heavy_gate_mm": 7.96,
+      "gdacs_events": [
+        {
+          "event_id": 1104305,
+          "event_type": "FL",
+          "alert_level": "Green",
+          "name": "Flood in Argentina",
+          "latitude": -34.46,
+          "longitude": -58.539,
+          "start_date": "2026-11-26",
+          "end_date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "point_id": "buenos-aires",
+      "name": "Buenos Aires",
+      "date": "2026-12-02",
+      "commons_alert": false,
+      "forecast_mm": 4.1,
+      "heavy_gate_mm": 7.96,
+      "gdacs_events": [
+        {
+          "event_id": 1104305,
+          "event_type": "FL",
+          "alert_level": "Green",
+          "name": "Flood in Argentina",
+          "latitude": -34.46,
+          "longitude": -58.539,
+          "start_date": "2026-11-26",
+          "end_date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "point_id": "buenos-aires",
+      "name": "Buenos Aires",
+      "date": "2026-12-03",
+      "commons_alert": false,
+      "forecast_mm": 0.0,
+      "heavy_gate_mm": 7.96,
+      "gdacs_events": [
+        {
+          "event_id": 1104305,
+          "event_type": "FL",
+          "alert_level": "Green",
+          "name": "Flood in Argentina",
+          "latitude": -34.46,
+          "longitude": -58.539,
+          "start_date": "2026-11-26",
+          "end_date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "point_id": "buenos-aires",
+      "name": "Buenos Aires",
+      "date": "2026-12-04",
+      "commons_alert": false,
+      "forecast_mm": 0.0,
+      "heavy_gate_mm": 7.96,
+      "gdacs_events": [
+        {
+          "event_id": 1104305,
+          "event_type": "FL",
+          "alert_level": "Green",
+          "name": "Flood in Argentina",
+          "latitude": -34.46,
+          "longitude": -58.539,
+          "start_date": "2026-11-26",
+          "end_date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "point_id": "buenos-aires",
+      "name": "Buenos Aires",
+      "date": "2026-12-05",
+      "commons_alert": false,
+      "forecast_mm": 0.0,
+      "heavy_gate_mm": 7.96,
+      "gdacs_events": [
+        {
+          "event_id": 1104305,
+          "event_type": "FL",
+          "alert_level": "Green",
+          "name": "Flood in Argentina",
+          "latitude": -34.46,
+          "longitude": -58.539,
+          "start_date": "2026-11-26",
+          "end_date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "point_id": "buenos-aires",
+      "name": "Buenos Aires",
+      "date": "2026-12-06",
+      "commons_alert": false,
+      "forecast_mm": 0.7,
+      "heavy_gate_mm": 7.96,
+      "gdacs_events": [
+        {
+          "event_id": 1104305,
+          "event_type": "FL",
+          "alert_level": "Green",
+          "name": "Flood in Argentina",
+          "latitude": -34.46,
+          "longitude": -58.539,
+          "start_date": "2026-11-26",
+          "end_date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "point_id": "buenos-aires",
+      "name": "Buenos Aires",
+      "date": "2026-12-07",
+      "commons_alert": false,
+      "forecast_mm": 1.2,
+      "heavy_gate_mm": 7.96,
+      "gdacs_events": [
+        {
+          "event_id": 1104305,
+          "event_type": "FL",
+          "alert_level": "Green",
+          "name": "Flood in Argentina",
+          "latitude": -34.46,
+          "longitude": -58.539,
+          "start_date": "2026-11-26",
+          "end_date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "point_id": "buenos-aires",
+      "name": "Buenos Aires",
+      "date": "2026-12-08",
+      "commons_alert": false,
+      "forecast_mm": 0.0,
+      "heavy_gate_mm": 7.96,
+      "gdacs_events": [
+        {
+          "event_id": 1104305,
+          "event_type": "FL",
+          "alert_level": "Green",
+          "name": "Flood in Argentina",
+          "latitude": -34.46,
+          "longitude": -58.539,
+          "start_date": "2026-11-26",
+          "end_date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "point_id": "buenos-aires",
+      "name": "Buenos Aires",
+      "date": "2026-12-09",
+      "commons_alert": false,
+      "forecast_mm": 2.4,
+      "heavy_gate_mm": 7.96,
+      "gdacs_events": [
+        {
+          "event_id": 1104305,
+          "event_type": "FL",
+          "alert_level": "Green",
+          "name": "Flood in Argentina",
+          "latitude": -34.46,
+          "longitude": -58.539,
+          "start_date": "2026-11-26",
+          "end_date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "point_id": "buenos-aires",
+      "name": "Buenos Aires",
+      "date": "2026-12-10",
+      "commons_alert": false,
+      "forecast_mm": 4.37,
+      "heavy_gate_mm": 7.96,
+      "gdacs_events": [
+        {
+          "event_id": 1104305,
+          "event_type": "FL",
+          "alert_level": "Green",
+          "name": "Flood in Argentina",
+          "latitude": -34.46,
+          "longitude": -58.539,
+          "start_date": "2026-11-26",
+          "end_date": "2026-12-20"
+        }
+      ]
+    }
+  ],
   "hypothesis": {
     "id": "H22",
     "claim": "A public external disaster-alert stream can provide a useful independent benchmark for COMMONS attention changes.",
     "status": "insufficient",
-    "effect": "GDACS events 0; matched point-days 0; COMMONS overlap None",
+    "effect": "GDACS events 44; matched point-days 25; COMMONS overlap 0.04",
     "product_update": "Keep GDACS as an external audit signal only. It is not a local official warning feed and must not control ALERT."
   },
   "official_warning_gap": {
