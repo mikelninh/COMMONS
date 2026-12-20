@@ -5964,6 +5964,27 @@
         "transit": "ready",
         "water": "modeled fallback"
       }
+    },
+    {
+      "timestamp": "2026-12-20T12:15:09Z",
+      "metrics": {
+        "temperature_2m": 6.2,
+        "apparent_temperature": 3.7,
+        "precipitation": 0.0,
+        "wind_speed_10m": 5.6,
+        "pm2_5": 13.5,
+        "nitrogen_dioxide": 21.3,
+        "ozone": 19.0,
+        "river_discharge": 0.24,
+        "transit_vehicles": 600.0
+      },
+      "source_health": {
+        "weather": "ready",
+        "air": "ready",
+        "flood": "ready",
+        "transit": "ready",
+        "water": "modeled fallback"
+      }
     }
   ]
 }
