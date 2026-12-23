@@ -8870,7 +8870,9 @@
       "baseline": 1.5,
       "candidate_source": "Open-Meteo 12h forecast",
       "baseline_source": "persistence",
-      "status": "pending"
+      "status": "expired",
+      "resolved_at": "2026-12-23T18:59:08Z",
+      "reason": "collection missed the 90-minute scoring window"
     },
     {
       "id": "pm2_5:2026-12-23T01:23:53Z",
@@ -8883,7 +8885,9 @@
       "baseline": 28.5,
       "candidate_source": "CAMS via Open-Meteo 12h forecast",
       "baseline_source": "persistence",
-      "status": "pending"
+      "status": "expired",
+      "resolved_at": "2026-12-23T18:59:08Z",
+      "reason": "collection missed the 90-minute scoring window"
     },
     {
       "id": "temperature_2m:2026-12-23T09:58:43Z",
@@ -8907,6 +8911,32 @@
       "unit": "µg/m³",
       "candidate": 7.7,
       "baseline": 19.2,
+      "candidate_source": "CAMS via Open-Meteo 12h forecast",
+      "baseline_source": "persistence",
+      "status": "pending"
+    },
+    {
+      "id": "temperature_2m:2026-12-23T18:59:08Z",
+      "issued_at": "2026-12-23T18:59:08Z",
+      "target_at": "2026-12-24T07:00Z",
+      "horizon_hours": 12.0,
+      "metric": "temperature_2m",
+      "unit": "°C",
+      "candidate": 8.3,
+      "baseline": 4.5,
+      "candidate_source": "Open-Meteo 12h forecast",
+      "baseline_source": "persistence",
+      "status": "pending"
+    },
+    {
+      "id": "pm2_5:2026-12-23T18:59:08Z",
+      "issued_at": "2026-12-23T18:59:08Z",
+      "target_at": "2026-12-24T07:00Z",
+      "horizon_hours": 12.0,
+      "metric": "pm2_5",
+      "unit": "µg/m³",
+      "candidate": 3.7,
+      "baseline": 14.0,
       "candidate_source": "CAMS via Open-Meteo 12h forecast",
       "baseline_source": "persistence",
       "status": "pending"
