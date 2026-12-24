@@ -1,7 +1,7 @@
 {
   "schema_version": "0.1",
-  "generated_at": "2026-12-24T14:06:32.843181Z",
-  "previous_generated_at": "2026-12-24T06:16:21.066702Z",
+  "generated_at": "2026-12-24T23:01:32.821123Z",
+  "previous_generated_at": "2026-12-24T14:06:32.843181Z",
   "product": "COMMONS Morning Brief v1",
   "headline": "Nothing in the validated rainfall pilot needs your attention right now.",
   "close_message": "You are caught up.",
@@ -54,7 +54,7 @@
         "direction": "mixed",
         "supporting_models": 0,
         "models_compared": 3,
-        "median_delta_mm": 0.1,
+        "median_delta_mm": 0.0,
         "role": "context_only",
         "note": "Six-hour revision context is visible but does not change priority rank."
       },
