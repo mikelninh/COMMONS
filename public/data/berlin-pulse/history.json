@@ -6258,6 +6258,27 @@
         "transit": "unavailable: TimeoutError",
         "water": "modeled fallback"
       }
+    },
+    {
+      "timestamp": "2026-12-25T01:19:32Z",
+      "metrics": {
+        "temperature_2m": 5.9,
+        "apparent_temperature": 3.6,
+        "precipitation": 0.0,
+        "wind_speed_10m": 7.7,
+        "pm2_5": 7.2,
+        "nitrogen_dioxide": 10.3,
+        "ozone": 44.0,
+        "river_discharge": 0.52,
+        "transit_vehicles": 248.0
+      },
+      "source_health": {
+        "weather": "ready",
+        "air": "ready",
+        "flood": "ready",
+        "transit": "ready",
+        "water": "modeled fallback"
+      }
     }
   ]
 }
