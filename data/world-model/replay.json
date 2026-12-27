@@ -4,127 +4,6 @@
   "frame_count": 48,
   "frames": [
     {
-      "generated_at": "2026-12-04T20:56:08.024937Z",
-      "watchpoint": {
-        "name": "Nuwakot",
-        "country": "Nepal",
-        "latitude": 27.95,
-        "longitude": 85.18
-      },
-      "members": [
-        {
-          "provider": "ecmwf",
-          "label": "ECMWF IFS",
-          "start_date": "2026-12-04",
-          "precip_daily_mm": [
-            {
-              "date": "2026-12-04",
-              "mm": 0.0
-            },
-            {
-              "date": "2026-12-05",
-              "mm": 0.0
-            },
-            {
-              "date": "2026-12-06",
-              "mm": 0.0
-            }
-          ],
-          "precip_peak_daily_mm": 0.0,
-          "precip_peak_date": "2026-12-04",
-          "precip_72h_mm": 0.0,
-          "temp_max_72h_c": 20.7,
-          "temp_min_72h_c": 11.9,
-          "gust_max_72h_kmh": 27.7
-        },
-        {
-          "provider": "gfs",
-          "label": "NOAA GFS",
-          "start_date": "2026-12-04",
-          "precip_daily_mm": [
-            {
-              "date": "2026-12-04",
-              "mm": 0.0
-            },
-            {
-              "date": "2026-12-05",
-              "mm": 0.1
-            },
-            {
-              "date": "2026-12-06",
-              "mm": 5.7
-            }
-          ],
-          "precip_peak_daily_mm": 5.7,
-          "precip_peak_date": "2026-12-06",
-          "precip_72h_mm": 5.8,
-          "temp_max_72h_c": 21.2,
-          "temp_min_72h_c": 11.2,
-          "gust_max_72h_kmh": 8.6
-        },
-        {
-          "provider": "icon",
-          "label": "DWD ICON",
-          "start_date": "2026-12-04",
-          "precip_daily_mm": [
-            {
-              "date": "2026-12-04",
-              "mm": 0.0
-            },
-            {
-              "date": "2026-12-05",
-              "mm": 0.0
-            },
-            {
-              "date": "2026-12-06",
-              "mm": 0.0
-            }
-          ],
-          "precip_peak_daily_mm": 0.0,
-          "precip_peak_date": "2026-12-04",
-          "precip_72h_mm": 0.0,
-          "temp_max_72h_c": 20.2,
-          "temp_min_72h_c": 8.0,
-          "gust_max_72h_kmh": 19.8
-        }
-      ],
-      "consensus": {
-        "precip_daily_mm_median": [
-          {
-            "date": "2026-12-04",
-            "mm": 0.0
-          },
-          {
-            "date": "2026-12-05",
-            "mm": 0.0
-          },
-          {
-            "date": "2026-12-06",
-            "mm": 0.0
-          }
-        ],
-        "precip_peak_daily_mm_median": 0.0,
-        "precip_peak_date": "2026-12-04",
-        "precip_72h_mm_median": 0.0,
-        "temp_max_72h_c_median": 20.7,
-        "gust_max_72h_kmh_median": 19.8,
-        "precip_agreement": "low",
-        "temperature_agreement": "high",
-        "gust_agreement": "low"
-      },
-      "source_errors": [],
-      "weather_memory": {
-        "status": "insufficient_data",
-        "seasonal_percentile": null
-      },
-      "flood_signal": {
-        "status": "ok",
-        "forecast_peak_date": "2026-12-04",
-        "forecast_peak_discharge_m3s": 3.0,
-        "historical_percentile": 37.7
-      }
-    },
-    {
       "generated_at": "2026-12-05T07:56:39.795329Z",
       "watchpoint": {
         "name": "Nuwakot",
@@ -5809,6 +5688,127 @@
         "forecast_peak_date": "2027-01-08",
         "forecast_peak_discharge_m3s": 5.8,
         "historical_percentile": 57.4
+      }
+    },
+    {
+      "generated_at": "2026-12-27T05:54:11.796245Z",
+      "watchpoint": {
+        "name": "Nuwakot",
+        "country": "Nepal",
+        "latitude": 27.95,
+        "longitude": 85.18
+      },
+      "members": [
+        {
+          "provider": "ecmwf",
+          "label": "ECMWF IFS",
+          "start_date": "2026-12-27",
+          "precip_daily_mm": [
+            {
+              "date": "2026-12-27",
+              "mm": 0.1
+            },
+            {
+              "date": "2026-12-28",
+              "mm": 0.2
+            },
+            {
+              "date": "2026-12-29",
+              "mm": 1.6
+            }
+          ],
+          "precip_peak_daily_mm": 1.6,
+          "precip_peak_date": "2026-12-29",
+          "precip_72h_mm": 1.9,
+          "temp_max_72h_c": 22.2,
+          "temp_min_72h_c": 9.7,
+          "gust_max_72h_kmh": 29.2
+        },
+        {
+          "provider": "gfs",
+          "label": "NOAA GFS",
+          "start_date": "2026-12-27",
+          "precip_daily_mm": [
+            {
+              "date": "2026-12-27",
+              "mm": 0.0
+            },
+            {
+              "date": "2026-12-28",
+              "mm": 0.0
+            },
+            {
+              "date": "2026-12-29",
+              "mm": 0.0
+            }
+          ],
+          "precip_peak_daily_mm": 0.0,
+          "precip_peak_date": "2026-12-27",
+          "precip_72h_mm": 0.0,
+          "temp_max_72h_c": 24.5,
+          "temp_min_72h_c": 13.0,
+          "gust_max_72h_kmh": 27.4
+        },
+        {
+          "provider": "icon",
+          "label": "DWD ICON",
+          "start_date": "2026-12-27",
+          "precip_daily_mm": [
+            {
+              "date": "2026-12-27",
+              "mm": 0.0
+            },
+            {
+              "date": "2026-12-28",
+              "mm": 0.4
+            },
+            {
+              "date": "2026-12-29",
+              "mm": 1.1
+            }
+          ],
+          "precip_peak_daily_mm": 1.1,
+          "precip_peak_date": "2026-12-29",
+          "precip_72h_mm": 1.5,
+          "temp_max_72h_c": 19.4,
+          "temp_min_72h_c": 6.6,
+          "gust_max_72h_kmh": 16.6
+        }
+      ],
+      "consensus": {
+        "precip_daily_mm_median": [
+          {
+            "date": "2026-12-27",
+            "mm": 0.0
+          },
+          {
+            "date": "2026-12-28",
+            "mm": 0.2
+          },
+          {
+            "date": "2026-12-29",
+            "mm": 1.1
+          }
+        ],
+        "precip_peak_daily_mm_median": 1.1,
+        "precip_peak_date": "2026-12-29",
+        "precip_72h_mm_median": 1.5,
+        "temp_max_72h_c_median": 22.2,
+        "gust_max_72h_kmh_median": 27.4,
+        "precip_agreement": "low",
+        "temperature_agreement": "medium",
+        "gust_agreement": "low"
+      },
+      "source_errors": [],
+      "weather_memory": {
+        "status": "ok",
+        "seasonal_percentile": 44.0
+      },
+      "flood_signal": {
+        "status": "ok",
+        "forecast_peak_date": "2027-01-09",
+        "forecast_peak_discharge_m3s": 6.2,
+        "historical_percentile": 59.2
       }
     }
   ],
