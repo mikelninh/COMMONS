@@ -1,7 +1,7 @@
 {
   "schema_version": "0.1",
-  "generated_at": "2026-12-27T05:54:11.796245Z",
-  "previous_generated_at": "2026-12-26T21:57:31.592432Z",
+  "generated_at": "2026-12-27T13:29:12.484336Z",
+  "previous_generated_at": "2026-12-27T05:54:11.796245Z",
   "product": "COMMONS Morning Brief v1",
   "headline": "Nothing in the validated rainfall pilot needs your attention right now.",
   "close_message": "You are caught up.",
@@ -39,12 +39,12 @@
       "longitude": 120.98,
       "signal": "peak daily rainfall · next 72h",
       "state": "quiet",
-      "rank_score": 0.0672,
-      "forecast_peak_daily_mm": 2.0,
+      "rank_score": 0.0538,
+      "forecast_peak_daily_mm": 1.6,
       "forecast_peak_date": "2026-12-28",
-      "forecast_72h_mm": 3.7,
+      "forecast_72h_mm": 3.1,
       "heavy_rain_gate_mm": 29.76,
-      "gate_ratio": 0.0672,
+      "gate_ratio": 0.0538,
       "models_available": 3,
       "models_expected": 3,
       "source_errors": [],
@@ -54,7 +54,7 @@
         "direction": "mixed",
         "supporting_models": 0,
         "models_compared": 3,
-        "median_delta_mm": 0.4,
+        "median_delta_mm": -0.4,
         "role": "context_only",
         "note": "Six-hour revision context is visible but does not change priority rank."
       },
@@ -79,7 +79,16 @@
             "source": "worldpop_R2025A_2026_100m",
             "role": "context_only"
           },
-          "infrastructure": null,
+          "infrastructure": {
+            "health_facilities": 881,
+            "schools": 2117,
+            "power_substations": 97,
+            "bridges": 3134,
+            "major_road_segments": 5982,
+            "radius_km": 20.0,
+            "source": "OpenStreetMap via Overpass API",
+            "role": "context_only"
+          },
           "historical_consequence": {
             "nearby_events": 0,
             "consequential_events": 0,
@@ -93,6 +102,12 @@
             "id": "verify-local",
             "label": "Verify local authority warnings",
             "why": "COMMONS is research guidance, not an emergency authority.",
+            "authority": "human"
+          },
+          {
+            "id": "check-access",
+            "label": "Check critical access and services",
+            "why": "Nearby health, road, bridge or power assets can turn weather into disruption.",
             "authority": "human"
           },
           {
@@ -117,12 +132,12 @@
       "longitude": 85.18,
       "signal": "peak daily rainfall · next 72h",
       "state": "quiet",
-      "rank_score": 0.0224,
-      "forecast_peak_daily_mm": 1.1,
-      "forecast_peak_date": "2026-12-29",
-      "forecast_72h_mm": 1.5,
+      "rank_score": 0.0102,
+      "forecast_peak_daily_mm": 0.5,
+      "forecast_peak_date": "2026-12-28",
+      "forecast_72h_mm": 1.1,
       "heavy_rain_gate_mm": 49.18,
-      "gate_ratio": 0.0224,
+      "gate_ratio": 0.0102,
       "models_available": 3,
       "models_expected": 3,
       "source_errors": [],
@@ -132,12 +147,12 @@
         "direction": "mixed",
         "supporting_models": 0,
         "models_compared": 3,
-        "median_delta_mm": 0.5,
+        "median_delta_mm": -0.6,
         "role": "context_only",
         "note": "Six-hour revision context is visible but does not change priority rank."
       },
       "flood_context": {
-        "historical_percentile": 59.2,
+        "historical_percentile": 35.1,
         "forecast_peak_date": "2027-01-09",
         "role": "context_only",
         "note": "River percentile is context, not the rainfall alert gate."
@@ -162,7 +177,16 @@
             "source": "worldpop_R2025A_2026_100m",
             "role": "context_only"
           },
-          "infrastructure": null,
+          "infrastructure": {
+            "health_facilities": 13,
+            "schools": 465,
+            "power_substations": 9,
+            "bridges": 188,
+            "major_road_segments": 74,
+            "radius_km": 20.0,
+            "source": "OpenStreetMap via Overpass API",
+            "role": "context_only"
+          },
           "historical_consequence": {
             "nearby_events": 0,
             "consequential_events": 0,
@@ -176,6 +200,12 @@
             "id": "verify-local",
             "label": "Verify local authority warnings",
             "why": "COMMONS is research guidance, not an emergency authority.",
+            "authority": "human"
+          },
+          {
+            "id": "check-access",
+            "label": "Check critical access and services",
+            "why": "Nearby health, road, bridge or power assets can turn weather into disruption.",
             "authority": "human"
           },
           {
@@ -202,7 +232,7 @@
       "state": "quiet",
       "rank_score": 0.0057,
       "forecast_peak_daily_mm": 0.1,
-      "forecast_peak_date": "2026-12-27",
+      "forecast_peak_date": "2026-12-28",
       "forecast_72h_mm": 0.2,
       "heavy_rain_gate_mm": 17.4,
       "gate_ratio": 0.0057,
@@ -215,7 +245,7 @@
         "direction": "mixed",
         "supporting_models": 0,
         "models_compared": 3,
-        "median_delta_mm": -3.4,
+        "median_delta_mm": 0.0,
         "role": "context_only",
         "note": "Six-hour revision context is visible but does not change priority rank."
       },
@@ -240,7 +270,16 @@
             "source": "worldpop_R2025A_2026_100m",
             "role": "context_only"
           },
-          "infrastructure": null,
+          "infrastructure": {
+            "health_facilities": 1331,
+            "schools": 1197,
+            "power_substations": 298,
+            "bridges": 3530,
+            "major_road_segments": 2465,
+            "radius_km": 20.0,
+            "source": "OpenStreetMap via Overpass API",
+            "role": "context_only"
+          },
           "historical_consequence": {
             "nearby_events": 0,
             "consequential_events": 0,
@@ -254,6 +293,12 @@
             "id": "verify-local",
             "label": "Verify local authority warnings",
             "why": "COMMONS is research guidance, not an emergency authority.",
+            "authority": "human"
+          },
+          {
+            "id": "check-access",
+            "label": "Check critical access and services",
+            "why": "Nearby health, road, bridge or power assets can turn weather into disruption.",
             "authority": "human"
           },
           {
