@@ -1,35 +1,41 @@
 {
   "schema_version": "0.1",
   "source_period": {
-    "start": "2026-10-11",
-    "end": "2026-12-10",
-    "holdout_start": "2026-11-20"
+    "start": "2026-10-18",
+    "end": "2026-12-17",
+    "holdout_start": "2026-11-27"
   },
   "evidence_health": {
     "status": "insufficient",
-    "affected_points": 14,
+    "affected_points": 15,
     "request_mode": "batched_multi_coordinate",
-    "forecast_requests_expected": 42,
-    "expected_forecast_bundles": 546,
-    "observed_forecast_bundles": 507,
-    "forecast_bundle_ratio": 0.9286,
+    "forecast_requests_expected": 45,
+    "expected_forecast_bundles": 585,
+    "observed_forecast_bundles": 533,
+    "forecast_bundle_ratio": 0.9111,
     "actual_point_ratio": 1.0
   },
   "source_errors": [
     {
-      "point_id": "chennai",
-      "cell": "batched_spatial_cells",
-      "provider": "ecmwf",
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "point_id": "istanbul",
+      "point_id": "nairobi",
       "cell": "batched_spatial_cells",
       "provider": "ecmwf",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "point_id": "istanbul",
+      "point_id": "osaka",
+      "cell": "batched_spatial_cells",
+      "provider": "ecmwf",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "point_id": "lagos",
+      "cell": "batched_spatial_cells",
+      "provider": "icon",
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "point_id": "accra",
       "cell": "batched_spatial_cells",
       "provider": "gfs",
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
@@ -57,249 +63,282 @@
   },
   "live_semantics_correction": {
     "h21_exact_day_deep_cases": 27,
-    "evaluable": 25,
-    "no_longer_deep_under_live_72h_window": 9,
-    "would_alert_under_live_72h_window": 5,
+    "evaluable": 23,
+    "no_longer_deep_under_live_72h_window": 6,
+    "would_alert_under_live_72h_window": 4,
     "note": "H21 classified one target day at a 3-day lead. Morning Brief instead looks across the next three target days at lead 1/2/3."
   },
-  "case_count": 216,
+  "case_count": 198,
   "development": {
-    "end_date": "2026-11-28",
+    "end_date": "2026-12-05",
     "baseline": {
-      "cases": 108,
-      "heavy_events": 46,
-      "alerts": 25,
-      "true_positives": 22,
-      "false_alerts": 3,
-      "precision": 0.88,
-      "recall": 0.4783,
-      "false_alerts_per_100": 2.78,
-      "baseline_deep_misses": 18,
+      "cases": 99,
+      "heavy_events": 17,
+      "alerts": 13,
+      "true_positives": 6,
+      "false_alerts": 7,
+      "precision": 0.4615,
+      "recall": 0.3529,
+      "false_alerts_per_100": 7.07,
+      "baseline_deep_misses": 10,
       "deep_misses_recovered": 0,
       "deep_miss_recovery_rate": 0.0
     },
-    "selected_strategy": "spatial_max_25km",
+    "selected_strategy": "spatial_mean_100km",
     "selection": {
       "metrics": {
-        "cases": 108,
-        "heavy_events": 46,
-        "alerts": 38,
-        "true_positives": 33,
+        "cases": 99,
+        "heavy_events": 17,
+        "alerts": 13,
+        "true_positives": 8,
         "false_alerts": 5,
-        "precision": 0.8684,
-        "recall": 0.7174,
-        "false_alerts_per_100": 4.63,
-        "baseline_deep_misses": 18,
-        "deep_misses_recovered": 6,
-        "deep_miss_recovery_rate": 0.3333
+        "precision": 0.6154,
+        "recall": 0.4706,
+        "false_alerts_per_100": 5.05,
+        "baseline_deep_misses": 10,
+        "deep_misses_recovered": 4,
+        "deep_miss_recovery_rate": 0.4
       },
       "comparison": {
-        "incremental_false_alerts_per_100": 1.85,
-        "precision_change": -0.0116,
-        "recall_change": 0.2391
+        "incremental_false_alerts_per_100": -2.02,
+        "precision_change": 0.1539,
+        "recall_change": 0.1177
       },
       "passes": true
     }
   },
   "test": {
     "baseline": {
-      "cases": 108,
-      "heavy_events": 33,
-      "alerts": 22,
-      "true_positives": 15,
-      "false_alerts": 7,
-      "precision": 0.6818,
-      "recall": 0.4545,
-      "false_alerts_per_100": 6.48,
-      "baseline_deep_misses": 14,
+      "cases": 99,
+      "heavy_events": 42,
+      "alerts": 23,
+      "true_positives": 21,
+      "false_alerts": 2,
+      "precision": 0.913,
+      "recall": 0.5,
+      "false_alerts_per_100": 2.02,
+      "baseline_deep_misses": 17,
       "deep_misses_recovered": 0,
       "deep_miss_recovery_rate": 0.0
     },
-    "selected_strategy": "spatial_max_25km",
+    "selected_strategy": "spatial_mean_100km",
     "selected": {
-      "cases": 108,
-      "heavy_events": 33,
-      "alerts": 34,
-      "true_positives": 24,
-      "false_alerts": 10,
-      "precision": 0.7059,
-      "recall": 0.7273,
-      "false_alerts_per_100": 9.26,
-      "baseline_deep_misses": 14,
-      "deep_misses_recovered": 6,
-      "deep_miss_recovery_rate": 0.4286
+      "cases": 99,
+      "heavy_events": 42,
+      "alerts": 31,
+      "true_positives": 23,
+      "false_alerts": 8,
+      "precision": 0.7419,
+      "recall": 0.5476,
+      "false_alerts_per_100": 8.08,
+      "baseline_deep_misses": 17,
+      "deep_misses_recovered": 3,
+      "deep_miss_recovery_rate": 0.1765
     },
     "comparison": {
-      "incremental_false_alerts_per_100": 2.78,
-      "precision_change": 0.0241,
-      "recall_change": 0.2728
+      "incremental_false_alerts_per_100": 6.06,
+      "precision_change": -0.1711,
+      "recall_change": 0.0476
     },
-    "passes_guardrails": true
+    "passes_guardrails": false
   },
   "failure_taxonomy": {
-    "deep_misses": 14,
+    "deep_misses": 17,
     "counts": {
-      "model_and_spatial": 10,
-      "one_model_saw_it": 0,
-      "spatial_displacement": 0,
-      "consensus_blind": 4
+      "model_and_spatial": 8,
+      "one_model_saw_it": 4,
+      "spatial_displacement": 3,
+      "consensus_blind": 2
     },
-    "low_absolute_gate_misses": 8,
-    "extreme_observed_misses": 10,
+    "low_absolute_gate_misses": 7,
+    "extreme_observed_misses": 5,
     "examples": [
-      {
-        "point_id": "manila",
-        "decision_date": "2026-11-29",
-        "observed_peak_mm": 24.2,
-        "heavy_gate_mm": 1.35,
-        "baseline_score": 0.4444,
-        "any_model_score": 7.5111,
-        "selected_strategy": "spatial_max_25km",
-        "selected_score": 0.963,
-        "failure_mode": "model_and_spatial"
-      },
-      {
-        "point_id": "singapore",
-        "decision_date": "2026-11-29",
-        "observed_peak_mm": 27.1,
-        "heavy_gate_mm": 23.05,
-        "baseline_score": 0.6625,
-        "any_model_score": 0.7809,
-        "selected_strategy": "spatial_max_25km",
-        "selected_score": 0.7792,
-        "failure_mode": "consensus_blind"
-      },
-      {
-        "point_id": "lagos",
-        "decision_date": "2026-11-29",
-        "observed_peak_mm": 7.3,
-        "heavy_gate_mm": 7.21,
-        "baseline_score": 0.3467,
-        "any_model_score": 0.7448,
-        "selected_strategy": "spatial_max_25km",
-        "selected_score": 0.527,
-        "failure_mode": "consensus_blind"
-      },
-      {
-        "point_id": "accra",
-        "decision_date": "2026-11-29",
-        "observed_peak_mm": 16.3,
-        "heavy_gate_mm": 6.68,
-        "baseline_score": 0.2545,
-        "any_model_score": 0.524,
-        "selected_strategy": "spatial_max_25km",
-        "selected_score": 0.494,
-        "failure_mode": "consensus_blind"
-      },
-      {
-        "point_id": "manila",
-        "decision_date": "2026-11-30",
-        "observed_peak_mm": 12.7,
-        "heavy_gate_mm": 1.35,
-        "baseline_score": 0.2222,
-        "any_model_score": 2.7778,
-        "selected_strategy": "spatial_max_25km",
-        "selected_score": 0.5926,
-        "failure_mode": "model_and_spatial"
-      },
-      {
-        "point_id": "jakarta",
-        "decision_date": "2026-11-30",
-        "observed_peak_mm": 26.4,
-        "heavy_gate_mm": 8.56,
-        "baseline_score": 0.7944,
-        "any_model_score": 1.5327,
-        "selected_strategy": "spatial_max_25km",
-        "selected_score": 1.2734,
-        "failure_mode": "model_and_spatial"
-      },
-      {
-        "point_id": "lagos",
-        "decision_date": "2026-11-30",
-        "observed_peak_mm": 7.3,
-        "heavy_gate_mm": 7.21,
-        "baseline_score": 0.6241,
-        "any_model_score": 1.3564,
-        "selected_strategy": "spatial_max_25km",
-        "selected_score": 0.749,
-        "failure_mode": "model_and_spatial"
-      },
-      {
-        "point_id": "manila",
-        "decision_date": "2026-12-01",
-        "observed_peak_mm": 12.7,
-        "heavy_gate_mm": 1.35,
-        "baseline_score": 0.1481,
-        "any_model_score": 2.2593,
-        "selected_strategy": "spatial_max_25km",
-        "selected_score": 1.1852,
-        "failure_mode": "model_and_spatial"
-      },
-      {
-        "point_id": "jakarta",
-        "decision_date": "2026-12-01",
-        "observed_peak_mm": 26.4,
-        "heavy_gate_mm": 8.56,
-        "baseline_score": 0.4673,
-        "any_model_score": 2.3248,
-        "selected_strategy": "spatial_max_25km",
-        "selected_score": 1.4252,
-        "failure_mode": "model_and_spatial"
-      },
-      {
-        "point_id": "manila",
-        "decision_date": "2026-12-02",
-        "observed_peak_mm": 12.7,
-        "heavy_gate_mm": 1.35,
-        "baseline_score": 0.7111,
-        "any_model_score": 1.7037,
-        "selected_strategy": "spatial_max_25km",
-        "selected_score": 1.6741,
-        "failure_mode": "model_and_spatial"
-      },
-      {
-        "point_id": "nairobi",
-        "decision_date": "2026-12-04",
-        "observed_peak_mm": 10.3,
-        "heavy_gate_mm": 2.35,
-        "baseline_score": 0.1702,
-        "any_model_score": 1.7617,
-        "selected_strategy": "spatial_max_25km",
-        "selected_score": 1.1064,
-        "failure_mode": "model_and_spatial"
-      },
-      {
-        "point_id": "nairobi",
-        "decision_date": "2026-12-05",
-        "observed_peak_mm": 10.3,
-        "heavy_gate_mm": 2.35,
-        "baseline_score": 0.383,
-        "any_model_score": 2.566,
-        "selected_strategy": "spatial_max_25km",
-        "selected_score": 1.5617,
-        "failure_mode": "model_and_spatial"
-      },
-      {
-        "point_id": "nairobi",
-        "decision_date": "2026-12-06",
-        "observed_peak_mm": 10.3,
-        "heavy_gate_mm": 2.35,
-        "baseline_score": 0.6809,
-        "any_model_score": 5.3064,
-        "selected_strategy": "spatial_max_25km",
-        "selected_score": 0.7234,
-        "failure_mode": "model_and_spatial"
-      },
       {
         "point_id": "warsaw",
         "decision_date": "2026-12-07",
         "observed_peak_mm": 5.0,
-        "heavy_gate_mm": 4.2,
-        "baseline_score": 0.619,
-        "any_model_score": 0.8976,
-        "selected_strategy": "spatial_max_25km",
-        "selected_score": 0.7857,
+        "heavy_gate_mm": 4.29,
+        "baseline_score": 0.6061,
+        "any_model_score": 0.8788,
+        "selected_strategy": "spatial_mean_100km",
+        "selected_score": 0.5747,
         "failure_mode": "consensus_blind"
+      },
+      {
+        "point_id": "delhi",
+        "decision_date": "2026-12-08",
+        "observed_peak_mm": 0.6,
+        "heavy_gate_mm": 0.21,
+        "baseline_score": 0.0,
+        "any_model_score": 22.0952,
+        "selected_strategy": "spatial_mean_100km",
+        "selected_score": 1.8315,
+        "failure_mode": "model_and_spatial"
+      },
+      {
+        "point_id": "jakarta",
+        "decision_date": "2026-12-08",
+        "observed_peak_mm": 44.1,
+        "heavy_gate_mm": 13.71,
+        "baseline_score": 0.4595,
+        "any_model_score": 1.3931,
+        "selected_strategy": "spatial_mean_100km",
+        "selected_score": 0.7333,
+        "failure_mode": "model_and_spatial"
+      },
+      {
+        "point_id": "buenos-aires",
+        "decision_date": "2026-12-08",
+        "observed_peak_mm": 13.5,
+        "heavy_gate_mm": 7.96,
+        "baseline_score": 0.7789,
+        "any_model_score": 1.1658,
+        "selected_strategy": "spatial_mean_100km",
+        "selected_score": 0.9284,
+        "failure_mode": "model_and_spatial"
+      },
+      {
+        "point_id": "nuwakot",
+        "decision_date": "2026-12-09",
+        "observed_peak_mm": 13.3,
+        "heavy_gate_mm": 4.9,
+        "baseline_score": 0.7469,
+        "any_model_score": 0.8776,
+        "selected_strategy": "spatial_mean_100km",
+        "selected_score": 0.8826,
+        "failure_mode": "spatial_displacement"
+      },
+      {
+        "point_id": "delhi",
+        "decision_date": "2026-12-09",
+        "observed_peak_mm": 0.6,
+        "heavy_gate_mm": 0.21,
+        "baseline_score": 0.0,
+        "any_model_score": 4.4762,
+        "selected_strategy": "spatial_mean_100km",
+        "selected_score": 1.8498,
+        "failure_mode": "model_and_spatial"
+      },
+      {
+        "point_id": "jakarta",
+        "decision_date": "2026-12-09",
+        "observed_peak_mm": 44.1,
+        "heavy_gate_mm": 13.71,
+        "baseline_score": 0.6061,
+        "any_model_score": 2.2684,
+        "selected_strategy": "spatial_mean_100km",
+        "selected_score": 0.7875,
+        "failure_mode": "model_and_spatial"
+      },
+      {
+        "point_id": "buenos-aires",
+        "decision_date": "2026-12-10",
+        "observed_peak_mm": 8.0,
+        "heavy_gate_mm": 7.96,
+        "baseline_score": 0.0126,
+        "any_model_score": 0.2764,
+        "selected_strategy": "spatial_mean_100km",
+        "selected_score": 0.0511,
+        "failure_mode": "consensus_blind"
+      },
+      {
+        "point_id": "hanoi",
+        "decision_date": "2026-12-12",
+        "observed_peak_mm": 8.3,
+        "heavy_gate_mm": 8.11,
+        "baseline_score": 0.2861,
+        "any_model_score": 0.5425,
+        "selected_strategy": "spatial_mean_100km",
+        "selected_score": 0.5207,
+        "failure_mode": "spatial_displacement"
+      },
+      {
+        "point_id": "recife",
+        "decision_date": "2026-12-12",
+        "observed_peak_mm": 2.0,
+        "heavy_gate_mm": 1.91,
+        "baseline_score": 0.3665,
+        "any_model_score": 1.712,
+        "selected_strategy": "spatial_mean_100km",
+        "selected_score": 0.3033,
+        "failure_mode": "one_model_saw_it"
+      },
+      {
+        "point_id": "buenos-aires",
+        "decision_date": "2026-12-12",
+        "observed_peak_mm": 8.0,
+        "heavy_gate_mm": 7.96,
+        "baseline_score": 0.603,
+        "any_model_score": 2.0352,
+        "selected_strategy": "spatial_mean_100km",
+        "selected_score": 0.6861,
+        "failure_mode": "model_and_spatial"
+      },
+      {
+        "point_id": "hanoi",
+        "decision_date": "2026-12-13",
+        "observed_peak_mm": 9.6,
+        "heavy_gate_mm": 8.11,
+        "baseline_score": 0.5549,
+        "any_model_score": 0.6079,
+        "selected_strategy": "spatial_mean_100km",
+        "selected_score": 0.5791,
+        "failure_mode": "spatial_displacement"
+      },
+      {
+        "point_id": "recife",
+        "decision_date": "2026-12-13",
+        "observed_peak_mm": 2.0,
+        "heavy_gate_mm": 1.91,
+        "baseline_score": 0.7696,
+        "any_model_score": 1.2251,
+        "selected_strategy": "spatial_mean_100km",
+        "selected_score": 0.4068,
+        "failure_mode": "one_model_saw_it"
+      },
+      {
+        "point_id": "hanoi",
+        "decision_date": "2026-12-14",
+        "observed_peak_mm": 9.6,
+        "heavy_gate_mm": 8.11,
+        "baseline_score": 0.5549,
+        "any_model_score": 1.2404,
+        "selected_strategy": "spatial_mean_100km",
+        "selected_score": 0.6457,
+        "failure_mode": "model_and_spatial"
+      },
+      {
+        "point_id": "jakarta",
+        "decision_date": "2026-12-14",
+        "observed_peak_mm": 17.5,
+        "heavy_gate_mm": 13.71,
+        "baseline_score": 0.6783,
+        "any_model_score": 1.55,
+        "selected_strategy": "spatial_mean_100km",
+        "selected_score": 1.0066,
+        "failure_mode": "model_and_spatial"
+      },
+      {
+        "point_id": "singapore",
+        "decision_date": "2026-12-14",
+        "observed_peak_mm": 41.6,
+        "heavy_gate_mm": 23.79,
+        "baseline_score": 0.6137,
+        "any_model_score": 1.119,
+        "selected_strategy": "spatial_mean_100km",
+        "selected_score": 0.5499,
+        "failure_mode": "one_model_saw_it"
+      },
+      {
+        "point_id": "recife",
+        "decision_date": "2026-12-14",
+        "observed_peak_mm": 2.0,
+        "heavy_gate_mm": 1.91,
+        "baseline_score": 0.4712,
+        "any_model_score": 2.4817,
+        "selected_strategy": "spatial_mean_100km",
+        "selected_score": 0.4201,
+        "failure_mode": "one_model_saw_it"
       }
     ]
   },
@@ -307,7 +346,7 @@
     "id": "H23",
     "claim": "A predeclared spatial or single-model rescue strategy recovers at least 20% of live-window deep misses while adding no more than 3 false alerts per 100 decisions and losing no more than 5 percentage points of precision.",
     "status": "insufficient",
-    "effect": "selected spatial_max_25km; test deep-miss recovery 0.4286; incremental false alerts 2.78/100; precision change 0.0241",
+    "effect": "selected spatial_mean_100km; test deep-miss recovery 0.1765; incremental false alerts 6.06/100; precision change -0.1711",
     "product_update": "Keep H23 observational until the spatial evidence and final test contain enough complete deep-miss cases."
   },
   "limitations": [

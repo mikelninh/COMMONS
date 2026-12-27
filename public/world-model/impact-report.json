@@ -1,10 +1,10 @@
 {
   "schema_version": "0.1",
   "product": "COMMONS Impact v0",
-  "generated_at": "2026-12-20T11:28:02.810778Z",
+  "generated_at": "2026-12-27T12:21:37.651777Z",
   "period": {
-    "start": "2024-12-20",
-    "end": "2026-12-20"
+    "start": "2024-12-27",
+    "end": "2026-12-27"
   },
   "benchmark_period": {
     "start": "2023-01-01",
@@ -13,11 +13,46 @@
   "principle": "Hazard, exposure, infrastructure and historical consequence stay visible as separate components. No opaque production risk score.",
   "source_health": {
     "gdacs_profile_events": 100,
-    "gdacs_benchmark_events": 299,
+    "gdacs_benchmark_events": 300,
     "emdat_labels": 20,
-    "emdat_coverage": 0.0669,
+    "emdat_coverage": 0.0667,
     "profiles": 3,
     "source_errors": [
+      {
+        "source": "EM-DAT",
+        "event_key": "FL|1103512",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "EM-DAT",
+        "event_key": "TC|1001216",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "EM-DAT",
+        "event_key": "TC|1001218",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "EM-DAT",
+        "event_key": "TC|1001213",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "EM-DAT",
+        "event_key": "FL|1103532",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "EM-DAT",
+        "event_key": "FL|1103529",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "EM-DAT",
+        "event_key": "TC|1001212",
+        "error": "HTTP Error 404: Not Found"
+      },
       {
         "source": "EM-DAT",
         "event_key": "FL|1103546",
@@ -30,22 +65,7 @@
       },
       {
         "source": "EM-DAT",
-        "event_key": "FL|1103532",
-        "error": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "EM-DAT",
         "event_key": "FL|1103526",
-        "error": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "EM-DAT",
-        "event_key": "TC|1001218",
-        "error": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "EM-DAT",
-        "event_key": "FL|1103520",
         "error": "HTTP Error 404: Not Found"
       },
       {
@@ -55,42 +75,12 @@
       },
       {
         "source": "EM-DAT",
+        "event_key": "FL|1103520",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "EM-DAT",
         "event_key": "FL|1103524",
-        "error": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "EM-DAT",
-        "event_key": "TC|1001213",
-        "error": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "EM-DAT",
-        "event_key": "FL|1103527",
-        "error": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "EM-DAT",
-        "event_key": "TC|1001212",
-        "error": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "EM-DAT",
-        "event_key": "FL|1103521",
-        "error": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "EM-DAT",
-        "event_key": "FL|1103531",
-        "error": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "EM-DAT",
-        "event_key": "FL|1103525",
-        "error": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "EM-DAT",
-        "event_key": "FL|1103504",
         "error": "HTTP Error 404: Not Found"
       },
       {
@@ -100,17 +90,22 @@
       },
       {
         "source": "EM-DAT",
-        "event_key": "FL|1103517",
+        "event_key": "FL|1103527",
         "error": "HTTP Error 404: Not Found"
       },
       {
         "source": "EM-DAT",
-        "event_key": "FL|1103515",
+        "event_key": "FL|1103531",
         "error": "HTTP Error 404: Not Found"
       },
       {
         "source": "EM-DAT",
-        "event_key": "FL|1103514",
+        "event_key": "FL|1103521",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "EM-DAT",
+        "event_key": "FL|1103525",
         "error": "HTTP Error 404: Not Found"
       },
       {
@@ -120,7 +115,22 @@
       },
       {
         "source": "EM-DAT",
-        "event_key": "FL|1103496",
+        "event_key": "FL|1103514",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "EM-DAT",
+        "event_key": "FL|1103515",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "EM-DAT",
+        "event_key": "FL|1103504",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "EM-DAT",
+        "event_key": "FL|1103517",
         "error": "HTTP Error 404: Not Found"
       },
       {
@@ -130,12 +140,22 @@
       },
       {
         "source": "EM-DAT",
+        "event_key": "FL|1103511",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "EM-DAT",
+        "event_key": "FL|1103554",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "EM-DAT",
         "event_key": "FL|1103513",
         "error": "HTTP Error 404: Not Found"
       },
       {
         "source": "EM-DAT",
-        "event_key": "FL|1103511",
+        "event_key": "FL|1103442",
         "error": "HTTP Error 404: Not Found"
       },
       {
@@ -150,27 +170,7 @@
       },
       {
         "source": "EM-DAT",
-        "event_key": "FL|1103508",
-        "error": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "EM-DAT",
-        "event_key": "FL|1103442",
-        "error": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "EM-DAT",
-        "event_key": "FL|1103554",
-        "error": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "EM-DAT",
-        "event_key": "FL|1103519",
-        "error": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "EM-DAT",
-        "event_key": "FL|1103506",
+        "event_key": "FL|1103496",
         "error": "HTTP Error 404: Not Found"
       },
       {
@@ -180,7 +180,7 @@
       },
       {
         "source": "EM-DAT",
-        "event_key": "FL|1103503",
+        "event_key": "FL|1103508",
         "error": "HTTP Error 404: Not Found"
       },
       {
@@ -190,7 +190,7 @@
       },
       {
         "source": "EM-DAT",
-        "event_key": "FL|1103443",
+        "event_key": "FL|1103519",
         "error": "HTTP Error 404: Not Found"
       },
       {
@@ -200,7 +200,7 @@
       },
       {
         "source": "EM-DAT",
-        "event_key": "FL|1103498",
+        "event_key": "FL|1103506",
         "error": "HTTP Error 404: Not Found"
       },
       {
@@ -210,12 +210,17 @@
       },
       {
         "source": "EM-DAT",
+        "event_key": "FL|1103503",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "EM-DAT",
         "event_key": "FL|1103499",
         "error": "HTTP Error 404: Not Found"
       },
       {
         "source": "EM-DAT",
-        "event_key": "FL|1103481",
+        "event_key": "FL|1103497",
         "error": "HTTP Error 404: Not Found"
       },
       {
@@ -225,7 +230,7 @@
       },
       {
         "source": "EM-DAT",
-        "event_key": "FL|1103471",
+        "event_key": "FL|1103443",
         "error": "HTTP Error 404: Not Found"
       },
       {
@@ -240,12 +245,17 @@
       },
       {
         "source": "EM-DAT",
-        "event_key": "FL|1103483",
+        "event_key": "FL|1103481",
         "error": "HTTP Error 404: Not Found"
       },
       {
         "source": "EM-DAT",
-        "event_key": "FL|1103492",
+        "event_key": "FL|1103498",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "EM-DAT",
+        "event_key": "FL|1103471",
         "error": "HTTP Error 404: Not Found"
       },
       {
@@ -255,27 +265,7 @@
       },
       {
         "source": "EM-DAT",
-        "event_key": "FL|1103497",
-        "error": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "EM-DAT",
-        "event_key": "TC|1001203",
-        "error": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "EM-DAT",
-        "event_key": "FL|1103486",
-        "error": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "EM-DAT",
-        "event_key": "FL|1103474",
-        "error": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "EM-DAT",
-        "event_key": "TC|1001204",
+        "event_key": "FL|1103445",
         "error": "HTTP Error 404: Not Found"
       },
       {
@@ -285,17 +275,12 @@
       },
       {
         "source": "EM-DAT",
-        "event_key": "FL|1103445",
+        "event_key": "FL|1103492",
         "error": "HTTP Error 404: Not Found"
       },
       {
         "source": "EM-DAT",
-        "event_key": "TC|1001205",
-        "error": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "EM-DAT",
-        "event_key": "FL|1103495",
+        "event_key": "FL|1103483",
         "error": "HTTP Error 404: Not Found"
       },
       {
@@ -305,7 +290,27 @@
       },
       {
         "source": "EM-DAT",
+        "event_key": "FL|1103495",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "EM-DAT",
+        "event_key": "TC|1001203",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "EM-DAT",
         "event_key": "FL|1103484",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "EM-DAT",
+        "event_key": "FL|1103474",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "EM-DAT",
+        "event_key": "FL|1103486",
         "error": "HTTP Error 404: Not Found"
       },
       {
@@ -315,27 +320,12 @@
       },
       {
         "source": "EM-DAT",
-        "event_key": "FL|1103485",
-        "error": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "EM-DAT",
         "event_key": "FL|1103451",
         "error": "HTTP Error 404: Not Found"
       },
       {
         "source": "EM-DAT",
-        "event_key": "FL|1103477",
-        "error": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "EM-DAT",
-        "event_key": "FL|1103501",
-        "error": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "EM-DAT",
-        "event_key": "FL|1103475",
+        "event_key": "TC|1001204",
         "error": "HTTP Error 404: Not Found"
       },
       {
@@ -345,12 +335,7 @@
       },
       {
         "source": "EM-DAT",
-        "event_key": "FL|1103433",
-        "error": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "EM-DAT",
-        "event_key": "FL|1103468",
+        "event_key": "TC|1001205",
         "error": "HTTP Error 404: Not Found"
       },
       {
@@ -360,12 +345,22 @@
       },
       {
         "source": "EM-DAT",
+        "event_key": "FL|1103433",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "EM-DAT",
+        "event_key": "FL|1103501",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "EM-DAT",
         "event_key": "FL|1103472",
         "error": "HTTP Error 404: Not Found"
       },
       {
         "source": "EM-DAT",
-        "event_key": "FL|1103476",
+        "event_key": "FL|1103475",
         "error": "HTTP Error 404: Not Found"
       },
       {
@@ -375,22 +370,12 @@
       },
       {
         "source": "EM-DAT",
-        "event_key": "TC|1001200",
+        "event_key": "FL|1103485",
         "error": "HTTP Error 404: Not Found"
       },
       {
         "source": "EM-DAT",
-        "event_key": "TC|1001201",
-        "error": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "EM-DAT",
-        "event_key": "FL|1103467",
-        "error": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "EM-DAT",
-        "event_key": "FL|1103439",
+        "event_key": "FL|1103477",
         "error": "HTTP Error 404: Not Found"
       },
       {
@@ -400,22 +385,37 @@
       },
       {
         "source": "EM-DAT",
+        "event_key": "FL|1103439",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "EM-DAT",
+        "event_key": "FL|1103467",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "EM-DAT",
+        "event_key": "TC|1001201",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "EM-DAT",
+        "event_key": "FL|1103476",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "EM-DAT",
+        "event_key": "TC|1001200",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "EM-DAT",
+        "event_key": "FL|1103468",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "EM-DAT",
         "event_key": "FL|1103463",
-        "error": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "EM-DAT",
-        "event_key": "FL|1103462",
-        "error": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "EM-DAT",
-        "event_key": "FL|1103480",
-        "error": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "EM-DAT",
-        "event_key": "FL|1103444",
         "error": "HTTP Error 404: Not Found"
       },
       {
@@ -425,12 +425,17 @@
       },
       {
         "source": "EM-DAT",
+        "event_key": "FL|1103480",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "EM-DAT",
         "event_key": "FL|1103431",
         "error": "HTTP Error 404: Not Found"
       },
       {
         "source": "EM-DAT",
-        "event_key": "FL|1103438",
+        "event_key": "FL|1103462",
         "error": "HTTP Error 404: Not Found"
       },
       {
@@ -440,7 +445,12 @@
       },
       {
         "source": "EM-DAT",
-        "event_key": "FL|1103453",
+        "event_key": "FL|1103444",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "EM-DAT",
+        "event_key": "FL|1103438",
         "error": "HTTP Error 404: Not Found"
       },
       {
@@ -450,37 +460,7 @@
       },
       {
         "source": "EM-DAT",
-        "event_key": "FL|1103470",
-        "error": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "EM-DAT",
         "event_key": "TC|1001198",
-        "error": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "EM-DAT",
-        "event_key": "FL|1103455",
-        "error": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "EM-DAT",
-        "event_key": "TC|1001197",
-        "error": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "EM-DAT",
-        "event_key": "FL|1103437",
-        "error": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "EM-DAT",
-        "event_key": "FL|1103409",
-        "error": "HTTP Error 404: Not Found"
-      },
-      {
-        "source": "EM-DAT",
-        "event_key": "FL|1103452",
         "error": "HTTP Error 404: Not Found"
       },
       {
@@ -490,7 +470,17 @@
       },
       {
         "source": "EM-DAT",
-        "event_key": "FL|1103450",
+        "event_key": "FL|1103455",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "EM-DAT",
+        "event_key": "FL|1103470",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "EM-DAT",
+        "event_key": "FL|1103453",
         "error": "HTTP Error 404: Not Found"
       },
       {
@@ -500,23 +490,33 @@
       },
       {
         "source": "EM-DAT",
+        "event_key": "FL|1103452",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "EM-DAT",
+        "event_key": "FL|1103409",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "EM-DAT",
+        "event_key": "TC|1001197",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "EM-DAT",
+        "event_key": "FL|1103450",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "EM-DAT",
         "event_key": "FL|1103448",
         "error": "HTTP Error 404: Not Found"
       },
       {
-        "source": "OpenStreetMap/Overpass",
-        "point_id": "nuwakot",
-        "error": "All Overpass endpoints failed: Expecting value: line 1 column 1 (char 0)"
-      },
-      {
-        "source": "OpenStreetMap/Overpass",
-        "point_id": "manila",
-        "error": "All Overpass endpoints failed: Expecting value: line 1 column 1 (char 0)"
-      },
-      {
-        "source": "OpenStreetMap/Overpass",
-        "point_id": "delhi",
-        "error": "All Overpass endpoints failed: Expecting value: line 1 column 1 (char 0)"
+        "source": "EM-DAT",
+        "event_key": "FL|1103449",
+        "error": "HTTP Error 404: Not Found"
       }
     ]
   },
@@ -536,7 +536,16 @@
           "source": "worldpop_R2025A_2026_100m",
           "role": "context_only"
         },
-        "infrastructure": null,
+        "infrastructure": {
+          "health_facilities": 13,
+          "schools": 465,
+          "power_substations": 9,
+          "bridges": 188,
+          "major_road_segments": 74,
+          "radius_km": 20.0,
+          "source": "OpenStreetMap via Overpass API",
+          "role": "context_only"
+        },
         "historical_consequence": {
           "nearby_events": 0,
           "consequential_events": 0,
@@ -550,6 +559,12 @@
           "id": "verify-local",
           "label": "Verify local authority warnings",
           "why": "COMMONS is research guidance, not an emergency authority.",
+          "authority": "human"
+        },
+        {
+          "id": "check-access",
+          "label": "Check critical access and services",
+          "why": "Nearby health, road, bridge or power assets can turn weather into disruption.",
           "authority": "human"
         },
         {
@@ -575,7 +590,16 @@
           "source": "worldpop_R2025A_2026_100m",
           "role": "context_only"
         },
-        "infrastructure": null,
+        "infrastructure": {
+          "health_facilities": 881,
+          "schools": 2117,
+          "power_substations": 97,
+          "bridges": 3134,
+          "major_road_segments": 5982,
+          "radius_km": 20.0,
+          "source": "OpenStreetMap via Overpass API",
+          "role": "context_only"
+        },
         "historical_consequence": {
           "nearby_events": 0,
           "consequential_events": 0,
@@ -589,6 +613,12 @@
           "id": "verify-local",
           "label": "Verify local authority warnings",
           "why": "COMMONS is research guidance, not an emergency authority.",
+          "authority": "human"
+        },
+        {
+          "id": "check-access",
+          "label": "Check critical access and services",
+          "why": "Nearby health, road, bridge or power assets can turn weather into disruption.",
           "authority": "human"
         },
         {
@@ -614,7 +644,16 @@
           "source": "worldpop_R2025A_2026_100m",
           "role": "context_only"
         },
-        "infrastructure": null,
+        "infrastructure": {
+          "health_facilities": 1331,
+          "schools": 1197,
+          "power_substations": 298,
+          "bridges": 3530,
+          "major_road_segments": 2465,
+          "radius_km": 20.0,
+          "source": "OpenStreetMap via Overpass API",
+          "role": "context_only"
+        },
         "historical_consequence": {
           "nearby_events": 0,
           "consequential_events": 0,
@@ -628,6 +667,12 @@
           "id": "verify-local",
           "label": "Verify local authority warnings",
           "why": "COMMONS is research guidance, not an emergency authority.",
+          "authority": "human"
+        },
+        {
+          "id": "check-access",
+          "label": "Check critical access and services",
+          "why": "Nearby health, road, bridge or power assets can turn weather into disruption.",
           "authority": "human"
         },
         {
