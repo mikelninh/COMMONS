@@ -1,7 +1,7 @@
 {
   "schema_version": "0.1",
-  "generated_at": "2026-12-29T20:03:30.272471Z",
-  "previous_generated_at": "2026-12-29T07:17:32.425506Z",
+  "generated_at": "2026-12-30T06:41:43.172260Z",
+  "previous_generated_at": "2026-12-29T20:03:30.272471Z",
   "product": "COMMONS Morning Brief v1",
   "headline": "Nothing in the validated rainfall pilot needs your attention right now.",
   "close_message": "You are caught up.",
@@ -30,21 +30,21 @@
   },
   "monitors": [
     {
-      "point_id": "delhi",
-      "loop_id": "heat-we-cannot-see",
-      "loop_title": "The Heat We Cannot See",
-      "name": "Delhi",
-      "country": "India",
-      "latitude": 28.61,
-      "longitude": 77.21,
+      "point_id": "nuwakot",
+      "loop_id": "water-rises",
+      "loop_title": "When the Water Rises",
+      "name": "Nuwakot",
+      "country": "Nepal",
+      "latitude": 27.95,
+      "longitude": 85.18,
       "signal": "peak daily rainfall · next 72h",
       "state": "quiet",
-      "rank_score": 0.0057,
-      "forecast_peak_daily_mm": 0.1,
-      "forecast_peak_date": "2026-12-29",
-      "forecast_72h_mm": 0.1,
-      "heavy_rain_gate_mm": 17.4,
-      "gate_ratio": 0.0057,
+      "rank_score": 0.0,
+      "forecast_peak_daily_mm": 0.0,
+      "forecast_peak_date": "2026-12-30",
+      "forecast_72h_mm": 0.0,
+      "heavy_rain_gate_mm": 49.18,
+      "gate_ratio": 0.0,
       "models_available": 3,
       "models_expected": 3,
       "source_errors": [],
@@ -58,102 +58,9 @@
         "role": "context_only",
         "note": "Six-hour revision context is visible but does not change priority rank."
       },
-      "flood_context": null,
-      "exposure_context": {
-        "population": 27299259,
-        "radius_km": 20.0,
-        "data_year": 2026,
-        "source": "worldpop_R2025A_2026_100m",
-        "role": "context_only",
-        "note": "Nearby population is context, not estimated people impacted."
-      },
-      "impact_context": {
-        "components": {
-          "hazard": {
-            "role": "provided live by Morning Brief",
-            "note": "Impact v0 does not replace the validated hazard gate."
-          },
-          "exposure": {
-            "population_within_radius": 27299259.0,
-            "radius_km": 20.0,
-            "source": "worldpop_R2025A_2026_100m",
-            "role": "context_only"
-          },
-          "infrastructure": {
-            "health_facilities": 1331,
-            "schools": 1197,
-            "power_substations": 298,
-            "bridges": 3530,
-            "major_road_segments": 2465,
-            "radius_km": 20.0,
-            "source": "OpenStreetMap via Overpass API",
-            "role": "context_only"
-          },
-          "historical_consequence": {
-            "nearby_events": 0,
-            "consequential_events": 0,
-            "examples": [],
-            "source": "GDACS + EM-DAT where available",
-            "role": "context_only"
-          }
-        },
-        "action_options": [
-          {
-            "id": "verify-local",
-            "label": "Verify local authority warnings",
-            "why": "COMMONS is research guidance, not an emergency authority.",
-            "authority": "human"
-          },
-          {
-            "id": "check-access",
-            "label": "Check critical access and services",
-            "why": "Nearby health, road, bridge or power assets can turn weather into disruption.",
-            "authority": "human"
-          },
-          {
-            "id": "review-exposure",
-            "label": "Review who may be exposed",
-            "why": "Nearby population is large enough that distribution matters, not only hazard magnitude.",
-            "authority": "human"
-          }
-        ],
-        "role": "context_only",
-        "note": "Impact v0 informs consequence and action context but does not change ALERT."
-      },
-      "rank": 1
-    },
-    {
-      "point_id": "nuwakot",
-      "loop_id": "water-rises",
-      "loop_title": "When the Water Rises",
-      "name": "Nuwakot",
-      "country": "Nepal",
-      "latitude": 27.95,
-      "longitude": 85.18,
-      "signal": "peak daily rainfall · next 72h",
-      "state": "quiet",
-      "rank_score": 0.0,
-      "forecast_peak_daily_mm": 0.0,
-      "forecast_peak_date": "2026-12-29",
-      "forecast_72h_mm": 0.0,
-      "heavy_rain_gate_mm": 49.18,
-      "gate_ratio": 0.0,
-      "models_available": 3,
-      "models_expected": 3,
-      "source_errors": [],
-      "why": "Forecast rainfall remains below the current priority band.",
-      "next_step": "No review needed from this rainfall monitor.",
-      "revision": {
-        "direction": "mixed",
-        "supporting_models": 0,
-        "models_compared": 3,
-        "median_delta_mm": -0.3,
-        "role": "context_only",
-        "note": "Six-hour revision context is visible but does not change priority rank."
-      },
       "flood_context": {
-        "historical_percentile": 28.4,
-        "forecast_peak_date": "2026-12-29",
+        "historical_percentile": 26.2,
+        "forecast_peak_date": "2026-12-30",
         "role": "context_only",
         "note": "River percentile is context, not the rainfall alert gate."
       },
@@ -218,7 +125,7 @@
         "role": "context_only",
         "note": "Impact v0 informs consequence and action context but does not change ALERT."
       },
-      "rank": 2
+      "rank": 1
     },
     {
       "point_id": "manila",
@@ -232,7 +139,7 @@
       "state": "quiet",
       "rank_score": 0.0,
       "forecast_peak_daily_mm": 0.0,
-      "forecast_peak_date": "2026-12-29",
+      "forecast_peak_date": "2026-12-30",
       "forecast_72h_mm": 0.0,
       "heavy_rain_gate_mm": 29.76,
       "gate_ratio": 0.0,
@@ -276,6 +183,99 @@
             "power_substations": 97,
             "bridges": 3134,
             "major_road_segments": 5982,
+            "radius_km": 20.0,
+            "source": "OpenStreetMap via Overpass API",
+            "role": "context_only"
+          },
+          "historical_consequence": {
+            "nearby_events": 0,
+            "consequential_events": 0,
+            "examples": [],
+            "source": "GDACS + EM-DAT where available",
+            "role": "context_only"
+          }
+        },
+        "action_options": [
+          {
+            "id": "verify-local",
+            "label": "Verify local authority warnings",
+            "why": "COMMONS is research guidance, not an emergency authority.",
+            "authority": "human"
+          },
+          {
+            "id": "check-access",
+            "label": "Check critical access and services",
+            "why": "Nearby health, road, bridge or power assets can turn weather into disruption.",
+            "authority": "human"
+          },
+          {
+            "id": "review-exposure",
+            "label": "Review who may be exposed",
+            "why": "Nearby population is large enough that distribution matters, not only hazard magnitude.",
+            "authority": "human"
+          }
+        ],
+        "role": "context_only",
+        "note": "Impact v0 informs consequence and action context but does not change ALERT."
+      },
+      "rank": 2
+    },
+    {
+      "point_id": "delhi",
+      "loop_id": "heat-we-cannot-see",
+      "loop_title": "The Heat We Cannot See",
+      "name": "Delhi",
+      "country": "India",
+      "latitude": 28.61,
+      "longitude": 77.21,
+      "signal": "peak daily rainfall · next 72h",
+      "state": "quiet",
+      "rank_score": 0.0,
+      "forecast_peak_daily_mm": 0.0,
+      "forecast_peak_date": "2026-12-30",
+      "forecast_72h_mm": 0.0,
+      "heavy_rain_gate_mm": 17.4,
+      "gate_ratio": 0.0,
+      "models_available": 3,
+      "models_expected": 3,
+      "source_errors": [],
+      "why": "Forecast rainfall remains below the current priority band.",
+      "next_step": "No review needed from this rainfall monitor.",
+      "revision": {
+        "direction": "mixed",
+        "supporting_models": 0,
+        "models_compared": 3,
+        "median_delta_mm": -0.1,
+        "role": "context_only",
+        "note": "Six-hour revision context is visible but does not change priority rank."
+      },
+      "flood_context": null,
+      "exposure_context": {
+        "population": 27299259,
+        "radius_km": 20.0,
+        "data_year": 2026,
+        "source": "worldpop_R2025A_2026_100m",
+        "role": "context_only",
+        "note": "Nearby population is context, not estimated people impacted."
+      },
+      "impact_context": {
+        "components": {
+          "hazard": {
+            "role": "provided live by Morning Brief",
+            "note": "Impact v0 does not replace the validated hazard gate."
+          },
+          "exposure": {
+            "population_within_radius": 27299259.0,
+            "radius_km": 20.0,
+            "source": "worldpop_R2025A_2026_100m",
+            "role": "context_only"
+          },
+          "infrastructure": {
+            "health_facilities": 1331,
+            "schools": 1197,
+            "power_substations": 298,
+            "bridges": 3530,
+            "major_road_segments": 2465,
             "radius_km": 20.0,
             "source": "OpenStreetMap via Overpass API",
             "role": "context_only"
