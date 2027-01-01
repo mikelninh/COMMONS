@@ -1,52 +1,26 @@
 {
   "version": 1,
-  "generated_at": "2027-01-01T06:53:48Z",
+  "generated_at": "2027-01-01T17:24:11Z",
   "status": "recorded",
-  "sample_count": 321,
+  "sample_count": 322,
   "history_basis": "Direct Pulse snapshots accumulate every three hours; weather and air anomaly baselines use the previous 48 model-hours until the tape is deep enough.",
   "headline": {
-    "level": "watch",
-    "title": "Berlin is cooler than its recent pattern.",
-    "explanation": "Temperature is below a recent median baseline (robust z -2.1, n=48)."
+    "level": "unusual",
+    "title": "Spree discharge is above its recent pattern.",
+    "explanation": "Spree / river is above a recent median baseline (robust z +2.8, n=40)."
   },
   "changes": [
-    {
-      "metric": "transit_vehicles",
-      "label": "Transit movement",
-      "unit": "vehicles",
-      "digits": 0,
-      "previous": 550.0,
-      "current": 600.0,
-      "delta": 50.0,
-      "percent": 9.1,
-      "direction": "up",
-      "salience": 50.0,
-      "basis": "since the previous Pulse snapshot"
-    },
     {
       "metric": "pm2_5",
       "label": "PM2.5",
       "unit": "µg/m³",
       "digits": 1,
-      "previous": 4.4,
-      "current": 3.5,
-      "delta": -0.9,
-      "percent": -20.5,
-      "direction": "down",
-      "salience": 0.45,
-      "basis": "since the previous Pulse snapshot"
-    },
-    {
-      "metric": "temperature_2m",
-      "label": "Temperature",
-      "unit": "°C",
-      "digits": 1,
-      "previous": 4.6,
-      "current": 4.4,
-      "delta": -0.2,
-      "percent": -4.3,
-      "direction": "down",
-      "salience": 0.111,
+      "previous": 3.5,
+      "current": 5.6,
+      "delta": 2.1,
+      "percent": 60.0,
+      "direction": "up",
+      "salience": 1.05,
       "basis": "since the previous Pulse snapshot"
     },
     {
@@ -55,7 +29,33 @@
       "unit": "m³/s",
       "digits": 2,
       "previous": 0.41,
-      "current": 0.41,
+      "current": 0.61,
+      "delta": 0.2,
+      "percent": 48.8,
+      "direction": "up",
+      "salience": 0.2,
+      "basis": "since the previous Pulse snapshot"
+    },
+    {
+      "metric": "temperature_2m",
+      "label": "Temperature",
+      "unit": "°C",
+      "digits": 1,
+      "previous": 4.4,
+      "current": 4.5,
+      "delta": 0.1,
+      "percent": 2.3,
+      "direction": "up",
+      "salience": 0.057,
+      "basis": "since the previous Pulse snapshot"
+    },
+    {
+      "metric": "transit_vehicles",
+      "label": "Transit movement",
+      "unit": "vehicles",
+      "digits": 0,
+      "previous": 600.0,
+      "current": 600.0,
       "delta": 0.0,
       "percent": 0.0,
       "direction": "flat",
@@ -89,52 +89,52 @@
   "signals": {
     "temperature_2m": {
       "label": "Temperature",
-      "value": 4.4,
+      "value": 4.5,
       "unit": "°C",
       "source": "Open-Meteo weather model",
       "anomaly": {
-        "label": "watch",
-        "score": -2.088,
+        "label": "usual",
+        "score": -0.674,
         "n": 48,
-        "baseline": 7.65,
+        "baseline": 6.1,
         "baseline_scope": "previous 48 model-hours"
       },
       "forecast": {
         "hours": 12,
-        "value": 4.3,
+        "value": 2.9,
         "unit": "°C",
         "source": "Open-Meteo",
-        "target_at": "2027-01-01T19:00"
+        "target_at": "2027-01-02T05:00"
       }
     },
     "pm2_5": {
       "label": "PM2.5",
-      "value": 3.5,
+      "value": 5.6,
       "unit": "µg/m³",
       "source": "CAMS via Open-Meteo · modeled",
       "anomaly": {
-        "label": "usual",
-        "score": 0.225,
+        "label": "unusual",
+        "score": 2.759,
         "n": 48,
-        "baseline": 3.3,
+        "baseline": 3.35,
         "baseline_scope": "previous 48 model-hours"
       },
       "forecast": {
         "hours": 12,
-        "value": 5.6,
+        "value": 4.7,
         "unit": "µg/m³",
         "source": "CAMS",
-        "target_at": "2027-01-01T19:00"
+        "target_at": "2027-01-02T05:00"
       }
     },
     "river_discharge": {
       "label": "Spree / river",
-      "value": 0.41,
+      "value": 0.61,
       "unit": "m³/s",
       "source": "GloFAS via Open-Meteo · modeled fallback",
       "anomaly": {
-        "label": "usual",
-        "score": 1.274,
+        "label": "unusual",
+        "score": 2.773,
         "n": 40,
         "baseline": 0.24,
         "baseline_scope": "recent water series"
@@ -168,11 +168,11 @@
     "water": "modeled fallback"
   },
   "transit_modes": {
-    "bus": 359,
-    "tram": 94,
-    "subway": 60,
-    "train": 82,
-    "other": 5
+    "bus": 274,
+    "tram": 150,
+    "subway": 104,
+    "train": 71,
+    "other": 1
   },
   "principle": "Missing evidence stays missing. Forecast skill is compared with persistence before trust is earned."
 }
