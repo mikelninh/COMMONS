@@ -1,6 +1,6 @@
 {
   "schema_version": "0.1",
-  "generated_at": "2027-01-01T19:56:47.038411Z",
+  "generated_at": "2027-01-02T06:36:26.384493Z",
   "mode": "research",
   "product": "COMMONS World Model v0",
   "source_contract": {
@@ -28,12 +28,8 @@
           {
             "provider": "ecmwf",
             "label": "ECMWF IFS",
-            "start_date": "2027-01-01",
+            "start_date": "2027-01-02",
             "precip_daily_mm": [
-              {
-                "date": "2027-01-01",
-                "mm": 0.0
-              },
               {
                 "date": "2027-01-02",
                 "mm": 0.0
@@ -41,24 +37,24 @@
               {
                 "date": "2027-01-03",
                 "mm": 0.0
+              },
+              {
+                "date": "2027-01-04",
+                "mm": 0.0
               }
             ],
             "precip_peak_daily_mm": 0.0,
-            "precip_peak_date": "2027-01-01",
+            "precip_peak_date": "2027-01-02",
             "precip_72h_mm": 0.0,
-            "temp_max_72h_c": 20.7,
-            "temp_min_72h_c": 10.5,
-            "gust_max_72h_kmh": 25.2
+            "temp_max_72h_c": 22.1,
+            "temp_min_72h_c": 11.4,
+            "gust_max_72h_kmh": 24.8
           },
           {
             "provider": "gfs",
             "label": "NOAA GFS",
-            "start_date": "2027-01-01",
+            "start_date": "2027-01-02",
             "precip_daily_mm": [
-              {
-                "date": "2027-01-01",
-                "mm": 0.0
-              },
               {
                 "date": "2027-01-02",
                 "mm": 0.0
@@ -66,24 +62,24 @@
               {
                 "date": "2027-01-03",
                 "mm": 0.0
+              },
+              {
+                "date": "2027-01-04",
+                "mm": 0.0
               }
             ],
             "precip_peak_daily_mm": 0.0,
-            "precip_peak_date": "2027-01-01",
+            "precip_peak_date": "2027-01-02",
             "precip_72h_mm": 0.0,
-            "temp_max_72h_c": 21.7,
+            "temp_max_72h_c": 22.5,
             "temp_min_72h_c": 10.4,
-            "gust_max_72h_kmh": 11.2
+            "gust_max_72h_kmh": 14.8
           },
           {
             "provider": "icon",
             "label": "DWD ICON",
-            "start_date": "2027-01-01",
+            "start_date": "2027-01-02",
             "precip_daily_mm": [
-              {
-                "date": "2027-01-01",
-                "mm": 0.0
-              },
               {
                 "date": "2027-01-02",
                 "mm": 0.0
@@ -91,23 +87,23 @@
               {
                 "date": "2027-01-03",
                 "mm": 0.0
+              },
+              {
+                "date": "2027-01-04",
+                "mm": 0.0
               }
             ],
             "precip_peak_daily_mm": 0.0,
-            "precip_peak_date": "2027-01-01",
+            "precip_peak_date": "2027-01-02",
             "precip_72h_mm": 0.0,
-            "temp_max_72h_c": 19.4,
-            "temp_min_72h_c": 6.6,
-            "gust_max_72h_kmh": 17.6
+            "temp_max_72h_c": 19.1,
+            "temp_min_72h_c": 5.4,
+            "gust_max_72h_kmh": 17.3
           }
         ],
         "source_errors": [],
         "consensus": {
           "precip_daily_mm_median": [
-            {
-              "date": "2027-01-01",
-              "mm": 0.0
-            },
             {
               "date": "2027-01-02",
               "mm": 0.0
@@ -115,13 +111,17 @@
             {
               "date": "2027-01-03",
               "mm": 0.0
+            },
+            {
+              "date": "2027-01-04",
+              "mm": 0.0
             }
           ],
           "precip_peak_daily_mm_median": 0.0,
-          "precip_peak_date": "2027-01-01",
+          "precip_peak_date": "2027-01-02",
           "precip_72h_mm_median": 0.0,
-          "temp_max_72h_c_median": 20.7,
-          "gust_max_72h_kmh_median": 17.6,
+          "temp_max_72h_c_median": 22.1,
+          "gust_max_72h_kmh_median": 17.3,
           "precip_agreement": "high",
           "temperature_agreement": "high",
           "gust_agreement": "low"
@@ -136,9 +136,9 @@
       },
       "flood_signal": {
         "status": "ok",
-        "forecast_peak_date": "2027-01-01",
-        "forecast_peak_discharge_m3s": 2.2,
-        "historical_percentile": 23.0,
+        "forecast_peak_date": "2027-01-02",
+        "forecast_peak_discharge_m3s": 2.1,
+        "historical_percentile": 21.3,
         "historical_start": "1997-01-01",
         "historical_end": "2022-07-31",
         "source": "GloFAS v4 via Open-Meteo Flood API",
@@ -159,37 +159,33 @@
           {
             "provider": "ecmwf",
             "label": "ECMWF IFS",
-            "start_date": "2027-01-01",
+            "start_date": "2027-01-02",
             "precip_daily_mm": [
               {
-                "date": "2027-01-01",
-                "mm": 0.8
-              },
-              {
                 "date": "2027-01-02",
-                "mm": 2.4
+                "mm": 2.2
               },
               {
                 "date": "2027-01-03",
-                "mm": 1.9
+                "mm": 2.4
+              },
+              {
+                "date": "2027-01-04",
+                "mm": 1.0
               }
             ],
             "precip_peak_daily_mm": 2.4,
-            "precip_peak_date": "2027-01-02",
-            "precip_72h_mm": 5.1,
-            "temp_max_72h_c": 31.4,
-            "temp_min_72h_c": 25.6,
-            "gust_max_72h_kmh": 33.8
+            "precip_peak_date": "2027-01-03",
+            "precip_72h_mm": 5.6,
+            "temp_max_72h_c": 31.0,
+            "temp_min_72h_c": 25.8,
+            "gust_max_72h_kmh": 27.4
           },
           {
             "provider": "gfs",
             "label": "NOAA GFS",
-            "start_date": "2027-01-01",
+            "start_date": "2027-01-02",
             "precip_daily_mm": [
-              {
-                "date": "2027-01-01",
-                "mm": 0.0
-              },
               {
                 "date": "2027-01-02",
                 "mm": 0.0
@@ -197,62 +193,66 @@
               {
                 "date": "2027-01-03",
                 "mm": 0.0
+              },
+              {
+                "date": "2027-01-04",
+                "mm": 1.3
               }
             ],
-            "precip_peak_daily_mm": 0.0,
-            "precip_peak_date": "2027-01-01",
-            "precip_72h_mm": 0.0,
-            "temp_max_72h_c": 33.9,
-            "temp_min_72h_c": 23.8,
-            "gust_max_72h_kmh": 33.1
+            "precip_peak_daily_mm": 1.3,
+            "precip_peak_date": "2027-01-04",
+            "precip_72h_mm": 1.3,
+            "temp_max_72h_c": 33.0,
+            "temp_min_72h_c": 24.2,
+            "gust_max_72h_kmh": 31.7
           },
           {
             "provider": "icon",
             "label": "DWD ICON",
-            "start_date": "2027-01-01",
+            "start_date": "2027-01-02",
             "precip_daily_mm": [
               {
-                "date": "2027-01-01",
-                "mm": 0.0
-              },
-              {
                 "date": "2027-01-02",
-                "mm": 0.0
+                "mm": 0.2
               },
               {
                 "date": "2027-01-03",
                 "mm": 0.0
+              },
+              {
+                "date": "2027-01-04",
+                "mm": 0.1
               }
             ],
-            "precip_peak_daily_mm": 0.0,
-            "precip_peak_date": "2027-01-01",
-            "precip_72h_mm": 0.0,
-            "temp_max_72h_c": 33.0,
-            "temp_min_72h_c": 25.4,
-            "gust_max_72h_kmh": 32.8
+            "precip_peak_daily_mm": 0.2,
+            "precip_peak_date": "2027-01-02",
+            "precip_72h_mm": 0.3,
+            "temp_max_72h_c": 31.9,
+            "temp_min_72h_c": 25.7,
+            "gust_max_72h_kmh": 28.8
           }
         ],
         "source_errors": [],
         "consensus": {
           "precip_daily_mm_median": [
             {
-              "date": "2027-01-01",
-              "mm": 0.0
-            },
-            {
               "date": "2027-01-02",
-              "mm": 0.0
+              "mm": 0.2
             },
             {
               "date": "2027-01-03",
               "mm": 0.0
+            },
+            {
+              "date": "2027-01-04",
+              "mm": 1.0
             }
           ],
-          "precip_peak_daily_mm_median": 0.0,
-          "precip_peak_date": "2027-01-01",
-          "precip_72h_mm_median": 0.0,
-          "temp_max_72h_c_median": 33.0,
-          "gust_max_72h_kmh_median": 33.1,
+          "precip_peak_daily_mm_median": 1.0,
+          "precip_peak_date": "2027-01-04",
+          "precip_72h_mm_median": 1.3,
+          "temp_max_72h_c_median": 31.9,
+          "gust_max_72h_kmh_median": 28.8,
           "precip_agreement": "low",
           "temperature_agreement": "high",
           "gust_agreement": "high"
@@ -277,37 +277,33 @@
           {
             "provider": "ecmwf",
             "label": "ECMWF IFS",
-            "start_date": "2027-01-01",
+            "start_date": "2027-01-02",
             "precip_daily_mm": [
-              {
-                "date": "2027-01-01",
-                "mm": 0.0
-              },
               {
                 "date": "2027-01-02",
                 "mm": 0.0
               },
               {
                 "date": "2027-01-03",
+                "mm": 0.1
+              },
+              {
+                "date": "2027-01-04",
                 "mm": 0.0
               }
             ],
-            "precip_peak_daily_mm": 0.0,
-            "precip_peak_date": "2027-01-01",
-            "precip_72h_mm": 0.0,
-            "temp_max_72h_c": 21.7,
-            "temp_min_72h_c": 8.0,
-            "gust_max_72h_kmh": 24.8
+            "precip_peak_daily_mm": 0.1,
+            "precip_peak_date": "2027-01-03",
+            "precip_72h_mm": 0.1,
+            "temp_max_72h_c": 22.8,
+            "temp_min_72h_c": 9.6,
+            "gust_max_72h_kmh": 22.7
           },
           {
             "provider": "gfs",
             "label": "NOAA GFS",
-            "start_date": "2027-01-01",
+            "start_date": "2027-01-02",
             "precip_daily_mm": [
-              {
-                "date": "2027-01-01",
-                "mm": 0.0
-              },
               {
                 "date": "2027-01-02",
                 "mm": 0.0
@@ -315,24 +311,24 @@
               {
                 "date": "2027-01-03",
                 "mm": 0.0
+              },
+              {
+                "date": "2027-01-04",
+                "mm": 0.0
               }
             ],
             "precip_peak_daily_mm": 0.0,
-            "precip_peak_date": "2027-01-01",
+            "precip_peak_date": "2027-01-02",
             "precip_72h_mm": 0.0,
-            "temp_max_72h_c": 25.0,
-            "temp_min_72h_c": 12.0,
-            "gust_max_72h_kmh": 31.3
+            "temp_max_72h_c": 26.0,
+            "temp_min_72h_c": 13.4,
+            "gust_max_72h_kmh": 29.9
           },
           {
             "provider": "icon",
             "label": "DWD ICON",
-            "start_date": "2027-01-01",
+            "start_date": "2027-01-02",
             "precip_daily_mm": [
-              {
-                "date": "2027-01-01",
-                "mm": 0.0
-              },
               {
                 "date": "2027-01-02",
                 "mm": 0.0
@@ -340,23 +336,23 @@
               {
                 "date": "2027-01-03",
                 "mm": 0.0
+              },
+              {
+                "date": "2027-01-04",
+                "mm": 0.0
               }
             ],
             "precip_peak_daily_mm": 0.0,
-            "precip_peak_date": "2027-01-01",
+            "precip_peak_date": "2027-01-02",
             "precip_72h_mm": 0.0,
-            "temp_max_72h_c": 22.0,
-            "temp_min_72h_c": 8.2,
-            "gust_max_72h_kmh": 25.6
+            "temp_max_72h_c": 21.8,
+            "temp_min_72h_c": 9.3,
+            "gust_max_72h_kmh": 20.5
           }
         ],
         "source_errors": [],
         "consensus": {
           "precip_daily_mm_median": [
-            {
-              "date": "2027-01-01",
-              "mm": 0.0
-            },
             {
               "date": "2027-01-02",
               "mm": 0.0
@@ -364,13 +360,17 @@
             {
               "date": "2027-01-03",
               "mm": 0.0
+            },
+            {
+              "date": "2027-01-04",
+              "mm": 0.0
             }
           ],
           "precip_peak_daily_mm_median": 0.0,
-          "precip_peak_date": "2027-01-01",
+          "precip_peak_date": "2027-01-02",
           "precip_72h_mm_median": 0.0,
-          "temp_max_72h_c_median": 22.0,
-          "gust_max_72h_kmh_median": 25.6,
+          "temp_max_72h_c_median": 22.8,
+          "gust_max_72h_kmh_median": 22.7,
           "precip_agreement": "high",
           "temperature_agreement": "high",
           "gust_agreement": "medium"
@@ -395,103 +395,103 @@
           {
             "provider": "ecmwf",
             "label": "ECMWF IFS",
-            "start_date": "2027-01-01",
+            "start_date": "2027-01-02",
             "precip_daily_mm": [
               {
-                "date": "2027-01-01",
-                "mm": 55.7
-              },
-              {
                 "date": "2027-01-02",
-                "mm": 17.2
+                "mm": 13.3
               },
               {
                 "date": "2027-01-03",
                 "mm": 0.0
+              },
+              {
+                "date": "2027-01-04",
+                "mm": 9.0
               }
             ],
-            "precip_peak_daily_mm": 55.7,
-            "precip_peak_date": "2027-01-01",
-            "precip_72h_mm": 72.9,
-            "temp_max_72h_c": 16.2,
-            "temp_min_72h_c": 6.0,
-            "gust_max_72h_kmh": 37.8
+            "precip_peak_daily_mm": 13.3,
+            "precip_peak_date": "2027-01-02",
+            "precip_72h_mm": 22.3,
+            "temp_max_72h_c": 15.5,
+            "temp_min_72h_c": 6.4,
+            "gust_max_72h_kmh": 22.7
           },
           {
             "provider": "gfs",
             "label": "NOAA GFS",
-            "start_date": "2027-01-01",
+            "start_date": "2027-01-02",
             "precip_daily_mm": [
               {
-                "date": "2027-01-01",
-                "mm": 51.2
-              },
-              {
                 "date": "2027-01-02",
-                "mm": 32.8
+                "mm": 20.1
               },
               {
                 "date": "2027-01-03",
-                "mm": 0.0
+                "mm": 0.3
+              },
+              {
+                "date": "2027-01-04",
+                "mm": 1.4
               }
             ],
-            "precip_peak_daily_mm": 51.2,
-            "precip_peak_date": "2027-01-01",
-            "precip_72h_mm": 84.0,
-            "temp_max_72h_c": 16.6,
-            "temp_min_72h_c": 6.6,
-            "gust_max_72h_kmh": 61.9
+            "precip_peak_daily_mm": 20.1,
+            "precip_peak_date": "2027-01-02",
+            "precip_72h_mm": 21.8,
+            "temp_max_72h_c": 17.9,
+            "temp_min_72h_c": 6.5,
+            "gust_max_72h_kmh": 40.3
           },
           {
             "provider": "icon",
             "label": "DWD ICON",
-            "start_date": "2027-01-01",
+            "start_date": "2027-01-02",
             "precip_daily_mm": [
               {
-                "date": "2027-01-01",
-                "mm": 76.0
-              },
-              {
                 "date": "2027-01-02",
-                "mm": 16.5
+                "mm": 15.8
               },
               {
                 "date": "2027-01-03",
                 "mm": 0.0
+              },
+              {
+                "date": "2027-01-04",
+                "mm": 12.6
               }
             ],
-            "precip_peak_daily_mm": 76.0,
-            "precip_peak_date": "2027-01-01",
-            "precip_72h_mm": 92.5,
-            "temp_max_72h_c": 17.0,
-            "temp_min_72h_c": 6.9,
-            "gust_max_72h_kmh": 54.0
+            "precip_peak_daily_mm": 15.8,
+            "precip_peak_date": "2027-01-02",
+            "precip_72h_mm": 28.4,
+            "temp_max_72h_c": 17.5,
+            "temp_min_72h_c": 8.1,
+            "gust_max_72h_kmh": 25.2
           }
         ],
         "source_errors": [],
         "consensus": {
           "precip_daily_mm_median": [
             {
-              "date": "2027-01-01",
-              "mm": 55.7
-            },
-            {
               "date": "2027-01-02",
-              "mm": 17.2
+              "mm": 15.8
             },
             {
               "date": "2027-01-03",
               "mm": 0.0
+            },
+            {
+              "date": "2027-01-04",
+              "mm": 9.0
             }
           ],
-          "precip_peak_daily_mm_median": 55.7,
-          "precip_peak_date": "2027-01-01",
-          "precip_72h_mm_median": 84.0,
-          "temp_max_72h_c_median": 16.6,
-          "gust_max_72h_kmh_median": 54.0,
+          "precip_peak_daily_mm_median": 15.8,
+          "precip_peak_date": "2027-01-02",
+          "precip_72h_mm_median": 22.3,
+          "temp_max_72h_c_median": 17.5,
+          "gust_max_72h_kmh_median": 25.2,
           "precip_agreement": "medium",
           "temperature_agreement": "high",
-          "gust_agreement": "medium"
+          "gust_agreement": "low"
         },
         "interpretation": "Model agreement is a spread heuristic across deterministic forecasts; it is not a calibrated probability."
       },
@@ -513,103 +513,103 @@
           {
             "provider": "ecmwf",
             "label": "ECMWF IFS",
-            "start_date": "2027-01-01",
+            "start_date": "2027-01-02",
             "precip_daily_mm": [
               {
-                "date": "2027-01-01",
-                "mm": 3.3
-              },
-              {
                 "date": "2027-01-02",
-                "mm": 0.7
+                "mm": 1.0
               },
               {
                 "date": "2027-01-03",
                 "mm": 0.1
+              },
+              {
+                "date": "2027-01-04",
+                "mm": 6.0
               }
             ],
-            "precip_peak_daily_mm": 3.3,
-            "precip_peak_date": "2027-01-01",
-            "precip_72h_mm": 4.1,
-            "temp_max_72h_c": 6.8,
-            "temp_min_72h_c": 0.2,
-            "gust_max_72h_kmh": 57.2
+            "precip_peak_daily_mm": 6.0,
+            "precip_peak_date": "2027-01-04",
+            "precip_72h_mm": 7.1,
+            "temp_max_72h_c": 6.5,
+            "temp_min_72h_c": 0.0,
+            "gust_max_72h_kmh": 52.2
           },
           {
             "provider": "gfs",
             "label": "NOAA GFS",
-            "start_date": "2027-01-01",
+            "start_date": "2027-01-02",
             "precip_daily_mm": [
               {
-                "date": "2027-01-01",
-                "mm": 2.5
-              },
-              {
                 "date": "2027-01-02",
-                "mm": 0.9
+                "mm": 0.4
               },
               {
                 "date": "2027-01-03",
                 "mm": 0.0
+              },
+              {
+                "date": "2027-01-04",
+                "mm": 10.7
               }
             ],
-            "precip_peak_daily_mm": 2.5,
-            "precip_peak_date": "2027-01-01",
-            "precip_72h_mm": 3.4,
-            "temp_max_72h_c": 6.8,
-            "temp_min_72h_c": 1.7,
-            "gust_max_72h_kmh": 59.4
+            "precip_peak_daily_mm": 10.7,
+            "precip_peak_date": "2027-01-04",
+            "precip_72h_mm": 11.1,
+            "temp_max_72h_c": 7.0,
+            "temp_min_72h_c": 0.1,
+            "gust_max_72h_kmh": 63.0
           },
           {
             "provider": "icon",
             "label": "DWD ICON",
-            "start_date": "2027-01-01",
+            "start_date": "2027-01-02",
             "precip_daily_mm": [
               {
-                "date": "2027-01-01",
-                "mm": 3.6
-              },
-              {
                 "date": "2027-01-02",
-                "mm": 1.4
+                "mm": 1.5
               },
               {
                 "date": "2027-01-03",
                 "mm": 0.0
+              },
+              {
+                "date": "2027-01-04",
+                "mm": 9.1
               }
             ],
-            "precip_peak_daily_mm": 3.6,
-            "precip_peak_date": "2027-01-01",
-            "precip_72h_mm": 5.0,
-            "temp_max_72h_c": 6.5,
-            "temp_min_72h_c": -0.4,
-            "gust_max_72h_kmh": 50.4
+            "precip_peak_daily_mm": 9.1,
+            "precip_peak_date": "2027-01-04",
+            "precip_72h_mm": 10.6,
+            "temp_max_72h_c": 6.9,
+            "temp_min_72h_c": 0.3,
+            "gust_max_72h_kmh": 52.9
           }
         ],
         "source_errors": [],
         "consensus": {
           "precip_daily_mm_median": [
             {
-              "date": "2027-01-01",
-              "mm": 3.3
-            },
-            {
               "date": "2027-01-02",
-              "mm": 0.9
+              "mm": 1.0
             },
             {
               "date": "2027-01-03",
               "mm": 0.0
+            },
+            {
+              "date": "2027-01-04",
+              "mm": 9.1
             }
           ],
-          "precip_peak_daily_mm_median": 3.3,
-          "precip_peak_date": "2027-01-01",
-          "precip_72h_mm_median": 4.1,
-          "temp_max_72h_c_median": 6.8,
-          "gust_max_72h_kmh_median": 57.2,
+          "precip_peak_daily_mm_median": 9.1,
+          "precip_peak_date": "2027-01-04",
+          "precip_72h_mm_median": 10.6,
+          "temp_max_72h_c_median": 6.9,
+          "gust_max_72h_kmh_median": 52.9,
           "precip_agreement": "medium",
           "temperature_agreement": "high",
-          "gust_agreement": "high"
+          "gust_agreement": "medium"
         },
         "interpretation": "Model agreement is a spread heuristic across deterministic forecasts; it is not a calibrated probability."
       },
@@ -631,12 +631,8 @@
           {
             "provider": "ecmwf",
             "label": "ECMWF IFS",
-            "start_date": "2027-01-01",
+            "start_date": "2027-01-02",
             "precip_daily_mm": [
-              {
-                "date": "2027-01-01",
-                "mm": 0.0
-              },
               {
                 "date": "2027-01-02",
                 "mm": 0.0
@@ -644,24 +640,24 @@
               {
                 "date": "2027-01-03",
                 "mm": 0.0
+              },
+              {
+                "date": "2027-01-04",
+                "mm": 0.0
               }
             ],
             "precip_peak_daily_mm": 0.0,
-            "precip_peak_date": "2027-01-01",
+            "precip_peak_date": "2027-01-02",
             "precip_72h_mm": 0.0,
-            "temp_max_72h_c": 34.8,
-            "temp_min_72h_c": 20.4,
-            "gust_max_72h_kmh": 31.3
+            "temp_max_72h_c": 34.5,
+            "temp_min_72h_c": 19.9,
+            "gust_max_72h_kmh": 31.0
           },
           {
             "provider": "gfs",
             "label": "NOAA GFS",
-            "start_date": "2027-01-01",
+            "start_date": "2027-01-02",
             "precip_daily_mm": [
-              {
-                "date": "2027-01-01",
-                "mm": 0.0
-              },
               {
                 "date": "2027-01-02",
                 "mm": 0.0
@@ -669,24 +665,24 @@
               {
                 "date": "2027-01-03",
                 "mm": 0.0
+              },
+              {
+                "date": "2027-01-04",
+                "mm": 0.0
               }
             ],
             "precip_peak_daily_mm": 0.0,
-            "precip_peak_date": "2027-01-01",
+            "precip_peak_date": "2027-01-02",
             "precip_72h_mm": 0.0,
-            "temp_max_72h_c": 34.6,
-            "temp_min_72h_c": 22.4,
-            "gust_max_72h_kmh": 37.8
+            "temp_max_72h_c": 34.9,
+            "temp_min_72h_c": 22.0,
+            "gust_max_72h_kmh": 41.4
           },
           {
             "provider": "icon",
             "label": "DWD ICON",
-            "start_date": "2027-01-01",
+            "start_date": "2027-01-02",
             "precip_daily_mm": [
-              {
-                "date": "2027-01-01",
-                "mm": 0.0
-              },
               {
                 "date": "2027-01-02",
                 "mm": 0.0
@@ -694,23 +690,23 @@
               {
                 "date": "2027-01-03",
                 "mm": 0.0
+              },
+              {
+                "date": "2027-01-04",
+                "mm": 0.0
               }
             ],
             "precip_peak_daily_mm": 0.0,
-            "precip_peak_date": "2027-01-01",
+            "precip_peak_date": "2027-01-02",
             "precip_72h_mm": 0.0,
-            "temp_max_72h_c": 34.6,
-            "temp_min_72h_c": 21.4,
-            "gust_max_72h_kmh": 31.3
+            "temp_max_72h_c": 34.9,
+            "temp_min_72h_c": 20.7,
+            "gust_max_72h_kmh": 32.4
           }
         ],
         "source_errors": [],
         "consensus": {
           "precip_daily_mm_median": [
-            {
-              "date": "2027-01-01",
-              "mm": 0.0
-            },
             {
               "date": "2027-01-02",
               "mm": 0.0
@@ -718,13 +714,17 @@
             {
               "date": "2027-01-03",
               "mm": 0.0
+            },
+            {
+              "date": "2027-01-04",
+              "mm": 0.0
             }
           ],
           "precip_peak_daily_mm_median": 0.0,
-          "precip_peak_date": "2027-01-01",
+          "precip_peak_date": "2027-01-02",
           "precip_72h_mm_median": 0.0,
-          "temp_max_72h_c_median": 34.6,
-          "gust_max_72h_kmh_median": 31.3,
+          "temp_max_72h_c_median": 34.9,
+          "gust_max_72h_kmh_median": 32.4,
           "precip_agreement": "high",
           "temperature_agreement": "high",
           "gust_agreement": "medium"
@@ -769,103 +769,103 @@
           {
             "provider": "ecmwf",
             "label": "ECMWF IFS",
-            "start_date": "2027-01-01",
+            "start_date": "2027-01-02",
             "precip_daily_mm": [
               {
-                "date": "2027-01-01",
-                "mm": 0.8
-              },
-              {
                 "date": "2027-01-02",
-                "mm": 0.9
+                "mm": 0.3
               },
               {
                 "date": "2027-01-03",
                 "mm": 0.0
+              },
+              {
+                "date": "2027-01-04",
+                "mm": 0.0
               }
             ],
-            "precip_peak_daily_mm": 0.9,
+            "precip_peak_daily_mm": 0.3,
             "precip_peak_date": "2027-01-02",
-            "precip_72h_mm": 1.7,
-            "temp_max_72h_c": 32.2,
-            "temp_min_72h_c": 24.5,
-            "gust_max_72h_kmh": 63.4
+            "precip_72h_mm": 0.3,
+            "temp_max_72h_c": 33.3,
+            "temp_min_72h_c": 24.1,
+            "gust_max_72h_kmh": 55.8
           },
           {
             "provider": "gfs",
             "label": "NOAA GFS",
-            "start_date": "2027-01-01",
+            "start_date": "2027-01-02",
             "precip_daily_mm": [
-              {
-                "date": "2027-01-01",
-                "mm": 0.0
-              },
               {
                 "date": "2027-01-02",
                 "mm": 0.0
               },
               {
                 "date": "2027-01-03",
+                "mm": 0.0
+              },
+              {
+                "date": "2027-01-04",
                 "mm": 0.0
               }
             ],
             "precip_peak_daily_mm": 0.0,
-            "precip_peak_date": "2027-01-01",
+            "precip_peak_date": "2027-01-02",
             "precip_72h_mm": 0.0,
             "temp_max_72h_c": 30.1,
-            "temp_min_72h_c": 25.0,
-            "gust_max_72h_kmh": 56.9
+            "temp_min_72h_c": 24.1,
+            "gust_max_72h_kmh": 57.2
           },
           {
             "provider": "icon",
             "label": "DWD ICON",
-            "start_date": "2027-01-01",
+            "start_date": "2027-01-02",
             "precip_daily_mm": [
               {
-                "date": "2027-01-01",
-                "mm": 0.7
-              },
-              {
                 "date": "2027-01-02",
-                "mm": 0.0
+                "mm": 2.4
               },
               {
                 "date": "2027-01-03",
                 "mm": 0.0
+              },
+              {
+                "date": "2027-01-04",
+                "mm": 0.0
               }
             ],
-            "precip_peak_daily_mm": 0.7,
-            "precip_peak_date": "2027-01-01",
-            "precip_72h_mm": 0.7,
-            "temp_max_72h_c": 31.5,
-            "temp_min_72h_c": 24.3,
-            "gust_max_72h_kmh": 51.8
+            "precip_peak_daily_mm": 2.4,
+            "precip_peak_date": "2027-01-02",
+            "precip_72h_mm": 2.4,
+            "temp_max_72h_c": 32.4,
+            "temp_min_72h_c": 23.6,
+            "gust_max_72h_kmh": 52.9
           }
         ],
         "source_errors": [],
         "consensus": {
           "precip_daily_mm_median": [
             {
-              "date": "2027-01-01",
-              "mm": 0.7
-            },
-            {
               "date": "2027-01-02",
-              "mm": 0.0
+              "mm": 0.3
             },
             {
               "date": "2027-01-03",
               "mm": 0.0
+            },
+            {
+              "date": "2027-01-04",
+              "mm": 0.0
             }
           ],
-          "precip_peak_daily_mm_median": 0.7,
-          "precip_peak_date": "2027-01-01",
-          "precip_72h_mm_median": 0.7,
-          "temp_max_72h_c_median": 31.5,
-          "gust_max_72h_kmh_median": 56.9,
+          "precip_peak_daily_mm_median": 0.3,
+          "precip_peak_date": "2027-01-02",
+          "precip_72h_mm_median": 0.3,
+          "temp_max_72h_c_median": 32.4,
+          "gust_max_72h_kmh_median": 55.8,
           "precip_agreement": "low",
           "temperature_agreement": "high",
-          "gust_agreement": "medium"
+          "gust_agreement": "high"
         },
         "interpretation": "Model agreement is a spread heuristic across deterministic forecasts; it is not a calibrated probability."
       },
